@@ -1,0 +1,250 @@
+{
+  "slug": "mental-health",
+  "title": "Mental Health",
+  "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
+  "icon": "brain",
+  "colorTheme": "amber",
+  "order": 3,
+  "topics": [
+    {
+      "slug": "eating-and-the-mind",
+      "title": "Eating and the Mind",
+      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
+      "readingTimeMinutes": 5,
+      "featured": true,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
+        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
+        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+      ],
+      "brainModel": {
+        "title": "Three parts of the brain involved in eating",
+        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
+        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "parts": [
+          {
+            "id": "notice",
+            "title": "Notice",
+            "subtitle": "Food feels important",
+            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
+            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
+            "levelLabel": "Turned up"
+          },
+          {
+            "id": "enjoy",
+            "title": "Enjoy",
+            "subtitle": "The reward",
+            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
+            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
+            "levelLabel": "Stronger pull"
+          },
+          {
+            "id": "stop",
+            "title": "Stop",
+            "subtitle": "The brake",
+            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
+            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
+            "levelLabel": "Weaker brake"
+          }
+        ]
+      },
+      "keyTips": [
+        {
+          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
+          "sourceId": "nhs-bed-overview",
+          "sourceLabel": "NHS: Binge eating disorder overview",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
+          "sourceId": "nhs-bed-overview",
+          "sourceLabel": "NHS: Binge eating disorder overview",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Eating disorders",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
+          "sourceId": "who-mental-health",
+          "sourceLabel": "WHO: Mental health",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+        },
+        {
+          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "sourceId": "nhs-bed-treatment",
+          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Binge eating is just a lack of willpower.",
+          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
+          "sourceLabel": "NIMH: Eating disorders",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "myth": "People who binge eat just enjoy food too much.",
+          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
+          "sourceLabel": "NHS: Binge eating disorder overview",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "myth": "Only young women experience binge eating disorder.",
+          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
+          "sourceLabel": "NHS: Binge eating disorder overview",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "myth": "Being harsher on yourself will make it stop.",
+          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
+          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "myth": "Nothing can really help — you just have to live with it.",
+          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
+          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "signs": [
+          "You often feel unable to stop eating or feel out of control while eating",
+          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
+          "You feel deep guilt, sadness, or disgust with yourself after eating",
+          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
+          "You are worried about a family member or friend who shows these signs"
+        ],
+        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+      },
+      "sources": [
+        {
+          "id": "nhs-bed-overview",
+          "label": "Binge eating disorder — Overview",
+          "organization": "NHS (UK National Health Service)",
+          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "id": "nhs-bed-treatment",
+          "label": "Binge eating disorder — Treatment",
+          "organization": "NHS (UK National Health Service)",
+          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "id": "nimh-ed",
+          "label": "Eating Disorders health topic",
+          "organization": "National Institute of Mental Health (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "id": "who-mental-health",
+          "label": "Mental health: strengthening our response",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+        }
+      ]
+    },
+    {
+      "slug": "handling-stress-and-worry",
+      "title": "Stress, Worry and Low Mood",
+      "summary": "Plain-language guide to everyday stress, anxiety, and depression — simple daily steps that help and when to talk to a professional.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Feeling stressed, worried, or sad sometimes is a normal part of life. Your mind and body react to pressure, loss, money worries, illness, or big changes.",
+        "When heavy worry lasts for weeks and interrupts your daily life, it may be an anxiety disorder. When deep sadness, emptiness, or loss of interest in things you once loved lasts for most of the day for at least two weeks, it may be depression.",
+        "Both anxiety and depression are common, real health conditions — not signs of weakness. Talking with someone you trust and getting care from a health worker can make a real difference."
+      ],
+      "keyTips": [
+        {
+          "text": "Keep talking to people you trust — staying connected with friends, family, or community members protects your mental wellbeing.",
+          "sourceId": "who-depression",
+          "sourceLabel": "WHO: Depression",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
+        },
+        {
+          "text": "Try gentle daily movement like walking, stretching, or dancing to release built-up tension and lift your mood.",
+          "sourceId": "who-anxiety",
+          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+        },
+        {
+          "text": "Stick to regular sleep and rest routines as much as you can, because tired brains find worry harder to manage.",
+          "sourceId": "who-depression",
+          "sourceLabel": "WHO: Depression",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
+        },
+        {
+          "text": "Limit alcohol and avoid using unprescribed substances to cope with stress, as they can deepen low mood and anxiety over time.",
+          "sourceId": "who-depression",
+          "sourceLabel": "WHO: Depression",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
+        },
+        {
+          "text": "Take slow, steady breaths when worry spikes — breathing out slowly helps tell your nervous system that you are safe right now.",
+          "sourceId": "who-anxiety",
+          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Depression just means being lazy or ungrateful.",
+          "fact": "Depression is a recognized medical condition affecting mood, energy, sleep, and thinking. People cannot simply 'snap out of it' by trying harder.",
+          "sourceLabel": "WHO: Depression",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
+        },
+        {
+          "myth": "Talking about mental health makes feelings worse.",
+          "fact": "Speaking safely with a trusted person or trained professional reduces isolation and is often the first step toward feeling better.",
+          "sourceLabel": "WHO: Mental disorders",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        },
+        {
+          "myth": "Only adults face anxiety or depression.",
+          "fact": "Children, teenagers, and adults can all experience mental health struggles, and early care helps young people thrive.",
+          "sourceLabel": "WHO: Mental health",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Reach out to a doctor, clinic, or counsellor if:",
+        "signs": [
+          "Low mood, hopelessness, or heavy worry lasts more than two weeks",
+          "You lose interest in daily routines, school, work, or activities you used to enjoy",
+          "You have frequent racing heartbeat, panic feelings, or constant restlessness",
+          "Sleep is badly disrupted or you feel exhausted almost every day",
+          "You have any thoughts of self-harm or feel you cannot keep yourself safe"
+        ],
+        "urgentNote": "If you are in immediate danger or thinking about hurting yourself, tell someone near you and contact local emergency services right away."
+      },
+      "sources": [
+        {
+          "id": "who-depression",
+          "label": "Depressive disorder (depression) fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+        },
+        {
+          "id": "who-anxiety",
+          "label": "Anxiety disorders fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
+        },
+        {
+          "id": "who-mental-disorders",
+          "label": "Mental disorders fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        }
+      ]
+    }
+  ]
+}

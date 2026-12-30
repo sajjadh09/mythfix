@@ -1,0 +1,183 @@
+{
+  "slug": "symptoms-of-disease",
+  "title": "Symptoms of Disease",
+  "description": "Learn how to recognize important body signals and red-flag warning signs so you know when home care is enough and when to get urgent help.",
+  "icon": "activity",
+  "colorTheme": "coral",
+  "order": 6,
+  "topics": [
+    {
+      "slug": "fever-and-warning-signs",
+      "title": "Fever and Serious Warning Signs",
+      "summary": "What a fever really means, safe comfort steps at home, and the warning signs that call for urgent medical care.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "A fever is a temporary rise in body temperature. It is not a disease by itself — it is a signal that your body's immune system is working to fight an infection.",
+        "Many mild fevers come from common viral infections and improve with rest, fluids, and simple care. Other times, a fever can be the first sign of malaria, pneumonia, typhoid, or a serious infection called sepsis.",
+        "Instead of looking only at a thermometer number, always pay close attention to how the person looks, breathes, drinks, and responds."
+      ],
+      "keyTips": [
+        {
+          "text": "Offer plenty of clean fluids often, because fever makes the body lose water faster.",
+          "sourceId": "who-sepsis",
+          "sourceLabel": "WHO: Sepsis",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+        },
+        {
+          "text": "Keep the person comfortably dressed in light clothing in a cool, airy room — do not wrap someone with a high fever in heavy blankets.",
+          "sourceId": "who-pneumonia",
+          "sourceLabel": "WHO: Pneumonia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+        },
+        {
+          "text": "Check breathing in children with fever and cough — fast breathing or the lower chest pulling in when they breathe in is a warning sign of pneumonia.",
+          "sourceId": "who-pneumonia",
+          "sourceLabel": "WHO: Pneumonia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+        },
+        {
+          "text": "Watch for signs of sepsis — a life-threatening emergency where the body reacts dangerously to infection, causing confusion, fast breathing, or clammy skin.",
+          "sourceId": "who-sepsis",
+          "sourceLabel": "WHO: Sepsis",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "A fever should be 'sweated out' under thick blankets.",
+          "fact": "Heavy blankets trap heat and can make someone feel much worse or dehydrated. Light clothes and clean fluids help the body stay safer and more comfortable.",
+          "sourceLabel": "WHO: Sepsis",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+        },
+        {
+          "myth": "A fever always means you must start antibiotics right away.",
+          "fact": "Many fevers are caused by viruses or malaria, where antibiotics do not work. A health worker should find the cause first.",
+          "sourceLabel": "WHO: Antimicrobial resistance",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        },
+        {
+          "myth": "If the temperature drops briefly, the serious illness is gone.",
+          "fact": "Fever medicine can lower temperature temporarily without curing the underlying illness. Always watch breathing, alertness, and drinking.",
+          "sourceLabel": "WHO: Sepsis",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "signs": [
+          "Any fever in a newborn baby under 3 months old",
+          "Fast breathing, difficulty breathing, or lower chest pulling in",
+          "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
+          "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
+          "Seizures (fits), repeated vomiting, or inability to drink fluids",
+          "A fever lasting more than 3 days without a clear, mild cause"
+        ],
+        "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
+      },
+      "sources": [
+        {
+          "id": "who-sepsis",
+          "label": "Sepsis fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
+        },
+        {
+          "id": "who-pneumonia",
+          "label": "Pneumonia in children fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
+        },
+        {
+          "id": "who-amr",
+          "label": "Antimicrobial resistance fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        }
+      ]
+    },
+    {
+      "slug": "diarrhoea-and-dehydration",
+      "title": "Diarrhoea and Dehydration",
+      "summary": "Why replacing lost water and salts saves lives during diarrhoea, and how to spot dehydration early in children and adults.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Diarrhoea means passing loose or watery stools three or more times in a day. It is usually caused by an infection spread through unsafe drinking water, contaminated food, or poor hand hygiene.",
+        "The biggest danger of diarrhoea is dehydration — losing too much water and essential salts from the body. Young children and older adults can become dehydrated very quickly.",
+        "Most cases can be treated safely and effectively with oral rehydration salts (ORS) mixed in clean water, plus regular feeding and zinc supplements for children when advised by a health worker."
+      ],
+      "keyTips": [
+        {
+          "text": "Give oral rehydration salts (ORS) mixed with safe, clean water after every loose stool to replace lost water and salts.",
+          "sourceId": "who-diarrhoea",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "text": "Keep breastfeeding babies and keep offering regular nourishing food to older children and adults during recovery.",
+          "sourceId": "who-diarrhoea",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "text": "Ask a clinic about zinc tablets for children with diarrhoea — zinc helps shorten the illness and keeps future episodes milder.",
+          "sourceId": "who-diarrhoea",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "text": "Prevent diarrhoea with safe drinking water, handwashing with soap, clean toilets, and rotavirus vaccination for babies.",
+          "sourceId": "who-diarrhoea",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Stop giving water and food so the diarrhoea will dry up.",
+          "fact": "Stopping fluids is dangerous and can cause deadly dehydration. Keep replacing fluids with ORS and continue gentle feeding.",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "myth": "Sweet fizzy drinks or energy drinks are just as good as ORS.",
+          "fact": "Fizzy drinks have too much sugar and the wrong balance of salts, which can actually pull more water into the gut and worsen diarrhoea.",
+          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "myth": "Typhoid and all stomach bugs look identical and need home leftover pills.",
+          "fact": "A clinic should evaluate persistent fever with stomach illness (like typhoid) so the right tested treatment is used safely.",
+          "sourceLabel": "WHO: Typhoid",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "signs": [
+          "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
+          "Little or no urine for several hours, or very dark yellow urine",
+          "Unusual sleepiness, irritability, dizziness, or confusion",
+          "Blood in the stool or a high fever alongside diarrhoea",
+          "Constant vomiting that makes it impossible to keep ORS down",
+          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-diarrhoea",
+          "label": "Diarrhoeal disease fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "id": "who-typhoid",
+          "label": "Typhoid fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "hygiene",
+  "title": "Hygiene",
+  "description": "Simple everyday habits with soap, clean water, and safe kitchens that prevent hundreds of infections before they start.",
+  "icon": "droplets",
+  "colorTheme": "mint",
+  "order": 7,
+  "topics": [
+    {
+      "slug": "handwashing-and-clean-water",
+      "title": "Handwashing and Clean Water",
+      "summary": "How clean hands, safe drinking water, and good sanitation protect entire families from stomach and breathing infections.",
+      "readingTimeMinutes": 3,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Many germs that cause diarrhoea, cholera, typhoid, and respiratory infections are completely invisible to the eye. They travel easily on unwashed hands, unsafe water, and dirty surfaces.",
+        "Washing your hands well with soap and clean running water breaks that chain of germs. It is one of the simplest, lowest-cost, and most effective ways to stay healthy.",
+        "Using clean, covered storage for drinking water and keeping toilets clean and separate from water sources further protects your whole neighbourhood."
+      ],
+      "keyTips": [
+        {
+          "text": "Wash hands with soap and clean running water after using the toilet, after changing diapers, before preparing food, and before eating.",
+          "sourceId": "who-water",
+          "sourceLabel": "WHO: Drinking-water",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "text": "Scrub all parts of your hands — palms, backs of hands, between fingers, and under fingernails — then rinse and dry with a clean cloth or air dry.",
+          "sourceId": "who-sanitation",
+          "sourceLabel": "WHO: Sanitation",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+        },
+        {
+          "text": "If you are unsure whether water is safe to drink, boil it (let it reach a rolling boil) or use an approved water filter or treatment tablets.",
+          "sourceId": "who-water",
+          "sourceLabel": "WHO: Drinking-water",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "text": "Store drinking water in clean, covered containers with a narrow opening or tap so hands and cups do not dip inside.",
+          "sourceId": "who-water",
+          "sourceLabel": "WHO: Drinking-water",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "text": "Keep toilets clean and dispose of child waste safely into a toilet or latrine so flies and rain do not carry germs to food or water.",
+          "sourceId": "who-sanitation",
+          "sourceLabel": "WHO: Sanitation",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Clear, cool water is always safe to drink.",
+          "fact": "Harmful bacteria, viruses, and parasites are invisible. Even water that looks sparkling clear can carry germs if it has not been treated or protected.",
+          "sourceLabel": "WHO: Drinking-water",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "myth": "Rinsing hands quickly with plain water is enough if they look clean.",
+          "fact": "Plain water leaves oily dirt and many germs behind. Soap lifts germs off your skin so water can wash them away.",
+          "sourceLabel": "WHO: Sanitation",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+        },
+        {
+          "myth": "Scented or very expensive soap kills far more germs than plain bar soap.",
+          "fact": "Ordinary bar or liquid soap works extremely well when you rub your hands thoroughly and rinse with clean water.",
+          "sourceLabel": "WHO: Sanitation",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "signs": [
+          "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
+          "A fever that keeps rising after drinking unsafe water or eating suspicious food",
+          "Yellowing of the eyes or skin, or very dark urine",
+          "Skin sores, redness, or swelling that feels warm or gets worse"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-water",
+          "label": "Drinking-water fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "id": "who-sanitation",
+          "label": "Sanitation fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+        }
+      ]
+    },
+    {
+      "slug": "safe-food-handling",
+      "title": "Safe Food Handling",
+      "summary": "Five simple kitchen habits from WHO to prevent food poisoning and keep every home meal safe.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Unsafe food contaminated by harmful bacteria, viruses, parasites, or chemicals can cause more than 200 different illnesses — from mild stomach upset to serious infections.",
+        "Good news: almost all foodborne illnesses at home can be prevented with five simple habits recommended by the World Health Organization.",
+        "Those five keys are: keep clean, separate raw and cooked food, cook food thoroughly, keep food at safe temperatures, and use safe water and fresh raw ingredients."
+      ],
+      "keyTips": [
+        {
+          "text": "Keep clean: wash your hands, knives, cutting boards, and kitchen counters well before and after touching food.",
+          "sourceId": "who-food",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "text": "Separate raw and cooked food: keep raw meat, poultry, and fish away from ready-to-eat foods like salads, bread, or fruit.",
+          "sourceId": "who-food",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "text": "Cook thoroughly: make sure meats, eggs, soups, and stews are cooked all the way through and steaming hot before serving.",
+          "sourceId": "who-food",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "text": "Keep food at safe temperatures: do not leave cooked food sitting out at room temperature for hours; refrigerate leftovers promptly and reheat thoroughly before eating.",
+          "sourceId": "who-food",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "text": "Use safe water and raw materials: wash fruits and vegetables with clean water, choose fresh foods, and check expiry dates on packaged items.",
+          "sourceId": "who-food",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "If food smells and looks fine, it is always safe to eat.",
+          "fact": "Many dangerous food germs do not change the smell, taste, or look of food at all. Proper cooking and temperature storage keep food safe.",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "myth": "Washing raw chicken removes germs safely.",
+          "fact": "Splashing water actually spreads bacteria around the sink and nearby foods. Cooking chicken thoroughly is what kills the germs.",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        },
+        {
+          "myth": "Reheating spoiled leftovers kills everything dangerous.",
+          "fact": "Some bacteria leave heat-resistant toxins behind when food sits out too long. Throw out food you are unsure about.",
+          "sourceLabel": "WHO: Food safety",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "signs": [
+          "High fever or severe belly cramps",
+          "Bloody stools or diarrhoea that lasts more than a couple of days",
+          "Repeated vomiting so you cannot keep fluids down",
+          "Signs of dehydration (dry mouth, dizziness, very little urine)",
+          "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-food",
+          "label": "Food safety fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ]
+    }
+  ]
+}

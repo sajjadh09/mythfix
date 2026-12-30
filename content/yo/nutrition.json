@@ -1,0 +1,168 @@
+{
+  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
+  "slug": "nutrition",
+  "title": "Nutrition",
+  "description": "Clear, practical facts about nourishing foods, vitamins, and minerals — backed by public health guidance.",
+  "icon": "apple",
+  "colorTheme": "sage",
+  "order": 2,
+  "topics": [
+    {
+      "slug": "everyday-balanced-meals",
+      "title": "Everyday Balanced Meals",
+      "summary": "Simple building blocks for everyday meals using fruits, vegetables, beans, whole grains, and safe fats.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Good nutrition does not require expensive imported foods or complicated rules. A nourishing way of eating simply means enjoying a variety of everyday foods that give your body energy, strength, and protection against illness.",
+        "Local fruits, leafy greens, vegetables, beans, lentils, nuts, eggs, fish, and whole grains all work together to keep your heart, brain, muscles, and immune system working well.",
+        "Eating fewer heavily packaged foods high in salt and added sugar — and choosing clean water as your main drink — helps protect long-term health at every stage of life."
+      ],
+      "keyTips": [
+        {
+          "text": "Include a colourful mix of fruits and vegetables in your meals throughout the week, whether fresh, cooked, or locally grown.",
+          "sourceId": "who-diet",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "text": "Add beans, lentils, peas, nuts, and whole grains like millet, oats, brown rice, or maize for steady energy and fibre.",
+          "sourceId": "who-diet",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "text": "Season meals with herbs, garlic, ginger, or spices so you can enjoy rich flavour while using less added salt and salty seasoning cubes.",
+          "sourceId": "who-diet",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "text": "Drink safe, clean water more often than sweet fizzy drinks, packaged juices, or sweetened teas.",
+          "sourceId": "who-diet",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "text": "Cook with small amounts of unsaturated plant oils (such as groundnut, sunflower, olive, or soybean oil) rather than hard fats high in trans fats.",
+          "sourceId": "who-diet",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Healthy food is always expensive and only found in supermarkets.",
+          "fact": "Everyday local staples like beans, leafy greens, seasonal fruits, groundnuts, sweet potatoes, and eggs are often affordable and packed with nutrients.",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "myth": "Packaged fruit juices are just as healthy as whole fruit.",
+          "fact": "Whole fruit contains fibre and natural nutrients that help your body use its sugar slowly. Packaged drinks often contain lots of added sugar with little fibre.",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        },
+        {
+          "myth": "Sea salt or pink salt is completely harmless compared to regular salt.",
+          "fact": "All types of salt contain sodium. Eating too much sodium from any type of salt can raise blood pressure over time.",
+          "sourceLabel": "WHO: Healthy diet",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "signs": [
+          "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
+          "You feel tired, dizzy, or weak for weeks even when eating regularly",
+          "A child seems unusually slow to grow or loses interest in eating",
+          "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-diet",
+          "label": "Healthy diet fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+        }
+      ]
+    },
+    {
+      "slug": "understanding-iron-and-anaemia",
+      "title": "Iron and Anaemia",
+      "summary": "Why your body needs iron to carry oxygen, common signs of low iron, and simple foods that help your body absorb it.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Iron is a mineral your body uses to make red blood cells. Those blood cells carry oxygen from your lungs to every part of your body, giving you energy to think, learn, work, and play.",
+        "When your body does not have enough healthy red blood cells or haemoglobin, it is called anaemia. Anaemia is very common, especially among young children, teenage girls, and pregnant women.",
+        "People with anaemia may feel unusually tired, weak, dizzy, or short of breath easily. Because many things can cause anaemia — including low iron, infections, or malaria — a simple blood test at a clinic is the best way to know for sure."
+      ],
+      "keyTips": [
+        {
+          "text": "Eat iron-rich foods regularly, such as beans, lentils, dark leafy greens, eggs, fish, liver, or lean meat.",
+          "sourceId": "who-anaemia",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        },
+        {
+          "text": "Pair plant-based iron foods (like beans and greens) with vitamin C foods such as oranges, mangoes, tomatoes, or peppers to help your body absorb more iron.",
+          "sourceId": "who-anaemia",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        },
+        {
+          "text": "If you are pregnant or have heavy monthly periods, ask your health worker whether iron and folic acid tablets are right for you.",
+          "sourceId": "who-anaemia",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        },
+        {
+          "text": "Prevent infections that can contribute to anaemia, such as malaria and intestinal worms, by using mosquito nets and practising good hygiene.",
+          "sourceId": "who-anaemia",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Feeling exhausted all the time is just laziness or normal life.",
+          "fact": "Ongoing tiredness, dizziness, or pale inner eyelids can be signs of anaemia — a treatable medical condition that a clinic can check quickly.",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        },
+        {
+          "myth": "Only people who eat very little can get anaemia.",
+          "fact": "Anaemia can happen even when you eat full meals if foods are low in iron, if your body has trouble absorbing it, or because of blood loss or infections like malaria.",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        },
+        {
+          "myth": "Everyone should take strong iron pills without asking a doctor.",
+          "fact": "Too much iron can be harmful, especially for children or people with certain blood conditions. Always check with a health worker before taking supplements.",
+          "sourceLabel": "WHO: Anaemia",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Visit a clinic for a check-up if you notice:",
+        "signs": [
+          "Constant tiredness or weakness that does not improve with rest",
+          "Dizziness, frequent headaches, or feeling faint when standing up",
+          "Shortness of breath during everyday activities",
+          "Very pale skin, lips, gums, or inside of the lower eyelids",
+          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-anaemia",
+          "label": "Anaemia fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+        }
+      ]
+    }
+  ]
+}

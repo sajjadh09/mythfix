@@ -1,0 +1,195 @@
+{
+  "slug": "common-illnesses",
+  "title": "Common Illnesses",
+  "description": "Simple, trusted guides for everyday illnesses like seasonal flu and malaria — how they spread, how to care for yourself, and when to get help.",
+  "icon": "thermometer",
+  "colorTheme": "teal",
+  "order": 1,
+  "topics": [
+    {
+      "slug": "seasonal-flu",
+      "title": "Seasonal Flu (Influenza)",
+      "summary": "What the flu is, how to recover safely at home, and why antibiotics do not treat viral infections.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Seasonal flu is an infection caused by a virus that affects your nose, throat, and sometimes your lungs. It spreads easily through tiny droplets when someone with the flu coughs, sneezes, or talks.",
+        "Common signs include fever, cough, sore throat, runny nose, muscle aches, headache, and feeling very tired. Most healthy people start to feel better within about a week, though a cough or tiredness can last a little longer.",
+        "Because the flu is caused by a virus and not bacteria, antibiotics will not cure it. Rest, fluids, and simple comfort care help your body recover while protecting the people around you."
+      ],
+      "keyTips": [
+        {
+          "text": "Rest at home when you feel unwell so your body can recover and you do not spread the virus to family, classmates, or coworkers.",
+          "sourceId": "who-flu",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "text": "Cover your mouth and nose with a tissue or the bend of your elbow when you cough or sneeze, then throw used tissues away.",
+          "sourceId": "who-flu",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "text": "Wash your hands often with soap and clean water, especially after coughing, sneezing, or blowing your nose.",
+          "sourceId": "who-flu",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "text": "Drink plenty of clean fluids like water, broth, or warm tea to stay hydrated while you have a fever.",
+          "sourceId": "who-flu",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "text": "Do not take antibiotics for the flu unless a doctor prescribes them for a separate bacterial infection. Taking antibiotics when you do not need them makes medicines less effective over time.",
+          "sourceId": "who-amr",
+          "sourceLabel": "WHO: Antimicrobial resistance",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        },
+        {
+          "text": "Ask your clinic about the yearly flu vaccine, especially if you are pregnant, older, have a long-term illness, or care for young children.",
+          "sourceId": "who-flu",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "Antibiotics help you get over the flu faster.",
+          "fact": "Antibiotics only kill bacteria. The flu is caused by a virus, so antibiotics do not treat it and can cause harmful side effects and drug resistance.",
+          "sourceLabel": "WHO: Antimicrobial resistance",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        },
+        {
+          "myth": "The flu is just a harmless cold.",
+          "fact": "The flu usually comes on more suddenly and feels stronger than a cold. For older adults, pregnant women, young children, and people with health conditions, it can cause serious illness.",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "myth": "You only catch the flu by going outside in cold or rainy weather.",
+          "fact": "Cold air alone cannot give you the flu. You catch the flu from another person's virus droplets, often indoors where people sit close together.",
+          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Get medical care right away if you or someone you care for has any of these signs:",
+        "signs": [
+          "Trouble breathing, fast breathing, or shortness of breath",
+          "Pain or pressure in the chest",
+          "Dizziness, confusion, or trouble waking up",
+          "A high fever that lasts more than a few days or comes back after improving",
+          "Signs of severe dehydration, such as very little urine or being unable to keep fluids down",
+          "Flu symptoms in a pregnant woman, a baby, an older adult, or someone with asthma, heart disease, or diabetes"
+        ]
+      },
+      "sources": [
+        {
+          "id": "who-flu",
+          "label": "Influenza (seasonal) fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
+        },
+        {
+          "id": "who-amr",
+          "label": "Antimicrobial resistance fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        }
+      ]
+    },
+    {
+      "slug": "malaria-basics",
+      "title": "Malaria",
+      "summary": "How mosquitoes spread malaria, simple ways to protect your family, and why early testing and full treatment matter.",
+      "readingTimeMinutes": 4,
+      "lastReviewed": "2026-12-30",
+      "simpleExplanation": [
+        "Malaria is a serious illness caused by tiny parasites that enter the body through the bite of an infected female Anopheles mosquito. It does not spread directly from one person to another like a cold or flu.",
+        "Symptoms usually appear 10 to 15 days after the mosquito bite. Early signs can include fever, chills, headache, sweating, body aches, nausea, and feeling weak.",
+        "Malaria is preventable and curable when caught early. Quick testing at a clinic and completing the full course of prescribed medicine save lives — especially for young children and pregnant women."
+      ],
+      "keyTips": [
+        {
+          "text": "Sleep under an insecticide-treated mosquito net every night, making sure the edges are tucked safely around the bed.",
+          "sourceId": "who-malaria",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "text": "Clear or cover standing water around your home — such as old tires, buckets, and clogged drains — where mosquitoes lay eggs.",
+          "sourceId": "who-vectors",
+          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
+        },
+        {
+          "text": "If you get a fever, ask for a malaria test (a quick blood test) at a clinic before starting treatment, so you receive the right medicine.",
+          "sourceId": "who-malaria",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "text": "Finish every dose of malaria medicine prescribed by your health worker, even if your fever goes away early.",
+          "sourceId": "who-malaria",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "text": "Use window screens or wear long-sleeved light clothing in the evening when malaria-carrying mosquitoes are most active.",
+          "sourceId": "who-vectors",
+          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
+        }
+      ],
+      "mythsVsFacts": [
+        {
+          "myth": "You can catch malaria from standing in the sun, eating oily food, or drinking cold water.",
+          "fact": "Malaria is only spread by infected mosquitoes (and very rarely through blood transfusions or from mother to baby). Sun, food, and weather do not cause malaria.",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "myth": "Every fever means malaria, so you do not need a test.",
+          "fact": "Many illnesses cause fever. A quick blood test confirms whether it is malaria so you get the right care quickly and do not miss another serious illness.",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "myth": "Once the fever drops, you can stop taking the medicine and save the rest.",
+          "fact": "Stopping early leaves parasites alive in your body, so the illness can return worse than before and medicines can stop working as well.",
+          "sourceLabel": "WHO: Malaria",
+          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "whenToSeeDoctor": {
+        "intro": "Go to a clinic or hospital urgently if you have a fever in a malaria area and notice any of these danger signs:",
+        "signs": [
+          "Extreme tiredness, confusion, or trouble staying awake",
+          "Repeated vomiting or being unable to drink liquids",
+          "Fast or difficult breathing",
+          "Seizures (fits or convulsions)",
+          "Yellow eyes or skin, or very dark urine",
+          "Any fever in a child under 5 years old or in a pregnant woman"
+        ],
+        "urgentNote": "Severe malaria can get worse very quickly. Seeking care within 24 hours of a fever starting can be life-saving."
+      },
+      "sources": [
+        {
+          "id": "who-malaria",
+          "label": "Malaria fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "id": "who-vectors",
+          "label": "Vector-borne diseases fact sheet",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
+        }
+      ]
+    }
+  ]
+}

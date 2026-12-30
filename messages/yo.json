@@ -1,0 +1,80 @@
+{
+  "_todo": "TODO: Translate UI strings into Yoruba (Yorùbá). Currently showing English text.",
+  "brand": {
+    "name": "MythFix",
+    "tagline": "Trusted health facts in simple words"
+  },
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "languageLabel": "Language",
+    "skipToContent": "Skip to main content"
+  },
+  "translationNotice": {
+    "show": "true",
+    "text": "TODO: Yoruba (Yorùbá) translation is coming soon. Showing English text for now."
+  },
+  "home": {
+    "metaTitle": "MythFix — Reliable Health Info in Simple Words",
+    "metaDescription": "Multilingual, plain-language health education where every tip links directly to a trusted source like WHO, NHS, and NIMH.",
+    "heroEyebrow": "Hack The Cure · Health Education & Misinformation",
+    "heroTitle": "Reliable health facts, written in simple words.",
+    "heroSubtitle": "Clear answers organised by topic. Every tip links directly to a trusted public health source like WHO, NHS, or NIMH.",
+    "searchPlaceholder": "Search topics or myths...",
+    "searchLabel": "Search health topics",
+    "searchClear": "Clear search",
+    "searchNoResultsTitle": "No matching topics yet",
+    "searchNoResultsHint": "Try searching for \"flu\", \"malaria\", \"binge\", \"vaccines\", or \"handwashing\".",
+    "searchResultsCount": "{count, plural, one {# topic found} other {# topics found}}",
+    "categoriesHeading": "Explore health categories",
+    "categoriesSubtitle": "Choose a topic area below to read simple explanations, practical tips, and myths vs facts.",
+    "topicCount": "{count, plural, one {# topic} other {# topics}}",
+    "featuredEyebrow": "Featured guide · Mental Health",
+    "featuredCta": "Read this guide",
+    "trustHeading": "Why you can trust this guide",
+    "trustPoint1Title": "Plain, kind language",
+    "trustPoint1Text": "Written without confusing medical jargon, guilt, or blame — easy to read on any phone.",
+    "trustPoint2Title": "Every tip is sourced",
+    "trustPoint2Text": "Each key tip links straight to official guidance from WHO, NHS, or NIMH so you can check it yourself.",
+    "trustPoint3Title": "Built for many languages",
+    "trustPoint3Text": "Structured in simple JSON files so communities can translate and add new topics easily."
+  },
+  "category": {
+    "backHome": "Back to all categories",
+    "topicsHeading": "Topics in {category}",
+    "readTopic": "Read guide",
+    "minutesRead": "{minutes} min read",
+    "emptyState": "No topics have been added to this category yet. Add a topic inside /content to see it here."
+  },
+  "topic": {
+    "backToCategory": "Back to {category}",
+    "minutesRead": "{minutes} min read",
+    "lastReviewed": "Reviewed {date}",
+    "explanationHeading": "In simple words",
+    "tipsHeading": "Key tips",
+    "tipsSubtitle": "Every tip links directly to its trusted public health source.",
+    "sourcePrefix": "Source",
+    "mythsHeading": "Myths vs Facts",
+    "mythsSubtitle": "Common rumours checked against reliable medical evidence.",
+    "mythLabel": "Myth",
+    "factLabel": "Fact",
+    "doctorHeading": "When to see a doctor",
+    "sourcesHeading": "Trusted sources",
+    "sourcesSubtitle": "Read the full official guidance behind this page.",
+    "moreInCategory": "More in {category}",
+    "brainEveryday": "In everyday life",
+    "brainInBinge": "In binge eating"
+  },
+  "footer": {
+    "mission": "Reliable health information in simple words, built for Hack The Cure (Health Education and Misinformation track).",
+    "teamLabel": "Team",
+    "teamName": "Myth Busters",
+    "disclaimer": "Educational information only. MythFix does not replace personal advice, diagnosis, or treatment from a qualified doctor or health worker.",
+    "sourcesNote": "All tips link directly to trusted public health sources including WHO, NHS, and NIMH."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "We could not find that health guide. Try returning home to browse all categories.",
+    "cta": "Go to home page"
+  }
+}
