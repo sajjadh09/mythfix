@@ -64,12 +64,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ìhùwàsí líle sí abẹ́rẹ́ àjẹsára ṣọ̀wọ́n gan-an, ṣùgbọ́n bá òṣìṣẹ́ ìlera sọ̀rọ̀ tàbí wá ìtọ́jú pàjáwìrì tí ẹnìkan bá ní èyí lẹ́yìn abẹ́rẹ́:",
+        "intro": "Ìṣesí líle sí abẹ́rẹ́ àjẹsára kò wọ́pọ̀ rárá. Bá òṣìṣẹ́ ìlera sọ̀rọ̀ bí:",
         "signs": [
-          "Ìṣòro mímí, mímí tó ń dún bí fèrè, tàbí wíwú ojú, ètè, tàbí ọ̀fun",
           "Ibà gíga gan-an tí kò lọ sílẹ̀ lẹ́yìn ọjọ́ méjì",
-          "Oorun tó pọ̀ jọjọ, ìdàrúdàpọ̀ ọkàn, tàbí gìrì",
           "Àníyàn tàbí ìbéèrè èyíkéyìí kí o tó gba àjẹsára — inú nọ́ọ̀sì àti dókítà máa ń dùn láti ṣàlàyé ohun tí o lè retí"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí ẹnìkan bá ní èyí lẹ́yìn abẹ́rẹ́ àjẹsára:",
+        "urgentSigns": [
+          "Ìṣòro mímí, mímí tó ń dún bí fèrè, tàbí wíwú ojú, ètè, tàbí ọ̀fun",
+          "Oorun tó pọ̀ jọjọ, ìdàrúdàpọ̀ ọkàn, tàbí gìrì"
         ]
       },
       "sources": [
@@ -139,13 +142,16 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Wá ìtọ́jú ìṣègùn lẹ́sẹ̀kẹsẹ̀ tí ẹni tó ní èélá bá ní:",
+        "intro": "Lọ rí òṣìṣẹ́ ìlera láìpẹ́ bí ẹni tó ní ìgbóná (measles) bá ní:",
         "signs": [
+          "Etí ríro tàbí omi tó ń jáde láti etí"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí ẹni tó ní ìgbóná (measles) bá ní:",
+        "urgentSigns": [
           "Mímí kíákíá, ìṣòro mímí, tàbí ikọ́ tó ń burú sí i (ó lè jẹ́ òtútù àyà)",
           "Ìdàrúdàpọ̀ ọkàn, ọrùn líle, oorun tó pọ̀ jọjọ, tàbí gìrì",
           "Ìgbẹ́ gbuuru líle tàbí àìlè mu omi",
-          "Ojú ríro, ojú pípọ́n gan-an, tàbí àyípadà òjijì nínú ìríran",
-          "Etí ríro tàbí omi tó ń jáde láti etí"
+          "Ojú ríro, ojú pípọ́n gan-an, tàbí àyípadà òjijì nínú ìríran"
         ]
       },
       "sources": [

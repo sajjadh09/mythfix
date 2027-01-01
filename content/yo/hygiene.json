@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí ilé ìwòsàn tí ẹnikẹ́ni nínú ilé rẹ bá ní àmì àìsàn tó jẹ mọ́ omi tàbí àìmọ́tótó:",
+        "intro": "Lọ sí kíníìkì láìpẹ́ bí ẹnikẹ́ni nínú ilé rẹ bá ní àmì àìsàn tó jẹ mọ́ omi tàbí ìmọ́tótó:",
         "signs": [
           "Ìgbẹ́ gbuuru olómi lemọ́lemọ́, inú rírun, tàbí ẹ̀bi lemọ́lemọ́",
           "Ibà tó ń ga sí i lẹ́yìn mímu omi tí kò láàbò tàbí jíjẹ oúnjẹ tí a fura sí",
           "Ojú tàbí awọ ara tó ń pọ́n, tàbí ìtọ̀ tó dúdú gan-an",
           "Egbò ara, pípọ́n, tàbí wíwú tó gbóná tàbí tó ń burú sí i"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
+          "Oorun púpọ̀ tàbí ìṣòro láti jí, ojú tó wọnú, tàbí àìlè mu nǹkan lẹ́yìn ìgbẹ́ gbuuru tàbí èébì"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Àìsàn ìgbẹ́ gbuuru",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+          }
         ]
       },
       "sources": [
@@ -157,13 +167,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Wá ìrànlọ́wọ́ ìṣègùn lẹ́yìn tí o bá fura sí májèlé oúnjẹ tí o bá rí:",
+        "intro": "Lọ rí òṣìṣẹ́ ìlera láìpẹ́ lẹ́yìn tí o bá fura sí májèlé oúnjẹ bí o bá ṣàkíyèsí:",
         "signs": [
-          "Ibà gíga tàbí inú rírun tó le",
-          "Ìgbẹ́ ẹlẹ́jẹ̀ tàbí ìgbẹ́ gbuuru tó pẹ́ ju ọjọ́ méjì lọ",
-          "Ẹ̀bi lemọ́lemọ́ tí o kò fi lè dá omi dúró nínú",
-          "Àmì pé omi ń gbẹ nínú ara (ẹnu gbígbẹ, òòyì, ìtọ̀ tó kéré jọjọ)",
-          "Àmì àìsàn lára aboyún, ọmọdé, àgbàlagbà, tàbí ẹni tí agbára ìdènà àìsàn ara rẹ̀ kò lágbára"
+          "Ibà gíga tàbí ìrora ikùn tó le",
+          "Ìgbẹ́ gbuuru tó ju ọjọ́ méjì lọ",
+          "Àmì àìsàn lára obìnrin aboyún, ọmọdé, àgbàlagbà, tàbí ẹni tí agbára ìdènà àìsàn ara rẹ̀ kò lágbára"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
+          "Ẹ̀jẹ̀ nínú ìgbẹ́",
+          "Èébì léraléra tí o kò fi lè mú omi dúró nínú",
+          "Àmì pé omi ń gbẹ nínú ara (ẹnu gbígbẹ, òòyì, ìtọ̀ díẹ̀ gan-an)"
         ]
       },
       "sources": [

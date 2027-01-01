@@ -76,14 +76,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Wá ìtọ́jú ìṣègùn lẹ́sẹ̀kẹsẹ̀ tí ìwọ tàbí ẹni tí o ń tọ́jú bá ní èyíkéyìí nínú àwọn àmì wọ̀nyí:",
+        "intro": "Lọ rí òṣìṣẹ́ ìlera láìpẹ́ bí:",
         "signs": [
+          "Ibà gíga tó pẹ́ ju ọjọ́ díẹ̀ lọ tàbí tó padà lẹ́yìn tí ara ti yá díẹ̀",
+          "Àmì ọ̀fìnkìn lára aboyún, ọmọ ọwọ́, àgbàlagbà, tàbí ẹni tó ní ikọ́ fée (asthma), àìsàn ọkàn, tàbí àtọ̀gbẹ"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
           "Ìṣòro mímí, mímí kíákíá, tàbí èémí kíkúrú",
           "Ìrora tàbí ìfúnpọ̀ nínú àyà",
           "Òòyì, ìdàrúdàpọ̀ ọkàn, tàbí ìṣòro láti jí",
-          "Ibà gíga tó pẹ́ ju ọjọ́ díẹ̀ lọ tàbí tó padà lẹ́yìn tí ara ti yá díẹ̀",
-          "Àmì pé omi ti gbẹ nínú ara gan-an, bíi ìtọ̀ tó kéré jọjọ tàbí kí omi tí a mu má dúró",
-          "Àmì ọ̀fìnkìn lára aboyún, ọmọ ọwọ́, àgbàlagbà, tàbí ẹni tó ní ikọ́ fée (asthma), àìsàn ọkàn, tàbí àtọ̀gbẹ"
+          "Àmì pé omi ti gbẹ nínú ara gan-an, bíi ìtọ̀ tó kéré jọjọ tàbí kí omi tí a mu má dúró"
         ]
       },
       "sources": [
@@ -165,14 +168,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí ilé ìwòsàn ní kíákíá tí o bá ní ibà ní agbègbè tí ibà ẹ̀fọn wà, tí o sì rí èyíkéyìí nínú àwọn àmì ewu wọ̀nyí:",
+        "intro": "Bí o bá ní ibà ní agbègbè tí ibà (malaria) wà, lọ ṣe àyẹ̀wò ní kíníìkì láàárín wákàtí 24. Lọ ní kíákíá jù bẹ́ẹ̀ lọ fún:",
         "signs": [
+          "Ibà èyíkéyìí lára ọmọ tí kò tíì pé ọdún 5 tàbí lára aboyún"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
           "Àárẹ̀ tó pọ̀ jọjọ, ìdàrúdàpọ̀ ọkàn, tàbí ìṣòro láti wà lójúfò",
           "Ẹ̀bi lemọ́lemọ́ tàbí àìlè mu omi",
           "Mímí kíákíá tàbí mímí tó ṣòro",
           "Gìrì (ara gbígbọ̀n tàbí ìwárìrì)",
-          "Ojú tàbí awọ ara tó pọ́n, tàbí ìtọ̀ tó dúdú gan-an",
-          "Ibà èyíkéyìí lára ọmọ tí kò tíì pé ọdún 5 tàbí lára aboyún"
+          "Ojú tàbí awọ ara tó pọ́n, tàbí ìtọ̀ tó dúdú gan-an"
         ],
         "urgentNote": "Ibà ẹ̀fọn líle lè burú sí i kíákíá gan-an. Wíwá ìtọ́jú láàárín wákàtí 24 tí ibà bá bẹ̀rẹ̀ lè gba ẹ̀mí là."
       },

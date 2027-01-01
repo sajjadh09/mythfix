@@ -70,8 +70,10 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí ilé ìwòsàn lẹ́sẹ̀kẹsẹ̀ nígbà oyún tàbí lẹ́yìn ìbímọ tí:",
-        "signs": [
+        "intro": "Lọ sí gbogbo àyẹ̀wò oyún (antenatal), kí o sì bẹ̀rẹ̀ ní kùtùkùtù bí o ti lè ṣe tó nínú oyún.",
+        "signs": [],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí, nígbà oyún tàbí lẹ́yìn ìbímọ, bí:",
+        "urgentSigns": [
           "Ẹ̀jẹ̀ èyíkéyìí bá ń jáde láti ojú ara tàbí omi bá ń jò",
           "Ẹ̀fọ́rí líle tí kò lọ, ìríran tí kò ṣe kedere, tàbí rírí àmì-àmì níwájú ojú",
           "Ojú tàbí ọwọ́ bá wú lójijì",
@@ -159,11 +161,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Gbé ọmọ ọwọ́ tàbí ọmọdé lọ sọ́dọ̀ òṣìṣẹ́ ìlera lẹ́sẹ̀kẹsẹ̀ tí:",
+        "intro": "Gbé ọmọ ọwọ́ tàbí ọmọdé lọ sọ́dọ̀ òṣìṣẹ́ ìlera láìpẹ́ tí:",
         "signs": [
+          "Ó bá ní ibà"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí tí ọmọ náà bá:",
+        "urgentSigns": [
           "Oorun bá ń kùn ún jù tàbí ó ṣe aláìlágbára jù láti jí fún oúnjẹ, tàbí ó kọ̀ láti mu nǹkan",
           "Ó bá ń bì gbogbo ohun tí ó jẹ tàbí mu",
-          "Ó bá ní ibà (pàápàá ibà èyíkéyìí lára ọmọ tuntun tí kò tíì pé oṣù 3)",
+          "Ó bá jẹ́ ọmọ tuntun tí kò tíì pé oṣù 3 tó ní ibà èyíkéyìí",
           "Ó bá ń mí kíákíá tàbí ó ń mí pẹ̀lú ìṣòro, tàbí àyà rẹ̀ ń wọnú nígbà tí ó bá ń mí",
           "Ìtẹ́dìí rẹ̀ kò bá fi bẹ́ẹ̀ tutù tàbí ó ní àmì pé omi ń gbẹ nínú ara",
           "Gìrì bá mú un"

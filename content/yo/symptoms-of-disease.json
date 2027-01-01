@@ -64,14 +64,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Wá ìtọ́jú ìṣègùn pàjáwìrì lẹ́sẹ̀kẹsẹ̀ tí ibà bá wá pẹ̀lú èyíkéyìí nínú àwọn àmì wọ̀nyí:",
+        "intro": "Lọ rí òṣìṣẹ́ ìlera láìpẹ́ bí:",
         "signs": [
+          "Ibà tó pẹ́ ju ọjọ́ 3 lọ láìsí ìdí kékeré tó ṣe kedere"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí ibà bá wá pẹ̀lú:",
+        "urgentSigns": [
           "Ibà èyíkéyìí lára ọmọ tuntun tí kò tíì pé oṣù 3",
           "Mímí kíákíá, ìṣòro mímí, tàbí kí ìsàlẹ̀ àyà máa wọnú",
           "Ìdàrúdàpọ̀ ọkàn, ọ̀rọ̀ tí kò yọ dáadáa, ẹ̀fọ́rí líle, ọrùn líle, tàbí ìṣòro láti jí",
           "Awọ ara tó funfun, tó ní àmì-àmì, tàbí èérú ara tí kò pòórá nígbà tí a bá tẹ̀ ẹ́",
-          "Gìrì, ẹ̀bi lemọ́lemọ́, tàbí àìlè mu omi",
-          "Ibà tó pẹ́ ju ọjọ́ 3 lọ láìsí ìdí kékeré tó ṣe kedere"
+          "Gìrì, ẹ̀bi lemọ́lemọ́, tàbí àìlè mu omi"
         ],
         "urgentNote": "Gbẹ́kẹ̀lé ọkàn rẹ — tí ẹnìkan bá dà bí ẹni tí ara rẹ̀ kò yá rárá, má ṣe dúró kí o tó wá ìtọ́jú."
       },
@@ -154,14 +157,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí ilé ìwòsàn lẹ́sẹ̀kẹsẹ̀ tí àmì gbígbẹ omi ara tàbí àkóràn líle bá wà:",
+        "intro": "Lọ rí òṣìṣẹ́ ìlera láìpẹ́ bí:",
         "signs": [
+          "Ìgbẹ́ gbuuru tó pẹ́ ju ọjọ́ díẹ̀ lọ (tàbí ju ọjọ́ 1 lọ lára ọmọ ọwọ́ kékeré gan-an)"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
           "Ẹnu tó gbẹ gan-an, ojú tó jìn wọnú, ẹkún láìsí omijé, tàbí òùngbẹ tó pọ̀ jọjọ",
           "Ìtọ̀ díẹ̀ tàbí kò sí ìtọ̀ rárá fún ọ̀pọ̀ wákàtí, tàbí ìtọ̀ aláwọ̀ ìyeyè tó dúdú gan-an",
           "Oorun tó pọ̀ ju bí ó ti yẹ lọ, ìbínú kíákíá, òòyì, tàbí ìdàrúdàpọ̀ ọkàn",
           "Ẹ̀jẹ̀ nínú ìgbẹ́ tàbí ibà gíga pẹ̀lú ìgbẹ́ gbuuru",
-          "Ẹ̀bi tí kò dáwọ́ dúró tí kò jẹ́ kí ORS dúró nínú",
-          "Ìgbẹ́ gbuuru tó pẹ́ ju ọjọ́ díẹ̀ lọ (tàbí ju ọjọ́ 1 lọ lára ọmọ ọwọ́ kékeré gan-an)"
+          "Ẹ̀bi tí kò dáwọ́ dúró tí kò jẹ́ kí ORS dúró nínú"
         ]
       },
       "sources": [

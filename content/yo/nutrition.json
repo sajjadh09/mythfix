@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Bá dókítà, nọ́ọ̀sì, tàbí onímọ̀ oúnjẹ tó forúkọ sílẹ̀ sọ̀rọ̀ tí:",
+        "intro": "Bá dókítà, nọ́ọ̀sì, tàbí onímọ̀ oúnjẹ sọ̀rọ̀ bí:",
         "signs": [
           "O ní àìsàn bíi àtọ̀gbẹ, ẹ̀jẹ̀ ríru, àìsàn kíndìnrín, tàbí oúnjẹ tí kò bá ara rẹ mu (allergy), tí o sì nílò ìmọ̀ràn oúnjẹ tó bá ọ mu",
           "Ó ń rẹ̀ ọ́, òòyì ń kọ́ ọ, tàbí o kò lágbára fún ọ̀pọ̀ ọ̀sẹ̀ bí o tilẹ̀ ń jẹun déédéé",
           "Ọmọ kò dàgbà tó bí ó ti yẹ tàbí kò nífẹ̀ẹ́ sí oúnjẹ mọ́",
           "Inú ń ro ọ́, o ń bì, tàbí o ń ya ìgbẹ́ gbuuru lẹ́yìn jíjẹ àwọn oúnjẹ kan"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
+          "Ọ̀fun tàbí ahọ́n wíwú, tàbí ìṣòro mímí tàbí gbígbé nǹkan mì láìpẹ́ lẹ́yìn oúnjẹ (ìṣesí àléjì tó le)"
+        ],
+        "urgentSources": [
+          {
+            "label": "NHS: Anaphylaxis – àléjì tó le gan-an (ní èdè Gẹ̀ẹ́sì)",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
         ]
       },
       "sources": [
@@ -145,13 +155,23 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí ilé ìwòsàn fún àyẹ̀wò tí o bá rí:",
+        "intro": "Lọ sí kíníìkì fún àyẹ̀wò bí o bá ṣàkíyèsí:",
         "signs": [
           "Àárẹ̀ tàbí àìlágbára tí kò lọ bí o tilẹ̀ sinmi",
           "Òòyì, ẹ̀fọ́rí lemọ́lemọ́, tàbí bí ẹni pé o fẹ́ dákú nígbà tí o bá dìde",
           "Èémí kíkúrú nígbà iṣẹ́ ojoojúmọ́",
-          "Awọ ara, ètè, èrìgì, tàbí inú ìpénpéjú ìsàlẹ̀ tó funfun gan-an",
-          "Ọkàn tó ń lù kíákíá tàbí kíkankíkan, tàbí àyà ríro (wá ìtọ́jú pàjáwìrì)"
+          "Awọ ara, ètè, èrìgì, tàbí inú ìpénpéjú ìsàlẹ̀ tó funfun gan-an"
+        ],
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí o bá rí:",
+        "urgentSigns": [
+          "Ọkàn tó ń lù kíákíá tàbí tó ń lù gbì-gbì, tàbí ìrora àyà",
+          "Mímí kíákíá kódà nígbà ìsinmi"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+          }
         ]
       },
       "sources": [
