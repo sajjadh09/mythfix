@@ -81,7 +81,12 @@
     "teamLabel": "Команда",
     "teamName": "Myth Busters",
     "disclaimer": "Только для просвещения. MythFix не заменяет личную консультацию, диагноз или лечение у квалифицированного врача или медработника.",
-    "sourcesNote": "Все советы ведут прямо к надёжным источникам в области общественного здравоохранения, включая ВОЗ, NHS и NIMH."
+    "sourcesNote": "Все советы ведут прямо к надёжным источникам в области общественного здравоохранения, включая ВОЗ, NHS и NIMH.",
+    "links": {
+      "label": "More",
+      "why": "Why this matters",
+      "about": "About"
+    }
   },
   "notFound": {
     "title": "Страница не найдена",
@@ -176,5 +181,48 @@
     "whatsappText": "Отправить текстом в WhatsApp",
     "saveHint": "Если картинка не сохранилась, нажмите на неё и удерживайте или откройте этот сайт в Chrome.",
     "close": "Закрыть"
+  },
+  "why": {
+    "metaTitle": "Why this matters",
+    "title": "Why this matters",
+    "intro": "False health tips spread fast, and some can hurt people. Here is what trusted sources say.",
+    "claimsTitle": "{count} harmful health claims in one country",
+    "claimsText": "Researchers at the University of Lagos collected {count} potentially false and harmful health claims shared in Nigeria, from October 2019 to December 2020. Africa Check published their four reports. Many of our myth cards come from them.",
+    "claimsSource": "Africa Check: Monitoring health misinformation in Nigeria",
+    "languageTitle": "Many people cannot learn in their own language",
+    "languageText": "UNESCO says 40% of the world's population does not have access to education in a language they speak or understand. This is a fact about language and school, not about health. It is why we write health tips in local languages too.",
+    "languageSource": "UNESCO (UN Chronicle): Multilingual Education: A Key to Quality and Inclusive Learning, 2024",
+    "infodemicTitle": "What WHO calls an \"infodemic\"",
+    "infodemicText": "WHO says an infodemic is too much information, including false or misleading information, during a disease outbreak. It causes confusion and risky choices that can harm health. It also makes people trust health authorities less.",
+    "infodemicSource": "WHO: Infodemic",
+    "socialTitle": "Up to half of vaccine posts were misleading",
+    "socialText": "A WHO review of research found that in some studies, false or misleading health information made up as much as 51% of social media posts about vaccines, and as much as 28.8% of posts about COVID-19.",
+    "socialSource": "WHO Europe: Infodemics and misinformation negatively affect people's health behaviours, new WHO review finds (2022)",
+    "reachTitle": "How we reach people",
+    "reachShareTitle": "Share cards",
+    "reachShareText": "Turn a myth card into a picture and send it on WhatsApp or any app, so the right facts travel as fast as rumours.",
+    "reachSimpleTitle": "Simple words",
+    "reachSimpleText": "Short sentences anyone can read, with a link to a trusted source for every tip.",
+    "reachLanguagesTitle": "Local languages",
+    "reachLanguagesText": "Every page is in English, Uzbek, Russian, Hausa and Yoruba.",
+    "ctaCheck": "Check a rumour",
+    "ctaAbout": "About us"
+  },
+  "about": {
+    "metaTitle": "About MythFix",
+    "title": "About MythFix",
+    "intro": "MythFix gives reliable health information in simple words, in five languages. We built it for Hack The Cure (Health Education and Misinformation track).",
+    "teamTitle": "Team {team}",
+    "researchLead": "Research lead",
+    "dataTitle": "Data we use",
+    "africaCheckText": "\"Monitoring health misinformation in Nigeria: A collection of potentially harmful claims\": quarterly reports by researchers from the Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi. Published by Africa Check and funded by the Bill & Melinda Gates Foundation. We shortened the claims and paired them with WHO and NHS guidance. Our adapted myth cards use the same licence.",
+    "africaCheckLink": "Africa Check: fact-checking research",
+    "trueSeekerText": "Health claim verdicts from TrueSeeker. We remapped the labels for MythFix and use them to test the Rumour Checker.",
+    "licence": "Licence: {licence}",
+    "toolsTitle": "Tools we use",
+    "factCheckText": "The Rumour Checker uses it to find published fact checks. Each fact check belongs to the publisher named on it.",
+    "geminiText": "Gemini writes the Rumour Checker's answers. Main model: {main}. Backup model: {fallback}.",
+    "disclaimerTitle": "Please note",
+    "seeHealthWorker": "If you are worried about your health, see a health worker."
   }
 }

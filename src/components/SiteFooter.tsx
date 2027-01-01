@@ -33,6 +33,26 @@ export async function SiteFooter() {
         <div className="space-y-3 text-[14px] text-[#4a5954] leading-relaxed">
           <p className="font-medium text-[#152420]">{t("sourcesNote")}</p>
           <p>{t("disclaimer")}</p>
+          <nav aria-label={t("links.label")}>
+            <ul className="flex flex-wrap gap-x-5 gap-y-1 pt-1">
+              <li>
+                <Link
+                  href="/why"
+                  className="inline-flex items-center min-h-[44px] font-semibold text-[#0e6359] hover:underline"
+                >
+                  {t("links.why")}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center min-h-[44px] font-semibold text-[#0e6359] hover:underline"
+                >
+                  {t("links.about")}
+                </Link>
+              </li>
+            </ul>
+          </nav>
         </div>
       </div>
     </footer>
