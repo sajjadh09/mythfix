@@ -420,7 +420,7 @@ export default async function TopicPage({
               <Link
                 key={other.slug}
                 href={`/category/${category.slug}/${other.slug}`}
-                className="interactive-card group p-5 flex items-center justify-between gap-4"
+                className="interactive-card group p-5 flex items-center justify-between gap-4 min-w-0"
               >
                 <div className="min-w-0">
                   <p className="font-serif text-[20px] font-semibold text-[#152420] group-hover:text-[#0e6359] transition-colors">

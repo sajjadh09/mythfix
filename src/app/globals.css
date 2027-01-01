@@ -47,11 +47,20 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  /* Long words (e.g. Russian or Uzbek compounds at large phone text sizes)
+     break instead of pushing the page wider than the screen. */
+  overflow-wrap: break-word;
+}
+
+/* The phone header is two rows, so keep jumped-to sections below it. */
+[id] {
+  scroll-margin-top: 8rem;
 }
 
 h1,
 h2,
 h3 {
+  hyphens: auto;
   font-family: var(--font-serif);
   color: var(--ink-primary);
   letter-spacing: -0.015em;

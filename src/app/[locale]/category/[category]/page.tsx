@@ -105,7 +105,7 @@ export default async function CategoryPage({
                 <Link
                   href={`/category/${category.slug}/${topic.slug}`}
                   id={`topic-card-${topic.slug}`}
-                  className="interactive-card group p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
+                  className="interactive-card group p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5 min-w-0"
                 >
                   <div className="space-y-2.5 flex-1">
                     <h3 className="text-[24px] sm:text-[26px] font-semibold text-[#152420] group-hover:text-[#0e6359] transition-colors">
