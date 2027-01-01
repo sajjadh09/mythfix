@@ -53,6 +53,7 @@
     "topicsHeading": "Jigogi a cikin {category}",
     "readTopic": "Karanta jagora",
     "minutesRead": "Karatun minti {minutes}",
+    "sourceCount": "{count, plural, one {Majiya #} other {Majiyoyi #}}",
     "emptyState": "Ba a ƙara wani jigo a wannan rukuni ba tukuna. Ƙara jigo a cikin /content don ganin sa a nan."
   },
   "topic": {

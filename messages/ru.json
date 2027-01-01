@@ -53,6 +53,7 @@
     "topicsHeading": "Темы раздела «{category}»",
     "readTopic": "Читать",
     "minutesRead": "{minutes} мин чтения",
+    "sourceCount": "{count, plural, one {# источник} few {# источника} many {# источников} other {# источника}}",
     "emptyState": "В этот раздел пока не добавлено ни одной темы. Добавьте тему в папку /content, чтобы она появилась здесь."
   },
   "topic": {

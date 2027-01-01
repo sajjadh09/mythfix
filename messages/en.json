@@ -52,6 +52,7 @@
     "topicsHeading": "Topics in {category}",
     "readTopic": "Read guide",
     "minutesRead": "{minutes} min read",
+    "sourceCount": "{count, plural, one {# source} other {# sources}}",
     "emptyState": "No topics have been added to this category yet. Add a topic inside /content to see it here."
   },
   "topic": {

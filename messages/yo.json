@@ -53,6 +53,7 @@
     "topicsHeading": "Àwọn kókó ọ̀rọ̀ nínú {category}",
     "readTopic": "Ka ìtọ́sọ́nà",
     "minutesRead": "Ìṣẹ́jú {minutes} láti kà",
+    "sourceCount": "{count, plural, other {Orísun #}}",
     "emptyState": "A kò tíì fi kókó ọ̀rọ̀ kankan kún ẹ̀ka yìí. Fi kókó ọ̀rọ̀ kan sínú /content kí o lè rí i níbí."
   },
   "topic": {

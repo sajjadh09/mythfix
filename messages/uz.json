@@ -53,6 +53,7 @@
     "topicsHeading": "«{category}» boʻlimidagi mavzular",
     "readTopic": "Oʻqish",
     "minutesRead": "{minutes} daqiqada oʻqiladi",
+    "sourceCount": "{count, plural, other {# ta manba}}",
     "emptyState": "Bu boʻlimga hali birorta mavzu qoʻshilmagan. Shu yerda koʻrinishi uchun /content papkasiga mavzu qoʻshing."
   },
   "topic": {

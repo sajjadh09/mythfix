@@ -123,8 +123,7 @@ export default async function CategoryPage({
                       </span>
                       <span className="inline-flex items-center gap-1.5 text-[#165f44]">
                         <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-                        {topic.sources.length}{" "}
-                        {topic.sources.length === 1 ? "source" : "sources"}
+                        {t("sourceCount", { count: topic.sources.length })}
                       </span>
                     </div>
                   </div>
