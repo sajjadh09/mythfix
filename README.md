@@ -31,10 +31,10 @@ Team: **Myth Busters**
   - Every fact links to a WHO or NHS page that supports it. Myths taken from the Africa Check reports link to the report PDF where the claim was reported.
 - **Multilingual support** via `next-intl` with a language switcher for:
   - English (`en`) — populated with 2 sample topics per category
-  - Uzbek (`uz`) — English fallback marked `TODO`
-  - Russian (`ru`) — English fallback marked `TODO`
-  - Hausa (`ha`) — English fallback marked `TODO`
-  - Yoruba (`yo`) — English fallback marked `TODO`
+  - Uzbek (`uz`) — fully translated (AI draft, being reviewed; the site shows a small note saying so)
+  - Russian (`ru`) — fully translated (AI draft, being reviewed; the site shows a small note saying so)
+  - Hausa (`ha`) — fully translated (AI draft, being reviewed; the site shows a small note saying so)
+  - Yoruba (`yo`) — fully translated (AI draft, being reviewed; the site shows a small note saying so)
 - **File-based JSON content** in `/content/<language>/<category>.json` — no database required, so new topics can be added without changing application code.
 
 - **Rumour Checker** (`/<language>/check`, big button on the home page): paste a health claim and press Check. See [Rumour Checker](#rumour-checker) below.
@@ -123,6 +123,8 @@ The checker UI text in uz, ru, ha and yo (the `checker` strings in `messages/`) 
 
 ## Adding or Translating Content (No Code Changes)
 
+**Check for untranslated text:** `node scripts/check-translations.mjs` lists, per language, every string in `messages/` and `content/` that is still the same as English (add `uz --list` to see them). URLs, ids, names like WHO, NHS, MythFix and Dogonyaro, local plant names and research citations are ignored. The saved Rumour Checker example answers (`content/*/checker/examples.json`) are kept exactly as the AI returned them and are not checked. Only turn on a language's AI-translation note (`translationNotice` in `messages/<locale>.json`) when this shows 0 for that language.
+
 All health content lives in:
 
 ```
@@ -135,10 +137,10 @@ content/
     vaccines.json
     symptoms-of-disease.json
     hygiene.json
-  uz/   (TODO translations)
-  ru/   (TODO translations)
-  ha/   (TODO translations)
-  yo/   (TODO translations)
+  uz/   (translated, AI draft)
+  ru/   (translated, AI draft)
+  ha/   (translated, AI draft)
+  yo/   (translated, AI draft)
 ```
 
 Myth cards live in `content/<language>/cards/<set>.json`. `prevention.json` is shown on the home page; a set named after a category slug (for example `nutrition.json`) is shown on that category page. If a language has no cards file, the English one is shown. Card fields are defined in `src/lib/types.ts` (`MythCard`, `MythCardSet`).
