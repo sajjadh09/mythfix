@@ -236,7 +236,7 @@ export default async function HomePage({
               rel="noopener noreferrer"
               className="source-pill mt-1"
             >
-              <span>WHO Health Topics</span>
+              <span>{t("whoTopicsLink")}</span>
               <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
             </a>
           </div>

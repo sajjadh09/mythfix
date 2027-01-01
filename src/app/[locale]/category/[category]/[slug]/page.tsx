@@ -46,7 +46,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, category: categorySlug, slug } = await params;
   const result = getTopic(locale, categorySlug, slug);
-  if (!result) return { title: "Health Guide" };
+  if (!result) {
+    const t = await getTranslations({ locale, namespace: "topic" });
+    return { title: t("metaFallback") };
+  }
   return {
     title: result.topic.title,
     description: result.topic.summary,

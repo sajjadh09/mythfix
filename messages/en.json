@@ -7,7 +7,8 @@
     "home": "Home",
     "categories": "Categories",
     "languageLabel": "Language",
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "primaryNav": "Primary navigation"
   },
   "translationNotice": {
     "show": "false",
@@ -24,6 +25,13 @@
     "searchClear": "Clear search",
     "searchNoResultsTitle": "No matching topics yet",
     "searchNoResultsHint": "Try searching for \"flu\", \"malaria\", \"binge\", \"vaccines\", or \"handwashing\".",
+    "searchSuggestions": [
+      "Flu",
+      "Malaria",
+      "Binge eating",
+      "Vaccines",
+      "Handwashing"
+    ],
     "searchResultsCount": "{count, plural, one {# topic found} other {# topics found}}",
     "categoriesHeading": "Explore health categories",
     "categoriesSubtitle": "Choose a topic area below to read simple explanations, practical tips, and myths vs facts.",
@@ -36,7 +44,8 @@
     "trustPoint2Title": "Every tip is sourced",
     "trustPoint2Text": "Each key tip links straight to official guidance from WHO, NHS, or NIMH so you can check it yourself.",
     "trustPoint3Title": "Built for many languages",
-    "trustPoint3Text": "Structured in simple JSON files so communities can translate and add new topics easily."
+    "trustPoint3Text": "Structured in simple JSON files so communities can translate and add new topics easily.",
+    "whoTopicsLink": "WHO Health Topics"
   },
   "category": {
     "backHome": "Back to all categories",
@@ -62,7 +71,8 @@
     "sourcesSubtitle": "Read the full official guidance behind this page.",
     "moreInCategory": "More in {category}",
     "brainEveryday": "In everyday life",
-    "brainInBinge": "In binge eating"
+    "brainInBinge": "In binge eating",
+    "metaFallback": "Health Guide"
   },
   "footer": {
     "mission": "Reliable health information in simple words, built for Hack The Cure (Health Education and Misinformation track).",
