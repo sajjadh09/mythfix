@@ -1,6 +1,7 @@
 /**
  * Minimal Gemini REST client (generateContent with JSON output).
- * Main model: gemini-3.8-flash, a stable Flash model with a free tier, per
+ * Main model: gemini-3.5-flash-lite (gemini-3.8-flash kept returning HTTP 429
+ * on the free tier), fallback: gemini-3.8-flash. Models per
  * https://ai.google.dev/gemini-api/docs/models and
  * https://ai.google.dev/gemini-api/docs/pricing (checked 2027-01-01).
  * The key is read on the server only and never logged or returned.
@@ -14,8 +15,8 @@
  * or it times out; then the fallback model is tried once.
  */
 const MODELS: { name: string; thinkingLevel?: string; timeoutMs: number; attempts: number }[] = [
-  { name: "gemini-3.8-flash", thinkingLevel: "low", timeoutMs: 15000, attempts: 2 },
-  { name: "gemini-3.5-flash-lite", timeoutMs: 12000, attempts: 1 },
+  { name: "gemini-3.5-flash-lite", timeoutMs: 12000, attempts: 2 },
+  { name: "gemini-3.8-flash", thinkingLevel: "low", timeoutMs: 15000, attempts: 1 },
 ];
 /** Short wait before the retry, so a busy model has a moment to free up. */
 const RETRY_BACKOFF_MS = 800;
