@@ -78,16 +78,16 @@
     "cta": "Go to home page"
   },
   "mythCards": {
-    "mythLabel": "Myth",
-    "factLabel": "Fact",
-    "harmLabel": "Possible harm",
-    "whatToDoLabel": "What to do",
-    "localNamesLabel": "Local names",
-    "factSourcesLabel": "Trusted sources for the fact",
-    "reportedInLabel": "Where this claim was reported:",
-    "claimIdLabel": "claim",
-    "creditText": "Rumours with a report link come from \"Monitoring health misinformation in Nigeria\", quarterly reports by researchers from the Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi, published by Africa Check under the CC BY-SA 4.0 licence. We shortened the claims and paired them with WHO and NHS guidance. Our adapted myth cards are shared under the same licence, CC BY-SA 4.0.",
-    "creditReportsLink": "Africa Check health misinformation reports",
-    "disclaimer": "\"Possible harm\" is based on the researchers' assessment and public health guidance, not a medical diagnosis. Always ask a qualified health worker about your own health."
+    "mythLabel": "Afsona",
+    "factLabel": "Haqiqat",
+    "harmLabel": "Mumkin boʻlgan zarar",
+    "whatToDoLabel": "Nima qilish kerak",
+    "localNamesLabel": "Mahalliy nomlari",
+    "factSourcesLabel": "Haqiqat uchun ishonchli manbalar",
+    "reportedInLabel": "Bu daʼvo qayerda qayd etilgan:",
+    "claimIdLabel": "daʼvo",
+    "creditText": "Hisobot havolasi bor mish-mishlar «Monitoring health misinformation in Nigeria» turkumidan olingan. Bu Lagos universiteti Ommaviy kommunikatsiya kafedrasi tadqiqotchilari (rahbar — doktor Tereza Amobi) tayyorlagan va Africa Check tomonidan CC BY-SA 4.0 litsenziyasi ostida nashr etilgan choraklik hisobotlardir. Biz daʼvolarni qisqartirib, JSST va NHS tavsiyalari bilan toʻldirdik. Moslashtirilgan kartalarimiz ham xuddi shu CC BY-SA 4.0 litsenziyasi ostida tarqatiladi.",
+    "creditReportsLink": "Africa Check tibbiy notoʻgʻri maʼlumotlar hisobotlari",
+    "disclaimer": "«Mumkin boʻlgan zarar» tadqiqotchilarning bahosi va sogʻliqni saqlash tavsiyalariga asoslangan, bu tibbiy tashxis emas. Oʻz sogʻligʻingiz haqida doimo malakali tibbiyot xodimidan soʻrang."
   }
 }

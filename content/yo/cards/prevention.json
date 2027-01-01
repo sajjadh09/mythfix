@@ -1,0 +1,209 @@
+{
+  "id": "prevention",
+  "title": "Ìdènà: dá àhesọ dúró, wà ní àlàáfíà",
+  "intro": "Àhesọ mẹ́fà tó gbòde, tí a ti yẹ̀ wò pẹ̀lú ìmọ̀ràn WHO àti NHS, pẹ̀lú ìgbésẹ̀ tó rọrùn tí o lè gbé lónìí.",
+  "cards": [
+    {
+      "id": "malaria-fever",
+      "topic": "Ibà ẹ̀fọn àti ibà",
+      "myth": "Ewé dogonyaro tàbí òróró èso rẹ̀ máa ń wo ibà ẹ̀fọn, ibà jẹ̀funjẹ̀fun (typhoid) àti ọ̀pọ̀ àìsàn mìíràn sàn.",
+      "fact": "Kì í ṣe gbogbo ibà ni ibà ẹ̀fọn. Ní ìbẹ̀rẹ̀, ibà ẹ̀fọn máa ń dà bí ọ̀pọ̀ ibà mìíràn, nítorí náà WHO sọ pé kí a fi àyẹ̀wò (àyẹ̀wò kíákíá tàbí máíkírósíkóòpù) jẹ́rìí sí gbogbo ibà tí a fura sí kí a tó tọ́jú rẹ̀. Oògùn tòótọ́ ni a fi ń tọ́jú ibà ẹ̀fọn tí a ti jẹ́rìí sí, bí ìtọ́jú àdàpọ̀ artemisinin (ACT).",
+      "harm": "Fífi ewé tọ́jú ibà nílé lè fa ìdádúró ìtọ́jú tòótọ́. WHO kìlọ̀ pé irú ibà ẹ̀fọn tó léwu jù lè di líle, kí ó sì pa ènìyàn láàárín wákàtí 24 bí a kò bá tọ́jú rẹ̀.",
+      "whatToDo": [
+        "Tí o bá ní ibà, lọ sí ilé ìwòsàn, ilé oògùn tàbí ọ̀dọ̀ òṣìṣẹ́ ìlera, kí o béèrè fún àyẹ̀wò ibà ẹ̀fọn.",
+        "Tí àyẹ̀wò bá fi hàn pé o ní i, lo oògùn náà gẹ́gẹ́ bí òṣìṣẹ́ ìlera ṣe sọ gan-an.",
+        "Tí àyẹ̀wò bá fi hàn pé o kò ní i, béèrè ohun mìíràn tó lè fa ibà náà.",
+        "Àwọn ọmọdé tí kò tíì pé ọdún márùn-ún àti àwọn aboyún wà nínú ewu ibà ẹ̀fọn líle jù, nítorí náà jẹ́ kí wọ́n rí àyẹ̀wò kíákíá."
+      ],
+      "localNames": [
+        {
+          "name": "Dogonyaro",
+          "language": "popular name in Nigeria (language not stated)",
+          "refersTo": "neem"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa ibà ẹ̀fọn",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 1 (Oṣù 10–12, 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-005"
+      }
+    },
+    {
+      "id": "mosquito-nets",
+      "topic": "Àwọ̀n ẹ̀fọn",
+      "myth": "Ewé efinrin máa ń lé ẹ̀fọn lọ, ó sì máa ń dín ibà, ikọ́ àti ọ̀pọ̀ ìṣòro mìíràn kù.",
+      "fact": "WHO sọ pé ọ̀nà pàtàkì méjì láti kápá ẹ̀fọn tó ń tan ibà ẹ̀fọn ni àwọ̀n ẹ̀fọn tí a fi oògùn kòkòrò sí àti fífọ́n oògùn kòkòrò sínú ilé. Wọ́n múná dóko gidigidi ní dídènà àkóràn.",
+      "harm": "Tí o bá gbẹ́kẹ̀lé ewé dípò àwọ̀n tí a fi oògùn sí, o lè má ní ààbò lọ́wọ́ ẹ̀fọn ibà. Àwọn olùwádìí tún kìlọ̀ pé gbígbẹ́kẹ̀lé ewé nìkan lè dí àwọn ènìyàn lọ́wọ́ láti lọ rí òṣìṣẹ́ ìlera.",
+      "whatToDo": [
+        "Sùn sínú àwọ̀n ẹ̀fọn tí a fi oògùn kòkòrò sí.",
+        "Àwọn ọmọdé tí kò tíì pé ọdún márùn-ún àti àwọn aboyún wà nínú ewu ibà ẹ̀fọn líle jù, nítorí náà rí i dájú pé àwọn náà ní ààbò.",
+        "Bí o tilẹ̀ ń sùn sínú àwọ̀n, tí ibà bá mú ọ, ṣe àyẹ̀wò ibà ẹ̀fọn."
+      ],
+      "localNames": [
+        {
+          "name": "Efinrin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa ibà ẹ̀fọn",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 3 (Oṣù 5–7, 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%203_August%202020.pdf",
+        "claimId": "AC-NG-R3-124"
+      }
+    },
+    {
+      "id": "handwashing",
+      "topic": "Fífọ ọwọ́",
+      "myth": "Omi ọsàn wẹ́wẹ́ (lime tàbí lẹ́mọ́ọ̀nù) máa ń ṣiṣẹ́ bí oògùn ìfọwọ́ àdánidá.",
+      "fact": "WHO gbani nímọ̀ràn láti fi oògùn ìfọwọ́ oní-ọtí pa ọwọ́ mọ́ tàbí láti fi ọṣẹ àti omi fọ ọwọ́. NHS sọ pé kí a fọ ọwọ́ fún nǹkan bí ìṣẹ́jú-àáyá 20, ìyẹn bí ó ṣe máa ń pẹ́ tó láti kọ orin \"Happy Birthday\" lẹ́ẹ̀mejì. WHO tún sọ pé fífi ọṣẹ fọ ọwọ́ ń ṣèrànwọ́ láti dènà ìgbẹ́ gbuuru.",
+      "harm": "Àwọn olùwádìí sọ pé ọ̀rọ̀ yìí kò ní ẹ̀rí, ó sì lè fa àìsàn líle tí a bá lò ó dípò fífọ ọwọ́ dáadáa.",
+      "whatToDo": [
+        "Fi ọṣẹ àti omi fọ ọwọ́ fún nǹkan bí ìṣẹ́jú-àáyá 20, kí o fọ àárín ìka àti ẹ̀yìn ọwọ́.",
+        "Fọ ọwọ́ lẹ́yìn ìgbọ̀nsẹ̀ tàbí lẹ́yìn pípààrọ̀ ìtẹ́dìí ọmọ.",
+        "Fọ ọwọ́ kí o tó jẹun, àti kí o tó àti lẹ́yìn tí o bá fọwọ́ kan oúnjẹ tútù bí ẹran àti ẹ̀fọ́.",
+        "Fọ ọwọ́ lẹ́yìn tí o bá fún imú, sín tàbí wúkọ́."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Títú àṣírí àhesọ COVID-19",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
+        },
+        {
+          "label": "NHS: Ọ̀nà tó dára jù láti fọ ọwọ́",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        },
+        {
+          "label": "WHO: Àlàyé nípa àrùn ìgbẹ́ gbuuru",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 2 (Oṣù 1–4, 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-069"
+      }
+    },
+    {
+      "id": "vaccines",
+      "topic": "Àjẹsára",
+      "myth": "Wọ́n ṣe kòkòrò àrùn kòrónà láti dín iye ènìyàn àgbáyé kù, wọn yóò sì lo àjẹsára láti gún àwọn ọmọ Áfíríkà ní kòkòrò náà, nítorí náà kọ àjẹsára.",
+      "fact": "WHO sọ pé àjẹsára jẹ́ ọ̀nà tó rọrùn, tó láàbò, tó sì múná dóko láti dáàbò bò ọ́ lọ́wọ́ àwọn àrùn eléwu. Kí a tó lo àjẹsára, ó máa ń la ọ̀pọ̀ ìpele àyẹ̀wò ìṣègùn tó le kọjá, àwọn aláṣẹ ìlera sì ń bá a lọ láti máa ṣàyẹ̀wò ààbò rẹ̀ lẹ́yìn náà. Láàárín ọdún 50 sẹ́yìn, àjẹsára fún àrùn 14 péré ti gba ẹ̀mí ó kéré tán mílíọ̀nù 154 là.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé àhesọ yìí lè mú kí àwọn ènìyàn kọ àjẹsára, kí wọ́n sì pa ìmọ̀ràn ààbò àwọn amòye ìṣègùn tì.",
+      "whatToDo": [
+        "Mú ọmọ rẹ lọ gba gbogbo àjẹsára gẹ́gẹ́ bí ètò rẹ̀ ní ilé ìwòsàn.",
+        "Béèrè ìbéèrè tí o bá ní lọ́wọ́ òṣìṣẹ́ ìlera. WHO sọ pé wọ́n lè ràn ọ́ lọ́wọ́ láti ṣe ìpinnu tó ní ìmọ̀.",
+        "Ṣàyẹ̀wò ìròyìn nípa àjẹsára lọ́dọ̀ orísun ìjọba bí WHO kí o tó pín in."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Kí ni àjẹsára?",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+        },
+        {
+          "label": "WHO: Ààbò àjẹsára",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 2 (Oṣù 1–4, 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-082"
+      }
+    },
+    {
+      "id": "see-a-health-worker",
+      "topic": "Ìgbà tí o gbọ́dọ̀ rí òṣìṣẹ́ ìlera: àrùn ẹ̀gbà (stroke)",
+      "myth": "Omi ìgbín tí a pò mọ́ wàrà Peak, ṣíbí kékeré mẹ́ta lẹ́ẹ̀mẹta lójúmọ́, máa ń wo àrùn ẹ̀gbà (stroke) sàn.",
+      "fact": "Àrùn ẹ̀gbà (stroke) nílò ìtọ́jú pàjáwìrì. NHS sọ pé kí a rántí FAST: ojú (Face) wó sí ẹ̀gbẹ́ kan, ọwọ́ (Arm) di aláìlágbára, ọ̀rọ̀ sísọ (Speech) dàrú — àkókò (Time) ti tó láti pe ìrànlọ́wọ́ pàjáwìrì. Wá ìrànlọ́wọ́ lójú ẹsẹ̀, kódà bí àwọn àmì náà bá lọ.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé oògùn ìbílẹ̀ yìí kò ní ẹ̀rí, àti pé tí a bá lò ó dípò ìtọ́jú dókítà, ó lè yọrí sí ikú tàbí ìṣòro ìlera líle.",
+      "whatToDo": [
+        "Tí o bá rí i pé ojú wó, ọwọ́ di aláìlágbára tàbí ọ̀rọ̀ sísọ dàrú, gbé ẹni náà lọ sí ilé ìwòsàn lójú ẹsẹ̀.",
+        "Àwọn àmì ìkìlọ̀ mìíràn ni àìlágbára tàbí kíkú ara ní ẹ̀gbẹ́ kan, ojú tó ṣàdédé di bàìbàì tàbí tí kò ríran mọ́, àti ìdàrúdàpọ̀ ọkàn.",
+        "Má ṣe dúró láti rí i bóyá àwọn àmì náà yóò lọ, má sì fún un ní oògùn ìbílẹ̀ dípò ìtọ́jú dókítà."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Àmì àrùn ẹ̀gbà (stroke)",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 4 (Oṣù 8–12, 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-162"
+      }
+    },
+    {
+      "id": "ors-diarrhoea",
+      "topic": "Ìgbẹ́ gbuuru: lo ORS",
+      "myth": "Ewé efinrin máa ń wo ìgbẹ́ gbuuru, ìgbẹ́ ọ̀rìn (dysentery), inú rírun àti èébì sàn.",
+      "fact": "WHO sọ pé ojútùú ìmupadà omi-ara (ORS) ni kí a fi tọ́jú ìgbẹ́ gbuuru. Àdàpọ̀ omi mímọ́, iyọ̀ àti ṣúgà ni, tó ń dá omi àti iyọ̀ tí ara pàdánù padà. Lílo oògùn zinc fún ọjọ́ 10 sí 14 ń dín gígùn ìgbẹ́ gbuuru kù, ó sì ń ṣèrànwọ́ fún ìmúláradá. Ìgbẹ́ gbuuru ni ó jẹ́ ìkẹta nínú àwọn ohun tó ń pa àwọn ọmọdé tí kò tíì pé ọdún márùn-ún jù.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé ọ̀rọ̀ yìí lè dí àwọn ènìyàn lọ́wọ́ láti wá ìtọ́jú tòótọ́. WHO ṣàlàyé pé ìgbẹ́ gbuuru lè gba omi àti iyọ̀ tí ara nílò láti wà láàyè kúrò lára.",
+      "whatToDo": [
+        "Fún un ní ORS láti dá omi àti iyọ̀ tí ó sọnù padà.",
+        "Béèrè lọ́wọ́ òṣìṣẹ́ ìlera nípa oògùn zinc fún ọmọ tó ní ìgbẹ́ gbuuru.",
+        "Máa bá a lọ láti fún un ní oúnjẹ aṣaralóore, pẹ̀lú ọmú ìyá, nígbà ìgbẹ́ gbuuru.",
+        "Lọ rí òṣìṣẹ́ ìlera kíákíá tí ìgbẹ́ bá pọ̀ jù, tí ó bá jẹ́ omi gidigidi tàbí tí ẹ̀jẹ̀ wà nínú rẹ̀, tàbí tí ìgbẹ́ gbuuru bá ju ọjọ́ mẹ́ta lọ."
+      ],
+      "localNames": [
+        {
+          "name": "Efirin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa àrùn ìgbẹ́ gbuuru",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 1 (Oṣù 10–12, 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-006"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "nutrition",
+  "title": "Jita-jita game da abinci",
+  "intro": "Jita-jita shida game da abinci da abin sha, an duba su da shawarwarin WHO da NHS, har da yadda za a kiyaye tsaftar abinci da ruwa.",
+  "cards": [
+    {
+      "id": "safe-water",
+      "topic": "Ruwan sha mai tsafta",
+      "myth": "\"Ruwan alkaline\" da aka yi da lemun tsami yana kashe ciwon daji, yana kashe ƙwayoyin cuta, kuma yana warkar da cututtuka da dama daga warin baki zuwa kwalara.",
+      "fact": "Ana kamuwa da kwalara ne ta hanyar abinci ko ruwa da ƙwayoyin cutar kwalara suka gurɓata. WHO ta ce ruwa mai tsafta, tsaftar muhalli da tsafta sun zama dole don hana ta. Yawancin masu kwalara ana iya yi musu magani da ORS, amma masu tsanani suna buƙatar ruwan ƙarin jini (drip) da maganin kashe ƙwayoyin cuta. Ruwan da ya yi kama da mai tsabta na iya zama ba shi da aminci.",
+      "harm": "Masu bincike sun yi gargaɗi cewa iƙirarin na iya ba da bege na ƙarya kuma ya hana mutane samun kulawar likita a kan lokaci. WHO ta ce kwalara na iya tsananta da sauri, don haka fara magani da wuri yana ceton rai.",
+      "whatToDo": [
+        "Sha ruwa daga majiya mai tsafta.",
+        "Kada ka auna ruwa da kamanninsa. WHO ta ce ba a iya gane ruwa mai tsafta ta hanyar kallonsa.",
+        "Wanke hannu da sabulu bayan shiga bayan gida da kuma kafin taɓa abinci.",
+        "Idan mutum ya fara gudawa mai ruwa kwatsam, ba shi ORS kuma ka kai shi wurin ma'aikacin lafiya da sauri."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan kwalara",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+        },
+        {
+          "label": "WHO: Bayani kan ruwan sha",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 1 (Okt–Dis 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-031"
+      }
+    },
+    {
+      "id": "safe-food",
+      "topic": "Abinci mai tsafta",
+      "myth": "Idan abinci ya yi kyau a gani, ƙamshi da ɗanɗano, to yana da aminci a ci.",
+      "fact": "WHO ta ce yawancin ƙwayoyin cutar da ke sa mutane rashin lafiya ba sa canza kamannin abinci, kuma ƙamshi, ɗanɗano da kamannin abinci ba alamomi ne masu kyau na ko zai sa ka rashin lafiya ba. Mabuɗai Biyar na Abinci Mai Tsafta na WHO su ne: kiyaye tsafta; raba ɗanyen abinci da dafaffe; dafa abinci sosai; adana abinci a yanayin zafi mai aminci; yi amfani da ruwa da kayan abinci masu tsafta.",
+      "harm": "WHO ta ce abinci mara tsafta na iya haifar da cututtuka fiye da 200, daga gudawa zuwa ciwon daji. Yara 'yan ƙasa da shekara 5 ne ke ɗaukar kashi 29% na illar lafiya da abinci mara tsafta ke haifarwa.",
+      "whatToDo": [
+        "Wanke hannu kafin taɓa abinci da kuma akai-akai yayin girki.",
+        "Ware ɗanyen nama da kifi daga dafaffen abinci, kuma ka yi amfani da wuƙa da allo daban-daban a kansu.",
+        "Sake dumama dafaffen abinci har sai ya yi zafi sosai har ciki.",
+        "Kada ka bar dafaffen abinci a waje fiye da awa biyu.",
+        "Wanke 'ya'yan itace da kayan lambu da ruwa mai tsafta."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        },
+        {
+          "label": "WHO: Bayani kan tsaftar abinci",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ],
+      "mythOriginNote": "Imani ne da ya yaɗu. Littafin WHO na \"Mabuɗai Biyar\" ya gyara shi; ba daga rahotannin Africa Check yake ba."
+    },
+    {
+      "id": "garlic-covid",
+      "topic": "Tafarnuwa da COVID-19",
+      "myth": "Tafarnuwa tana warkar da COVID-19.",
+      "fact": "WHO ta ce babu hujja cewa cin tafarnuwa ya kare mutane daga COVID-19, ko da yake tafarnuwa na iya samun wasu sinadarai masu yaƙi da ƙwayoyin cuta. Babu wani abinci ko ƙarin sinadarin abinci da zai iya hana ko warkar da COVID-19, amma cin abinci mai gina jiki yana taimaka wa garkuwar jiki.",
+      "harm": "Masu bincike sun yi gargaɗi cewa mutanen da ke amfani da tafarnuwa maimakon kulawar likita na iya fuskantar matsalolin lafiya masu tsanani da mutuwa.",
+      "whatToDo": [
+        "Ci tafarnuwa a matsayin abinci, ba a matsayin magani ba.",
+        "Ci abinci iri-iri mai gina jiki don taimaka wa jikinka.",
+        "Idan ba ka da lafiya, bi shawarar ma'aikacin lafiya."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Tambayoyi da amsoshi kan abinci da COVID-19",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
+        },
+        {
+          "label": "WHO: #HealthyAtHome – Abinci mai gina jiki",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 2 (Jan–Afr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-063"
+      }
+    },
+    {
+      "id": "lemon-water-cancer",
+      "topic": "Ruwan lemun tsami da ciwon daji",
+      "myth": "Shan ruwan lemun tsami mai zafi ba tare da sukari ba yana hana ciwon daji, yana kashe ƙwayoyin ciwon daji kuma yana tsawaita rayuwa.",
+      "fact": "WHO ta ce ana iya warkar da nau'o'in ciwon daji da yawa idan an gano su da wuri kuma an yi musu magani yadda ya kamata. Kimanin kashi 38% na ciwon daji ana iya hana su ta hanyar guje wa abubuwan haɗari kamar taba, da kuma yin allurar rigakafin HPV da hepatitis B inda aka ba da shawarar hakan.",
+      "harm": "Masu bincike sun yi gargaɗi cewa dogaro da ruwan lemun tsami kaɗai na iya jefa masu ciwon daji cikin babban haɗari.",
+      "whatToDo": [
+        "Je wurin ma'aikacin lafiya da wuri idan ka lura da wani canji a jikinka da ke damunka.",
+        "Kada ka daina ko ka jinkirta maganin ciwon daji saboda maganin gida.",
+        "Guji taba, ci abinci mai gina jiki tare da 'ya'yan itace da kayan lambu, kuma ka riƙa motsa jiki.",
+        "Tambayi ma'aikacin lafiya ko kai ko ɗanka kuna buƙatar allurar rigakafin HPV ko hepatitis B."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan ciwon daji",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 4 (Agu–Dis 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-165"
+      }
+    },
+    {
+      "id": "bitter-leaf-diabetes",
+      "topic": "Ganyen shiwaka da ciwon suga",
+      "myth": "Kofin ruwan ganyen shiwaka da utazi kowace safiya yana warkar da ciwon suga.",
+      "fact": "WHO ta ce ana magance ciwon suga da abinci, motsa jiki da magani, kuma ana iya guje wa illolinsa ta hanyar duba lafiya akai-akai da magani a kan lokaci. Cin abinci mai gina jiki, motsa jiki akai-akai, nauyi mai kyau da guje wa taba suna taimakawa wajen hana ko jinkirta ciwon suga na nau'i na 2.",
+      "harm": "Masu bincike sun yi gargaɗi cewa mutane na iya ƙin zuwa wurin likita ko su daina shan maganin da aka rubuta musu, wanda yake da haɗari.",
+      "whatToDo": [
+        "Ci gaba da shan maganin ciwon suga da ma'aikacin lafiya ya rubuta maka.",
+        "Ci abinci mai gina jiki kuma ka riƙa motsa jiki.",
+        "Riƙa duba lafiya akai-akai. Da lokaci ciwon suga na iya lalata zuciya, idanu, ƙoda da jijiyoyi, kuma duba lafiya yana taimakawa a gano matsaloli da wuri.",
+        "Yi magana da ma'aikacin lafiya kafin ka ƙara wani maganin ganye."
+      ],
+      "localNames": [
+        {
+          "name": "Onugbu",
+          "language": "Ibo",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Ewuro",
+          "language": "Yoruba",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Utazi",
+          "language": "Igbo",
+          "refersTo": "Gongronema latifolium"
+        },
+        {
+          "name": "Arokeke",
+          "language": "Yoruba",
+          "refersTo": "Gongronema latifolium"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan ciwon suga",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 4 (Agu–Dis 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-154"
+      }
+    },
+    {
+      "id": "coconut-water-poison",
+      "topic": "Ruwan kwakwa da guba",
+      "myth": "Ruwan kwakwa yana kashe guba.",
+      "fact": "Guba tana buƙatar taimakon likita na gaggawa. NHS ta ce idan kana tunanin wani ya sha guba, kada ka ba shi abinci ko abin sha, kuma kada ka yi ƙoƙarin sa shi amai, domin zai iya shaƙewa.",
+      "harm": "Masu bincike sun ce iƙirarin ba shi da tushe a kimiyya kuma zai iya ruɗar da mutane a lokacin gaggawa.",
+      "whatToDo": [
+        "Kai mutumin asibiti ko kira agajin gaggawa nan take.",
+        "Ɗauki kwali ko kwalbar abin da ya sha don nuna wa likitoci.",
+        "Kada ka ba shi abinci ko abin sha, har da ruwan kwakwa, kuma kada ka sa shi amai.",
+        "Ajiye magunguna da sinadarai inda yara ba za su kai ba, zai fi kyau a kulle."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Guba",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 2 (Jan–Afr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-061"
+      }
+    }
+  ]
+}

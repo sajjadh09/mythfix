@@ -1,0 +1,195 @@
+{
+  "id": "nutrition",
+  "title": "Àròsọ nípa oúnjẹ",
+  "intro": "Àhesọ mẹ́fà nípa oúnjẹ àti ohun mímu, tí a ti yẹ̀ wò pẹ̀lú ìmọ̀ràn WHO àti NHS, pẹ̀lú bí a ṣe lè pa oúnjẹ àti omi mọ́.",
+  "cards": [
+    {
+      "id": "safe-water",
+      "topic": "Omi mímu tó láàbò",
+      "myth": "\"Omi alkaline\" tí a fi ọsàn wẹ́wẹ́ ṣe máa ń pa jẹjẹrẹ, ó ń pa kòkòrò, ó sì ń wo ọ̀pọ̀ àìsàn sàn láti òórùn ẹnu dé onígbáméjì.",
+      "fact": "Oúnjẹ tàbí omi tí kòkòrò onígbáméjì ti bà jẹ́ ni a fi ń kó àrùn onígbáméjì. WHO sọ pé omi tó láàbò, ìmọ́tótó àyíká àti ìmọ́tótó ara ṣe pàtàkì láti dènà rẹ̀. A lè fi ORS tọ́jú ọ̀pọ̀ ẹni tó ní onígbáméjì, ṣùgbọ́n àwọn tó le nílò omi tí a fi abẹ́rẹ́ fún (drip) àti oògùn apakòkòrò. Omi tó dà bí mímọ́ lè má láàbò.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé ọ̀rọ̀ yìí lè fún ènìyàn ní ìrètí èké, kí ó sì dí wọn lọ́wọ́ láti rí ìtọ́jú ní àkókò. WHO sọ pé onígbáméjì lè burú sí i kíákíá, nítorí náà bíbẹ̀rẹ̀ ìtọ́jú ní kùtùkùtù ń gba ẹ̀mí là.",
+      "whatToDo": [
+        "Mu omi láti orísun tó láàbò.",
+        "Má fi ìrísí omi dá a lẹ́jọ́. WHO sọ pé a kò lè fi ojú mọ omi tó láàbò.",
+        "Fi ọṣẹ fọ ọwọ́ lẹ́yìn ìgbọ̀nsẹ̀ àti kí o tó fọwọ́ kan oúnjẹ.",
+        "Tí ẹnìkan bá ṣàdédé ní ìgbẹ́ gbuuru tó dà bí omi, fún un ní ORS kí o sì gbé e lọ sọ́dọ̀ òṣìṣẹ́ ìlera kíákíá."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa onígbáméjì",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+        },
+        {
+          "label": "WHO: Àlàyé nípa omi mímu",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 1 (Oṣù 10–12, 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-031"
+      }
+    },
+    {
+      "id": "safe-food",
+      "topic": "Oúnjẹ tó láàbò",
+      "myth": "Tí oúnjẹ bá dára lójú, tí òórùn àti adùn rẹ̀ sì dára, kò léwu láti jẹ.",
+      "fact": "WHO sọ pé ọ̀pọ̀ kòkòrò tó ń fa àìsàn kì í yí ìrísí oúnjẹ padà, àti pé òórùn, adùn àti ìrísí oúnjẹ kì í ṣe àmì tó dára láti mọ̀ bóyá yóò mú ọ ṣàìsàn. Kọ́kọ́rọ́ Márùn-ún WHO sí Oúnjẹ Aláìléwu ni: máa ṣe ìmọ́tótó; ya oúnjẹ tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná; se oúnjẹ dáadáa; tọ́jú oúnjẹ sí ìwọ̀n ooru tó láàbò; lo omi àti èròjà tó láàbò.",
+      "harm": "WHO sọ pé oúnjẹ tí kò láàbò lè fa àìsàn tó ju 200 lọ, láti ìgbẹ́ gbuuru dé jẹjẹrẹ. Àwọn ọmọdé tí kò tíì pé ọdún márùn-ún ló ń ru ìdá 29 nínú ọgọ́rùn-ún ẹrù àìsàn tí oúnjẹ tí kò láàbò ń fà.",
+      "whatToDo": [
+        "Fọ ọwọ́ kí o tó fọwọ́ kan oúnjẹ, kí o sì máa fọ ọ́ léraléra nígbà tí o bá ń se oúnjẹ.",
+        "Ya ẹran tútù àti ẹja tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná, kí o sì lo ọ̀bẹ àti pákó ọ̀tọ̀ fún wọn.",
+        "Tún oúnjẹ jíjinná gbé kaná títí yóò fi gbóná dáadáa dé inú.",
+        "Má ṣe fi oúnjẹ jíjinná sílẹ̀ níta fún ju wákàtí méjì lọ.",
+        "Fi omi tó láàbò fọ èso àti ẹ̀fọ́."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        },
+        {
+          "label": "WHO: Àlàyé nípa ààbò oúnjẹ",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ],
+      "mythOriginNote": "Ìgbàgbọ́ tó gbòde ni. Ìwé \"Kọ́kọ́rọ́ Márùn-ún\" WHO ló ṣàtúnṣe rẹ̀; kò wá láti inú ìròyìn Africa Check."
+    },
+    {
+      "id": "garlic-covid",
+      "topic": "Aáyù àti COVID-19",
+      "myth": "Aáyù máa ń wo COVID-19 sàn.",
+      "fact": "WHO sọ pé kò sí ẹ̀rí pé jíjẹ aáyù ti dáàbò bo àwọn ènìyàn lọ́wọ́ COVID-19, bí ó tilẹ̀ jẹ́ pé aáyù lè ní agbára díẹ̀ láti bá kòkòrò jà. Kò sí oúnjẹ tàbí àfikún oúnjẹ kankan tó lè dènà tàbí wo COVID-19 sàn, ṣùgbọ́n oúnjẹ aṣaralóore ń ṣèrànwọ́ fún agbára ìdáàbòbò ara.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé àwọn tó ń lo aáyù dípò ìtọ́jú dókítà lè dojú kọ ìṣòro ìlera líle àti ikú.",
+      "whatToDo": [
+        "Jẹ aáyù gẹ́gẹ́ bí oúnjẹ, kì í ṣe gẹ́gẹ́ bí oògùn.",
+        "Jẹ oríṣiríṣi oúnjẹ aṣaralóore láti ràn ara rẹ lọ́wọ́.",
+        "Tí ara rẹ kò bá yá, tẹ̀lé ìmọ̀ràn òṣìṣẹ́ ìlera."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Ìbéèrè àti ìdáhùn nípa oúnjẹ àti COVID-19",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
+        },
+        {
+          "label": "WHO: #HealthyAtHome – Oúnjẹ aṣaralóore",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 2 (Oṣù 1–4, 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-063"
+      }
+    },
+    {
+      "id": "lemon-water-cancer",
+      "topic": "Omi ọsàn wẹ́wẹ́ àti jẹjẹrẹ",
+      "myth": "Mímu omi ọsàn wẹ́wẹ́ gbígbóná láìsí ṣúgà máa ń dènà jẹjẹrẹ, ó ń pa sẹ́ẹ̀lì jẹjẹrẹ, ó sì ń mú ẹ̀mí gùn.",
+      "fact": "WHO sọ pé a lè wo ọ̀pọ̀ irú jẹjẹrẹ sàn tí a bá rí wọn ní kùtùkùtù tí a sì tọ́jú wọn dáadáa. A lè dènà nǹkan bí ìdá 38 nínú ọgọ́rùn-ún jẹjẹrẹ nípa yíyẹra fún ohun tó ń fa ewu bí tábà, àti nípa gbígba àjẹsára HPV àti hepatitis B níbi tí a ti dábàá rẹ̀.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé gbígbẹ́kẹ̀lé omi ọsàn wẹ́wẹ́ nìkan lè fi àwọn tó ní jẹjẹrẹ sínú ewu ńlá.",
+      "whatToDo": [
+        "Lọ rí òṣìṣẹ́ ìlera ní kùtùkùtù tí o bá ṣàkíyèsí àyípadà kan lára rẹ tó ń dà ọ́ láàmú.",
+        "Má ṣe dá ìtọ́jú jẹjẹrẹ dúró tàbí fà á sẹ́yìn nítorí oògùn ìbílẹ̀.",
+        "Yẹra fún tábà, jẹ oúnjẹ aṣaralóore pẹ̀lú èso àti ẹ̀fọ́, kí o sì máa ṣe eré ìdárayá.",
+        "Béèrè lọ́wọ́ òṣìṣẹ́ ìlera bóyá ìwọ tàbí ọmọ rẹ nílò àjẹsára HPV tàbí hepatitis B."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa jẹjẹrẹ",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 4 (Oṣù 8–12, 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-165"
+      }
+    },
+    {
+      "id": "bitter-leaf-diabetes",
+      "topic": "Ewúro àti àtọ̀gbẹ",
+      "myth": "Ife omi ewúro àti utazi (arokeke) lárààárọ̀ máa ń wo àtọ̀gbẹ sàn.",
+      "fact": "WHO sọ pé oúnjẹ, eré ìdárayá àti oògùn ni a fi ń tọ́jú àtọ̀gbẹ, àti pé a lè yẹra fún ìpalára rẹ̀ nípa àyẹ̀wò déédéé àti ìtọ́jú ní àkókò. Oúnjẹ aṣaralóore, eré ìdárayá déédéé, ìwọ̀n ara tó dára àti yíyẹra fún tábà ń ṣèrànwọ́ láti dènà tàbí fa àtọ̀gbẹ oríṣi kejì sẹ́yìn.",
+      "harm": "Àwọn olùwádìí kìlọ̀ pé àwọn ènìyàn lè kọ̀ láti lọ rí dókítà tàbí kí wọ́n dá oògùn tí a kọ fún wọn dúró, èyí sì léwu.",
+      "whatToDo": [
+        "Máa bá a lọ láti lo oògùn àtọ̀gbẹ tí òṣìṣẹ́ ìlera kọ fún ọ.",
+        "Jẹ oúnjẹ aṣaralóore kí o sì máa ṣe eré ìdárayá.",
+        "Máa lọ fún àyẹ̀wò déédéé. Bí àkókò ti ń lọ, àtọ̀gbẹ lè ba ọkàn, ojú, kíndìnrín àti iṣan ara jẹ́, àyẹ̀wò sì ń ṣèrànwọ́ láti rí ìṣòro ní kùtùkùtù.",
+        "Bá òṣìṣẹ́ ìlera sọ̀rọ̀ kí o tó fi oògùn ewé kankan kún un."
+      ],
+      "localNames": [
+        {
+          "name": "Onugbu",
+          "language": "Ibo",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Ewuro",
+          "language": "Yoruba",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Utazi",
+          "language": "Igbo",
+          "refersTo": "Gongronema latifolium"
+        },
+        {
+          "name": "Arokeke",
+          "language": "Yoruba",
+          "refersTo": "Gongronema latifolium"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Àlàyé nípa àtọ̀gbẹ",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 4 (Oṣù 8–12, 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-154"
+      }
+    },
+    {
+      "id": "coconut-water-poison",
+      "topic": "Omi àgbọn àti májèlé",
+      "myth": "Omi àgbọn máa ń pa agbára májèlé.",
+      "fact": "Májèlé nílò ìrànlọ́wọ́ dókítà ní pàjáwìrì. NHS sọ pé tí o bá rò pé ẹnìkan ti jẹ májèlé, má ṣe fún un ní oúnjẹ tàbí ohun mímu, má sì gbìyànjú láti mú un bì, nítorí ó lè fún un pa.",
+      "harm": "Àwọn olùwádìí sọ pé ọ̀rọ̀ yìí kò ní ìpìlẹ̀ ìmọ̀ sáyẹ́ǹsì, ó sì lè ṣi àwọn ènìyàn lọ́nà nígbà pàjáwìrì.",
+      "whatToDo": [
+        "Gbé ẹni náà lọ sí ilé ìwòsàn tàbí pe ìrànlọ́wọ́ pàjáwìrì lójú ẹsẹ̀.",
+        "Mú páálí tàbí ìgò ohun tí ó gbé mì dání láti fi han àwọn dókítà.",
+        "Má fún un ní oúnjẹ tàbí ohun mímu, pẹ̀lú omi àgbọn, má sì mú un bì.",
+        "Tọ́jú oògùn àti kẹ́míkà sí ibi tí ọwọ́ ọmọdé kò lè tó, ó dára jù kí a tì í pa."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Májèlé",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Ìròyìn Africa Check 2 (Oṣù 1–4, 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-061"
+      }
+    }
+  ]
+}

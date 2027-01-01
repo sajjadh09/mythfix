@@ -78,16 +78,16 @@
     "cta": "Go to home page"
   },
   "mythCards": {
-    "mythLabel": "Myth",
-    "factLabel": "Fact",
-    "harmLabel": "Possible harm",
-    "whatToDoLabel": "What to do",
-    "localNamesLabel": "Local names",
-    "factSourcesLabel": "Trusted sources for the fact",
-    "reportedInLabel": "Where this claim was reported:",
-    "claimIdLabel": "claim",
-    "creditText": "Rumours with a report link come from \"Monitoring health misinformation in Nigeria\", quarterly reports by researchers from the Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi, published by Africa Check under the CC BY-SA 4.0 licence. We shortened the claims and paired them with WHO and NHS guidance. Our adapted myth cards are shared under the same licence, CC BY-SA 4.0.",
-    "creditReportsLink": "Africa Check health misinformation reports",
-    "disclaimer": "\"Possible harm\" is based on the researchers' assessment and public health guidance, not a medical diagnosis. Always ask a qualified health worker about your own health."
+    "mythLabel": "Jita-jita",
+    "factLabel": "Gaskiya",
+    "harmLabel": "Illar da za ta iya haifarwa",
+    "whatToDoLabel": "Abin da za a yi",
+    "localNamesLabel": "Sunayen gida",
+    "factSourcesLabel": "Majiyoyin da aka amince da su",
+    "reportedInLabel": "Inda aka ruwaito wannan iƙirari:",
+    "claimIdLabel": "iƙirari",
+    "creditText": "Jita-jitar da ke da hanyar haɗi zuwa rahoto an ɗauko su ne daga \"Monitoring health misinformation in Nigeria\", rahotanni na kowane wata uku da masu bincike daga Sashen Sadarwa na Jami'ar Legas suka rubuta, ƙarƙashin jagorancin Dr Theresa Amobi, kuma Africa Check ta wallafa su ƙarƙashin lasisin CC BY-SA 4.0. Mun taƙaita iƙirarin kuma mun haɗa su da shawarwarin WHO da NHS. Katunan da muka daidaita ana raba su ƙarƙashin lasisi ɗaya, CC BY-SA 4.0.",
+    "creditReportsLink": "Rahotannin Africa Check kan bayanan lafiya na ƙarya",
+    "disclaimer": "\"Illar da za ta iya haifarwa\" ta dogara ne kan ra'ayin masu bincike da shawarwarin kiwon lafiya, ba gano cuta daga likita ba. Koyaushe ka tambayi ƙwararren ma'aikacin lafiya game da lafiyarka."
   }
 }

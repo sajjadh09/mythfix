@@ -1,0 +1,209 @@
+{
+  "id": "prevention",
+  "title": "Rigakafi: dakatar da jita-jita, zauna lafiya",
+  "intro": "Jita-jita shida da suka yaɗu, an duba su da shawarwarin WHO da NHS, tare da matakai masu sauƙi da za ka ɗauka yau.",
+  "cards": [
+    {
+      "id": "malaria-fever",
+      "topic": "Zazzaɓin cizon sauro da zazzaɓi",
+      "myth": "Ganyen dogonyaro ko man ƙwayarsa yana warkar da zazzaɓin cizon sauro, taifot da sauran cututtuka da yawa.",
+      "fact": "Ba kowane zazzaɓi ne na cizon sauro ba. A farko, zazzaɓin cizon sauro yana kama da sauran zazzaɓi, don haka WHO ta ce a tabbatar da kowane zato ta hanyar gwaji (gwajin gaggawa ko na na'urar hangen nesa) kafin a fara magani. Ana warkar da zazzaɓin cizon sauro da aka tabbatar da magunguna na gaskiya, kamar maganin haɗin artemisinin (ACT).",
+      "harm": "Yin maganin zazzaɓi a gida da ganye na iya jinkirta magani na gaskiya. WHO ta yi gargaɗi cewa nau'in zazzaɓin cizon sauro mafi haɗari na iya tsananta ya kashe mutum cikin awa 24 idan ba a yi masa magani ba.",
+      "whatToDo": [
+        "Idan kana da zazzaɓi, je asibiti, kantin magani ko wurin ma'aikacin lafiya ka nemi gwajin zazzaɓin cizon sauro.",
+        "Idan gwajin ya nuna akwai cutar, sha maganin daidai yadda ma'aikacin lafiya ya faɗa.",
+        "Idan gwajin ya nuna babu, tambayi abin da zai iya haddasa zazzaɓin.",
+        "Yara 'yan ƙasa da shekara 5 da mata masu ciki sun fi fuskantar haɗarin zazzaɓin cizon sauro mai tsanani, don haka a duba su da gaggawa."
+      ],
+      "localNames": [
+        {
+          "name": "Dogonyaro",
+          "language": "popular name in Nigeria (language not stated)",
+          "refersTo": "neem"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan zazzaɓin cizon sauro",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 1 (Okt–Dis 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-005"
+      }
+    },
+    {
+      "id": "mosquito-nets",
+      "topic": "Gidan sauro",
+      "myth": "Ganyen doddoya yana korar sauro kuma yana rage zazzaɓi, tari da sauran matsaloli da yawa.",
+      "fact": "WHO ta ce manyan hanyoyi biyu na yaƙi da sauron da ke yaɗa zazzaɓin cizon sauro su ne gidan sauro mai magani da fesa maganin ƙwari a cikin gida. Suna da matuƙar tasiri wajen hana kamuwa da cutar.",
+      "harm": "Idan ka dogara da ganye maimakon gidan sauro mai magani, ƙila ba za ka sami kariya daga sauron zazzaɓi ba. Masu bincike sun kuma yi gargaɗi cewa dogaro da ganyen kaɗai na iya hana mutane zuwa wurin ma'aikacin lafiya.",
+      "whatToDo": [
+        "Kwana a cikin gidan sauro mai magani.",
+        "Yara 'yan ƙasa da shekara 5 da mata masu ciki sun fi fuskantar haɗarin zazzaɓin cizon sauro mai tsanani, don haka tabbatar da cewa su ma suna da kariya.",
+        "Ko da kana kwana a gidan sauro, idan zazzaɓi ya kama ka, yi gwajin zazzaɓin cizon sauro."
+      ],
+      "localNames": [
+        {
+          "name": "Efinrin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan zazzaɓin cizon sauro",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 3 (Mayu–Yul 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%203_August%202020.pdf",
+        "claimId": "AC-NG-R3-124"
+      }
+    },
+    {
+      "id": "handwashing",
+      "topic": "Wanke hannu",
+      "myth": "Ruwan lemun tsami yana aiki a matsayin sinadarin tsaftace hannu na halitta.",
+      "fact": "WHO ta shawarci a tsaftace hannu da sinadarin tsaftace hannu mai barasa ko a wanke shi da sabulu da ruwa. NHS ta ce a wanke hannu na kimanin daƙiƙa 20, wato tsawon lokacin rera waƙar \"Happy Birthday\" sau biyu. WHO ta kuma ce wanke hannu da sabulu yana taimakawa wajen hana gudawa.",
+      "harm": "Masu bincike sun ce wannan iƙirari ba shi da hujja kuma zai iya jawo rashin lafiya mai tsanani idan aka yi amfani da shi maimakon wanke hannu yadda ya kamata.",
+      "whatToDo": [
+        "Wanke hannu da sabulu da ruwa na kimanin daƙiƙa 20, ka goge tsakanin yatsu da bayan hannu.",
+        "Wanke hannu bayan shiga bayan gida ko canza wa jariri zanin ciki.",
+        "Wanke hannu kafin cin abinci, da kuma kafin da bayan taɓa ɗanyen abinci kamar nama da kayan lambu.",
+        "Wanke hannu bayan fyace hanci, atishawa ko tari."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Karyata jita-jitar COVID-19",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
+        },
+        {
+          "label": "NHS: Hanya mafi kyau ta wanke hannu",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        },
+        {
+          "label": "WHO: Bayani kan cutar gudawa",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 2 (Jan–Afr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-069"
+      }
+    },
+    {
+      "id": "vaccines",
+      "topic": "Allurar rigakafi",
+      "myth": "An ƙirƙiri cutar korona ne don rage yawan mutanen duniya, kuma za a yi amfani da allurar rigakafi don saka wa 'yan Afirka cutar, don haka a ƙi allurar.",
+      "fact": "WHO ta ce allurar rigakafi hanya ce mai sauƙi, mai aminci kuma mai tasiri ta kare ka daga cututtuka masu haɗari. Kafin a fara amfani da allurar rigakafi, tana wuce matakai da dama na gwaje-gwajen asibiti masu tsauri, kuma hukumomin lafiya suna ci gaba da bibiyar amincinta bayan haka. A cikin shekaru 50 da suka wuce, allurar rigakafi ta cututtuka 14 kacal ta ceci aƙalla rayuka miliyan 154.",
+      "harm": "Masu bincike sun yi gargaɗi cewa wannan jita-jita na iya sa mutane su ƙi allurar rigakafi kuma su yi watsi da shawarwarin tsaro na ƙwararrun likitoci.",
+      "whatToDo": [
+        "Kai ɗanka duk allurar rigakafi bisa jadawali a cibiyar lafiya.",
+        "Tambayi ma'aikacin lafiya duk tambayar da kake da ita. WHO ta ce za su iya taimaka maka ka yanke shawara bisa ilimi.",
+        "Ka tabbatar da labarin allurar rigakafi daga majiyoyi na hukuma kamar WHO kafin ka yaɗa shi."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Menene allurar rigakafi?",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+        },
+        {
+          "label": "WHO: Amincin allurar rigakafi",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 2 (Jan–Afr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-082"
+      }
+    },
+    {
+      "id": "see-a-health-worker",
+      "topic": "Lokacin zuwa wurin ma'aikacin lafiya: shanyewar ɓarin jiki",
+      "myth": "Ruwan katantanwa da aka haɗa da madarar Peak, cokali uku sau uku a rana, yana warkar da shanyewar ɓarin jiki.",
+      "fact": "Shanyewar ɓarin jiki tana buƙatar agajin gaggawa na likita. NHS ta ce a tuna FAST: fuska (Face) ta faɗi gefe ɗaya, raunin hannu (Arm), matsalar magana (Speech) — lokaci (Time) ne na kiran agajin gaggawa. Nemi taimako nan take, ko da alamomin sun tafi.",
+      "harm": "Masu bincike sun yi gargaɗi cewa wannan maganin gida ba shi da hujja, kuma idan aka yi amfani da shi maimakon neman taimakon likita, sakamakon na iya zama mutuwa ko matsalolin lafiya masu tsanani.",
+      "whatToDo": [
+        "Idan ka ga fuska ta faɗi, raunin hannu ko matsalar magana, kai mutumin asibiti nan take.",
+        "Sauran alamomin gargaɗi sun haɗa da rauni ko rashin jin wani ɓangare na jiki, ɓacin gani ko makanta kwatsam, da ruɗewa.",
+        "Kada ka jira ka ga ko alamomin za su wuce, kuma kada ka ba da maganin gida maimakon kulawar likita."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Alamomin shanyewar ɓarin jiki",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 4 (Agu–Dis 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-162"
+      }
+    },
+    {
+      "id": "ors-diarrhoea",
+      "topic": "Gudawa: yi amfani da ORS",
+      "myth": "Ganyen doddoya yana warkar da gudawa, zawo mai jini, ciwon ciki da amai.",
+      "fact": "WHO ta ce ya kamata a yi maganin gudawa da ruwan gishiri da sukari na sha (ORS), wato haɗin ruwa mai tsafta, gishiri da sukari, wanda ke mayar da ruwa da gishirin da jiki ya rasa. Shan ƙwayoyin zinc na kwana 10 zuwa 14 yana rage tsawon gudawa kuma yana taimakawa warkewa. Gudawa ita ce ta uku a cikin manyan abubuwan da ke kashe yara 'yan ƙasa da shekara 5.",
+      "harm": "Masu bincike sun yi gargaɗi cewa iƙirarin na iya hana mutane neman kulawa ta gaskiya. WHO ta bayyana cewa gudawa na iya hana jiki ruwa da gishirin da yake buƙata don rayuwa.",
+      "whatToDo": [
+        "Ba da ORS don mayar da ruwa da gishirin da aka rasa.",
+        "Tambayi ma'aikacin lafiya game da ƙwayoyin zinc ga yaron da ke da gudawa.",
+        "Ci gaba da ba da abinci mai gina jiki, har da nonon uwa, lokacin gudawa.",
+        "Je wurin ma'aikacin lafiya da sauri idan bayan gida ya yi yawa sosai, ya yi ruwa sosai ko yana da jini, ko kuma gudawa ta wuce kwana 3."
+      ],
+      "localNames": [
+        {
+          "name": "Efirin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Bayani kan cutar gudawa",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Rahoton Africa Check na 1 (Okt–Dis 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-006"
+      }
+    }
+  ]
+}
