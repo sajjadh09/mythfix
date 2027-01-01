@@ -6,8 +6,8 @@
     {
       "id": "malaria-fever",
       "topic": "Bezgak va isitma",
-      "myth": "Neem (dogonyaro) barglari yoki urugʻ moyi bezgak, ich terlama va boshqa koʻp kasalliklarni davolaydi.",
-      "fact": "Har qanday isitma bezgak emas. Boshlanishida bezgak boshqa koʻp isitmalarga oʻxshaydi, shuning uchun JSST har bir gumon qilingan holatni davolashdan oldin test (tezkor test yoki mikroskop) bilan tasdiqlashni tavsiya qiladi. Tasdiqlangan bezgak artemizinin asosidagi kombinatsiyalangan terapiya (AKT) kabi haqiqiy dorilar bilan davolanadi.",
+      "myth": "Neem (Dogonyaro) barglari yoki urugʻ moyi bezgak, ich terlama va boshqa koʻp kasalliklarni davolaydi.",
+      "fact": "Neem (Dogonyaro) bezgakka qarshi isbotlangan davo emas. Har qanday isitma bezgak emas. Boshlanishida bezgak boshqa koʻp isitmalarga oʻxshaydi, shuning uchun JSST har bir gumon qilingan holatni davolashdan oldin test (tezkor test yoki mikroskop) bilan tasdiqlashni tavsiya qiladi. Tasdiqlangan bezgak artemizinin asosidagi kombinatsiyalangan terapiya (AKT) kabi haqiqiy dorilar bilan davolanadi.",
       "harm": "Isitmani uyda barglar bilan davolash haqiqiy davolanishni kechiktirishi mumkin. JSST ogohlantiradiki, bezgakning eng xavfli turi davolanmasa, 24 soat ichida ogʻirlashib, oʻlimga olib kelishi mumkin.",
       "whatToDo": [
         "Isitma boʻlsa, klinika, dorixona yoki tibbiyot xodimiga boring va bezgak testini soʻrang.",
@@ -39,7 +39,7 @@
       "id": "mosquito-nets",
       "topic": "Chivinga qarshi toʻrlar",
       "myth": "Xushboʻy rayhon bargi chivinlarni haydaydi va isitma, yoʻtal hamda boshqa koʻp muammolarni yengillashtiradi.",
-      "fact": "JSST bezgak tarqatadigan chivinlarga qarshi ikki asosiy usulni koʻrsatadi: insektitsid shimdirilgan toʻrlar va uy ichini insektitsid bilan purkash. Ular yuqishning oldini olishda juda samarali.",
+      "fact": "Xushboʻy rayhon bezgak chivinlaridan himoya qilishi haqida dalil yoʻq. JSST bezgak tarqatadigan chivinlarga qarshi ikki asosiy usulni koʻrsatadi: insektitsid shimdirilgan toʻrlar va uy ichini insektitsid bilan purkash. Ular yuqishning oldini olishda juda samarali.",
       "harm": "Ishlov berilgan toʻr oʻrniga oʻsimlikka tayansangiz, bezgak chivinlaridan himoyasiz qolishingiz mumkin. Tadqiqotchilar faqat oʻsimlikka ishonish odamlarni tibbiyot xodimiga borishdan toʻxtatishi mumkinligini ham aytadi.",
       "whatToDo": [
         "Insektitsid shimdirilgan toʻr ostida uxlang.",
@@ -77,7 +77,7 @@
       "id": "handwashing",
       "topic": "Qoʻl yuvish",
       "myth": "Laym yoki limon sharbati tabiiy qoʻl antiseptigi vazifasini bajaradi.",
-      "fact": "JSST qoʻllarni spirtli antiseptik bilan tozalash yoki sovun va suv bilan yuvishni maslahat beradi. NHS qoʻlni taxminan 20 soniya — «Tugʻilgan kuning bilan» qoʻshigʻini ikki marta kuylash vaqti davomida yuvishni tavsiya qiladi. JSST sovun bilan qoʻl yuvish diareyaning oldini olishga yordam berishini ham taʼkidlaydi.",
+      "fact": "Laym yoki limon sharbati qoʻl antiseptigi vazifasini bajarishi haqida dalil yoʻq. JSST qoʻllarni spirtli antiseptik bilan tozalash yoki sovun va suv bilan yuvishni maslahat beradi. NHS qoʻlni taxminan 20 soniya — «Tugʻilgan kuning bilan» qoʻshigʻini ikki marta kuylash vaqti davomida yuvishni tavsiya qiladi. JSST sovun bilan qoʻl yuvish diareyaning oldini olishga yordam berishini ham taʼkidlaydi.",
       "harm": "Tadqiqotchilarning aytishicha, bu daʼvo dalillarga asoslanmagan va toʻgʻri qoʻl yuvish oʻrniga ishlatilsa, jiddiy kasallikka olib kelishi mumkin.",
       "whatToDo": [
         "Qoʻllarni sovun va suv bilan taxminan 20 soniya yuving, barmoqlar orasini va qoʻl orqasini ham ishqalang.",
@@ -112,7 +112,7 @@
       "id": "vaccines",
       "topic": "Vaksinalar",
       "myth": "Koronavirus dunyo aholisini kamaytirish uchun yaratilgan va vaksinalar orqali afrikaliklarga virus yuqtiriladi, shuning uchun vaksinadan voz keching.",
-      "fact": "JSST emlash zararli kasalliklardan himoyalanishning oddiy, xavfsiz va samarali usuli ekanini aytadi. Vaksinalar qoʻllanishdan oldin qatʼiy klinik sinovlarning bir necha bosqichidan oʻtadi, keyin ham sogʻliqni saqlash organlari ularning xavfsizligini kuzatib boradi. Soʻnggi 50 yilda atigi 14 ta kasallikka qarshi vaksinalar kamida 154 million hayotni saqlab qolgan.",
+      "fact": "Vaksinalar orqali odamlarga koronavirus yuqtirilishi yoki aholi kamaytirilishi haqida dalil yoʻq. JSST emlash zararli kasalliklardan himoyalanishning oddiy, xavfsiz va samarali usuli ekanini aytadi. Vaksinalar qoʻllanishdan oldin qatʼiy klinik sinovlarning bir necha bosqichidan oʻtadi, keyin ham sogʻliqni saqlash organlari ularning xavfsizligini kuzatib boradi. Soʻnggi 50 yilda atigi 14 ta kasallikka qarshi vaksinalar kamida 154 million hayotni saqlab qolgan.",
       "harm": "Tadqiqotchilar bu mish-mish odamlarni vaksinadan voz kechishga va tibbiyot mutaxassislarining xavfsizlik maslahatlariga eʼtibor bermaslikka undashi mumkinligidan ogohlantiradi.",
       "whatToDo": [
         "Farzandingizni tibbiyot markazidagi jadval boʻyicha barcha emlashlarga olib boring.",
@@ -140,8 +140,8 @@
     {
       "id": "see-a-health-worker",
       "topic": "Qachon tibbiyot xodimiga borish kerak: insult",
-      "myth": "Shilliqqurt suvini Peak suti bilan aralashtirib, kuniga uch marta uch choy qoshiqdan ichish insultni davolaydi.",
-      "fact": "Insult shoshilinch tibbiy yordamni talab qiladi. NHS FAST qoidasini eslashni maslahat beradi: yuz (Face) bir tomonga osilishi, qoʻl (Arm) kuchsizligi, nutq (Speech) buzilishi — shoshilinch yordam chaqirish vaqti (Time). Belgilar oʻtib ketsa ham darhol yordamga murojaat qiling.",
+      "myth": "Shilliqqurt suvini Peak suti bilan aralashtirib ichish insultni davolaydi.",
+      "fact": "Shilliqqurt suvi va sut aralashmasi insultni davolashi haqida dalil yoʻq. Insult shoshilinch tibbiy yordamni talab qiladi. NHS FAST qoidasini eslashni maslahat beradi: yuz (Face) bir tomonga osilishi, qoʻl (Arm) kuchsizligi, nutq (Speech) buzilishi — shoshilinch yordam chaqirish vaqti (Time). Belgilar oʻtib ketsa ham darhol yordamga murojaat qiling.",
       "harm": "Tadqiqotchilar bu uy vositasi dalillarga asoslanmaganini va tibbiy yordam oʻrniga ishlatilsa, oʻlim yoki jiddiy asoratlarga olib kelishi mumkinligini aytadi.",
       "whatToDo": [
         "Yuz osilishi, qoʻl kuchsizligi yoki nutq buzilishini koʻrsangiz, odamni darhol kasalxonaga olib boring.",
@@ -165,7 +165,7 @@
       "id": "ors-diarrhoea",
       "topic": "Diareya: ORS ishlating",
       "myth": "Xushboʻy rayhon (afrika rayhoni) diareya, dizenteriya, qorin ogʻrigʻi va qusishni davolaydi.",
-      "fact": "JSST diareyani ogʻiz orqali regidratatsiya eritmasi (ORS) bilan davolash kerakligini aytadi. Bu toza suv, tuz va shakar aralashmasi boʻlib, tana yoʻqotgan suv va tuzlarni qoplaydi. 10–14 kunlik rux tabletkalari kursi diareyani qisqartiradi va tuzalishga yordam beradi. Diareya 5 yoshgacha boʻlgan bolalar oʻlimining uchinchi asosiy sababidir.",
+      "fact": "Xushboʻy rayhon diareyani davolashi haqida dalil yoʻq. JSST diareyani ogʻiz orqali regidratatsiya eritmasi (ORS) bilan davolash kerakligini aytadi. Bu toza suv, tuz va shakar aralashmasi boʻlib, tana yoʻqotgan suv va tuzlarni qoplaydi. 10–14 kunlik rux tabletkalari kursi diareyani qisqartiradi va tuzalishga yordam beradi. Diareya 5 yoshgacha boʻlgan bolalar oʻlimining uchinchi asosiy sababidir.",
       "harm": "Tadqiqotchilar bu daʼvo odamlarni toʻgʻri davolanishdan toʻxtatishi mumkinligidan ogohlantiradi. JSST diareya tanani yashash uchun zarur suv va tuzlardan mahrum qilishi mumkinligini tushuntiradi.",
       "whatToDo": [
         "Yoʻqotilgan suv va tuzlarni qoplash uchun ORS bering.",

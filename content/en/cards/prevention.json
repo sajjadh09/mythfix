@@ -7,7 +7,7 @@
       "id": "malaria-fever",
       "topic": "Malaria and fever",
       "myth": "Neem leaves (Dogonyaro) or their seed oil cure malaria, typhoid and many other diseases.",
-      "fact": "Not every fever is malaria. Early malaria looks like many other fevers, so WHO says every suspected case should be confirmed with a test (a rapid test or a microscope) before treatment. Confirmed malaria is treated with proper medicines, such as artemisinin-based combination therapy (ACT).",
+      "fact": "Neem (Dogonyaro) is not a proven cure for malaria. Not every fever is malaria. Early malaria looks like many other fevers, so WHO says every suspected case should be confirmed with a test (a rapid test or a microscope) before treatment. Confirmed malaria is treated with proper medicines, such as artemisinin-based combination therapy (ACT).",
       "harm": "Treating a fever at home with leaves can delay real treatment. WHO warns that the most dangerous type of malaria can become severe and cause death within 24 hours if it is not treated.",
       "whatToDo": [
         "With a fever, go to a clinic, pharmacy or health worker and ask for a malaria test.",
@@ -39,7 +39,7 @@
       "id": "mosquito-nets",
       "topic": "Mosquito nets",
       "myth": "Scent leaf repels mosquitoes and relieves fever, coughs and many other problems.",
-      "fact": "WHO says the two main ways to control the mosquitoes that spread malaria are insecticide-treated nets (ITNs) and spraying insecticide inside homes. These are highly effective at preventing infection.",
+      "fact": "There is no proof that scent leaf protects you from malaria mosquitoes. WHO says the two main ways to control the mosquitoes that spread malaria are insecticide-treated nets (ITNs) and spraying insecticide inside homes. These are highly effective at preventing infection.",
       "harm": "If you rely on a plant instead of a treated net, you may not be protected from malaria mosquitoes. The researchers also warn that depending on the plant alone can stop people from seeing a health worker.",
       "whatToDo": [
         "Sleep under an insecticide-treated net.",
@@ -77,7 +77,7 @@
       "id": "handwashing",
       "topic": "Handwashing",
       "myth": "Lime or lemon juice works as a natural hand sanitiser.",
-      "fact": "WHO advises cleaning your hands with an alcohol-based hand rub or washing them with soap and water. The NHS says to wash for about 20 seconds, as long as it takes to sing \"Happy Birthday\" twice. WHO also says handwashing with soap helps prevent diarrhoea.",
+      "fact": "There is no proof that lime or lemon juice works as a hand sanitiser. WHO advises cleaning your hands with an alcohol-based hand rub or washing them with soap and water. The NHS says to wash for about 20 seconds, as long as it takes to sing \"Happy Birthday\" twice. WHO also says handwashing with soap helps prevent diarrhoea.",
       "harm": "The researchers say this claim is not evidence-based and could lead to serious illness if people use it instead of proper handwashing.",
       "whatToDo": [
         "Wash with soap and water for about 20 seconds, rubbing between your fingers and the backs of your hands.",
@@ -112,7 +112,7 @@
       "id": "vaccines",
       "topic": "Vaccines",
       "myth": "Coronavirus was made to reduce the world's population, and vaccines will be used to inject Africans with the virus, so refuse the vaccine.",
-      "fact": "WHO says vaccination is a simple, safe and effective way to protect you from harmful diseases. Vaccines go through several phases of strict clinical trials before use, and health authorities keep checking their safety after. Over the past 50 years, vaccines against just 14 diseases have saved at least 154 million lives.",
+      "fact": "There is no proof that vaccines are used to infect people with coronavirus or to reduce the population. WHO says vaccination is a simple, safe and effective way to protect you from harmful diseases. Vaccines go through several phases of strict clinical trials before use, and health authorities keep checking their safety after. Over the past 50 years, vaccines against just 14 diseases have saved at least 154 million lives.",
       "harm": "The researchers warn that this rumour can make people refuse vaccines and ignore safety advice from medical experts.",
       "whatToDo": [
         "Take your child for every vaccine on the schedule at your health centre.",
@@ -140,8 +140,8 @@
     {
       "id": "see-a-health-worker",
       "topic": "When to see a health worker: stroke",
-      "myth": "Snail water mixed with Peak milk, three teaspoons three times a day, treats stroke.",
-      "fact": "A stroke needs emergency medical help. The NHS says to remember FAST: Face dropping on one side, Arm weakness, Speech problems – Time to call for emergency help. Get help straight away, even if the signs go away.",
+      "myth": "Snail water mixed with Peak milk treats stroke.",
+      "fact": "There is no proof that snail water with milk treats a stroke. A stroke needs emergency medical help. The NHS says to remember FAST: Face dropping on one side, Arm weakness, Speech problems – Time to call for emergency help. Get help straight away, even if the signs go away.",
       "harm": "The researchers warn that this home remedy is not evidence-based and, if people use it instead of getting medical help, the result may be death or serious health problems.",
       "whatToDo": [
         "If you see face dropping, arm weakness or speech problems, get the person to a hospital straight away.",
@@ -165,7 +165,7 @@
       "id": "ors-diarrhoea",
       "topic": "Diarrhoea: use ORS",
       "myth": "Scent leaf (African basil) cures diarrhoea, dysentery, stomach ache and vomiting.",
-      "fact": "WHO says diarrhoea should be treated with oral rehydration solution (ORS), a mix of clean water, salt and sugar that replaces the water and salts the body loses. A 10–14 day course of zinc tablets shortens diarrhoea and helps recovery. Diarrhoea is the third leading cause of death in children under 5.",
+      "fact": "There is no proof that scent leaf cures diarrhoea. WHO says diarrhoea should be treated with oral rehydration solution (ORS), a mix of clean water, salt and sugar that replaces the water and salts the body loses. A 10–14 day course of zinc tablets shortens diarrhoea and helps recovery. Diarrhoea is the third leading cause of death in children under 5.",
       "harm": "The researchers warn the claim may stop people from seeking proper care. WHO explains that diarrhoea can leave the body without the water and salts it needs to survive.",
       "whatToDo": [
         "Give ORS to replace lost water and salts.",

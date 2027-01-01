@@ -7,7 +7,7 @@
       "id": "safe-water",
       "topic": "Omi mímu tó láàbò",
       "myth": "\"Omi alkaline\" tí a fi ọsàn wẹ́wẹ́ ṣe máa ń pa jẹjẹrẹ, ó ń pa kòkòrò, ó sì ń wo ọ̀pọ̀ àìsàn sàn láti òórùn ẹnu dé onígbáméjì.",
-      "fact": "Oúnjẹ tàbí omi tí kòkòrò onígbáméjì ti bà jẹ́ ni a fi ń kó àrùn onígbáméjì. WHO sọ pé omi tó láàbò, ìmọ́tótó àyíká àti ìmọ́tótó ara ṣe pàtàkì láti dènà rẹ̀. A lè fi ORS tọ́jú ọ̀pọ̀ ẹni tó ní onígbáméjì, ṣùgbọ́n àwọn tó le nílò omi tí a fi abẹ́rẹ́ fún (drip) àti oògùn apakòkòrò. Omi tó dà bí mímọ́ lè má láàbò.",
+      "fact": "Kò sí ẹ̀rí pé \"omi alkaline\" ọsàn wẹ́wẹ́ máa ń pa jẹjẹrẹ tàbí wo onígbáméjì sàn. Oúnjẹ tàbí omi tí kòkòrò onígbáméjì ti bà jẹ́ ni a fi ń kó àrùn onígbáméjì. WHO sọ pé omi tó láàbò, ìmọ́tótó àyíká àti ìmọ́tótó ara ṣe pàtàkì láti dènà rẹ̀. A lè fi ORS tọ́jú ọ̀pọ̀ ẹni tó ní onígbáméjì, ṣùgbọ́n àwọn tó le nílò omi tí a fi abẹ́rẹ́ fún (drip) àti oògùn apakòkòrò. Omi tó dà bí mímọ́ lè má láàbò.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé ọ̀rọ̀ yìí lè fún ènìyàn ní ìrètí èké, kí ó sì dí wọn lọ́wọ́ láti rí ìtọ́jú ní àkókò. WHO sọ pé onígbáméjì lè burú sí i kíákíá, nítorí náà bíbẹ̀rẹ̀ ìtọ́jú ní kùtùkùtù ń gba ẹ̀mí là.",
       "whatToDo": [
         "Mu omi láti orísun tó láàbò.",
@@ -42,7 +42,7 @@
       "id": "safe-food",
       "topic": "Oúnjẹ tó láàbò",
       "myth": "Tí oúnjẹ bá dára lójú, tí òórùn àti adùn rẹ̀ sì dára, kò léwu láti jẹ.",
-      "fact": "WHO sọ pé ọ̀pọ̀ kòkòrò tó ń fa àìsàn kì í yí ìrísí oúnjẹ padà, àti pé òórùn, adùn àti ìrísí oúnjẹ kì í ṣe àmì tó dára láti mọ̀ bóyá yóò mú ọ ṣàìsàn. Kọ́kọ́rọ́ Márùn-ún WHO sí Oúnjẹ Aláìléwu ni: máa ṣe ìmọ́tótó; ya oúnjẹ tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná; se oúnjẹ dáadáa; tọ́jú oúnjẹ sí ìwọ̀n ooru tó láàbò; lo omi àti èròjà tó láàbò.",
+      "fact": "Oúnjẹ tó dára lójú, tí òórùn àti adùn rẹ̀ dára, kì í fi gbogbo ìgbà láàbò. WHO sọ pé ọ̀pọ̀ kòkòrò tó ń fa àìsàn kì í yí ìrísí oúnjẹ padà, àti pé òórùn, adùn àti ìrísí oúnjẹ kì í ṣe àmì tó dára láti mọ̀ bóyá yóò mú ọ ṣàìsàn. Kọ́kọ́rọ́ Márùn-ún WHO sí Oúnjẹ Aláìléwu ni: máa ṣe ìmọ́tótó; ya oúnjẹ tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná; se oúnjẹ dáadáa; tọ́jú oúnjẹ sí ìwọ̀n ooru tó láàbò; lo omi àti èròjà tó láàbò.",
       "harm": "WHO sọ pé oúnjẹ tí kò láàbò lè fa àìsàn tó ju 200 lọ, láti ìgbẹ́ gbuuru dé jẹjẹrẹ. Àwọn ọmọdé tí kò tíì pé ọdún márùn-ún ló ń ru ìdá 29 nínú ọgọ́rùn-ún ẹrù àìsàn tí oúnjẹ tí kò láàbò ń fà.",
       "whatToDo": [
         "Fọ ọwọ́ kí o tó fọwọ́ kan oúnjẹ, kí o sì máa fọ ọ́ léraléra nígbà tí o bá ń se oúnjẹ.",
@@ -69,7 +69,7 @@
       "id": "garlic-covid",
       "topic": "Aáyù àti COVID-19",
       "myth": "Aáyù máa ń wo COVID-19 sàn.",
-      "fact": "WHO sọ pé kò sí ẹ̀rí pé jíjẹ aáyù ti dáàbò bo àwọn ènìyàn lọ́wọ́ COVID-19, bí ó tilẹ̀ jẹ́ pé aáyù lè ní agbára díẹ̀ láti bá kòkòrò jà. Kò sí oúnjẹ tàbí àfikún oúnjẹ kankan tó lè dènà tàbí wo COVID-19 sàn, ṣùgbọ́n oúnjẹ aṣaralóore ń ṣèrànwọ́ fún agbára ìdáàbòbò ara.",
+      "fact": "Aáyù kì í wo COVID-19 sàn. WHO sọ pé kò sí ẹ̀rí pé jíjẹ aáyù ti dáàbò bo àwọn ènìyàn lọ́wọ́ COVID-19, bí ó tilẹ̀ jẹ́ pé aáyù lè ní agbára díẹ̀ láti bá kòkòrò jà. Kò sí oúnjẹ tàbí àfikún oúnjẹ kankan tó lè dènà tàbí wo COVID-19 sàn, ṣùgbọ́n oúnjẹ aṣaralóore ń ṣèrànwọ́ fún agbára ìdáàbòbò ara.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé àwọn tó ń lo aáyù dípò ìtọ́jú dókítà lè dojú kọ ìṣòro ìlera líle àti ikú.",
       "whatToDo": [
         "Jẹ aáyù gẹ́gẹ́ bí oúnjẹ, kì í ṣe gẹ́gẹ́ bí oògùn.",
@@ -98,7 +98,7 @@
       "id": "lemon-water-cancer",
       "topic": "Omi ọsàn wẹ́wẹ́ àti jẹjẹrẹ",
       "myth": "Mímu omi ọsàn wẹ́wẹ́ gbígbóná láìsí ṣúgà máa ń dènà jẹjẹrẹ, ó ń pa sẹ́ẹ̀lì jẹjẹrẹ, ó sì ń mú ẹ̀mí gùn.",
-      "fact": "WHO sọ pé a lè wo ọ̀pọ̀ irú jẹjẹrẹ sàn tí a bá rí wọn ní kùtùkùtù tí a sì tọ́jú wọn dáadáa. A lè dènà nǹkan bí ìdá 38 nínú ọgọ́rùn-ún jẹjẹrẹ nípa yíyẹra fún ohun tó ń fa ewu bí tábà, àti nípa gbígba àjẹsára HPV àti hepatitis B níbi tí a ti dábàá rẹ̀.",
+      "fact": "Kò sí ẹ̀rí pé omi ọsàn wẹ́wẹ́ gbígbóná máa ń dènà jẹjẹrẹ tàbí wò ó sàn. WHO sọ pé a lè wo ọ̀pọ̀ irú jẹjẹrẹ sàn tí a bá rí wọn ní kùtùkùtù tí a sì tọ́jú wọn dáadáa. A lè dènà nǹkan bí ìdá 38 nínú ọgọ́rùn-ún jẹjẹrẹ nípa yíyẹra fún ohun tó ń fa ewu bí tábà, àti nípa gbígba àjẹsára HPV àti hepatitis B níbi tí a ti dábàá rẹ̀.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé gbígbẹ́kẹ̀lé omi ọsàn wẹ́wẹ́ nìkan lè fi àwọn tó ní jẹjẹrẹ sínú ewu ńlá.",
       "whatToDo": [
         "Lọ rí òṣìṣẹ́ ìlera ní kùtùkùtù tí o bá ṣàkíyèsí àyípadà kan lára rẹ tó ń dà ọ́ láàmú.",
@@ -123,7 +123,7 @@
       "id": "bitter-leaf-diabetes",
       "topic": "Ewúro àti àtọ̀gbẹ",
       "myth": "Ife omi ewúro àti utazi (arokeke) lárààárọ̀ máa ń wo àtọ̀gbẹ sàn.",
-      "fact": "WHO sọ pé oúnjẹ, eré ìdárayá àti oògùn ni a fi ń tọ́jú àtọ̀gbẹ, àti pé a lè yẹra fún ìpalára rẹ̀ nípa àyẹ̀wò déédéé àti ìtọ́jú ní àkókò. Oúnjẹ aṣaralóore, eré ìdárayá déédéé, ìwọ̀n ara tó dára àti yíyẹra fún tábà ń ṣèrànwọ́ láti dènà tàbí fa àtọ̀gbẹ oríṣi kejì sẹ́yìn.",
+      "fact": "Kò sí ẹ̀rí pé omi ewúro àti utazi máa ń wo àtọ̀gbẹ sàn. WHO sọ pé oúnjẹ, eré ìdárayá àti oògùn ni a fi ń tọ́jú àtọ̀gbẹ, àti pé a lè yẹra fún ìpalára rẹ̀ nípa àyẹ̀wò déédéé àti ìtọ́jú ní àkókò. Oúnjẹ aṣaralóore, eré ìdárayá déédéé, ìwọ̀n ara tó dára àti yíyẹra fún tábà ń ṣèrànwọ́ láti dènà tàbí fa àtọ̀gbẹ oríṣi kejì sẹ́yìn.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé àwọn ènìyàn lè kọ̀ láti lọ rí dókítà tàbí kí wọ́n dá oògùn tí a kọ fún wọn dúró, èyí sì léwu.",
       "whatToDo": [
         "Máa bá a lọ láti lo oògùn àtọ̀gbẹ tí òṣìṣẹ́ ìlera kọ fún ọ.",
@@ -134,7 +134,7 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Ibo",
+          "language": "Igbo",
           "refersTo": "bitter leaf"
         },
         {
@@ -170,7 +170,7 @@
       "id": "coconut-water-poison",
       "topic": "Omi àgbọn àti májèlé",
       "myth": "Omi àgbọn máa ń pa agbára májèlé.",
-      "fact": "Májèlé nílò ìrànlọ́wọ́ dókítà ní pàjáwìrì. NHS sọ pé tí o bá rò pé ẹnìkan ti jẹ májèlé, má ṣe fún un ní oúnjẹ tàbí ohun mímu, má sì gbìyànjú láti mú un bì, nítorí ó lè fún un pa.",
+      "fact": "Kò sí ẹ̀rí pé omi àgbọn máa ń pa agbára májèlé. Májèlé nílò ìrànlọ́wọ́ dókítà ní pàjáwìrì. NHS sọ pé tí o bá rò pé ẹnìkan ti jẹ májèlé, má ṣe fún un ní oúnjẹ tàbí ohun mímu, má sì gbìyànjú láti mú un bì, nítorí ó lè fún un pa.",
       "harm": "Àwọn olùwádìí sọ pé ọ̀rọ̀ yìí kò ní ìpìlẹ̀ ìmọ̀ sáyẹ́ǹsì, ó sì lè ṣi àwọn ènìyàn lọ́nà nígbà pàjáwìrì.",
       "whatToDo": [
         "Gbé ẹni náà lọ sí ilé ìwòsàn tàbí pe ìrànlọ́wọ́ pàjáwìrì lójú ẹsẹ̀.",

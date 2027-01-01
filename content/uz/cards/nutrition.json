@@ -7,7 +7,7 @@
       "id": "safe-water",
       "topic": "Xavfsiz ichimlik suvi",
       "myth": "Limondan tayyorlangan «ishqoriy suv» saratonni yoʻqotadi, dezinfeksiya qiladi va ogʻiz hididan tortib vabogacha koʻp kasalliklarni davolaydi.",
-      "fact": "Vabo vabo bakteriyalari bilan ifloslangan ovqat yoki suv orqali yuqadi. JSST uning oldini olish uchun xavfsiz suv, asosiy sanitariya va gigiyena zarurligini aytadi. Vabo bilan kasallanganlarning aksariyatini ogʻiz orqali regidratatsiya eritmasi (ORS) bilan davolash mumkin, ogʻir holatlarda esa tomir ichiga suyuqlik va antibiotiklar kerak. Tiniq koʻringan suv ham xavfli boʻlishi mumkin.",
+      "fact": "Limonli «ishqoriy suv» saratonni yoʻqotishi yoki vaboni davolashi haqida dalil yoʻq. Vabo vabo bakteriyalari bilan ifloslangan ovqat yoki suv orqali yuqadi. JSST uning oldini olish uchun xavfsiz suv, asosiy sanitariya va gigiyena zarurligini aytadi. Vabo bilan kasallanganlarning aksariyatini ogʻiz orqali regidratatsiya eritmasi (ORS) bilan davolash mumkin, ogʻir holatlarda esa tomir ichiga suyuqlik va antibiotiklar kerak. Tiniq koʻringan suv ham xavfli boʻlishi mumkin.",
       "harm": "Tadqiqotchilar bu daʼvo soxta umid berib, odamlarni oʻz vaqtida tibbiy yordam olishdan toʻxtatishi mumkinligidan ogohlantiradi. JSST vabo tez ogʻirlashishi mumkinligini, shuning uchun erta davolash hayotni saqlab qolishini aytadi.",
       "whatToDo": [
         "Xavfsiz manbadan suv iching.",
@@ -42,7 +42,7 @@
       "id": "safe-food",
       "topic": "Xavfsiz ovqat",
       "myth": "Agar ovqatning koʻrinishi, hidi va taʼmi yaxshi boʻlsa, uni yeyish xavfsiz.",
-      "fact": "JSST kasallik keltiradigan mikroblarning aksariyati ovqat koʻrinishini oʻzgartirmasligini, ovqatning hidi, taʼmi va koʻrinishi esa sizni kasal qilish-qilmasligini bildiruvchi ishonchli belgi emasligini aytadi. JSSTning xavfsiz oziq-ovqatning beshta kaliti: tozalikka rioya qiling; xom va pishgan ovqatni ajrating; yaxshilab pishiring; ovqatni xavfsiz haroratda saqlang; xavfsiz suv va xomashyodan foydalaning.",
+      "fact": "Koʻrinishi, hidi va taʼmi yaxshi boʻlgan ovqat har doim ham xavfsiz emas. JSST kasallik keltiradigan mikroblarning aksariyati ovqat koʻrinishini oʻzgartirmasligini, ovqatning hidi, taʼmi va koʻrinishi esa sizni kasal qilish-qilmasligini bildiruvchi ishonchli belgi emasligini aytadi. JSSTning xavfsiz oziq-ovqatning beshta kaliti: tozalikka rioya qiling; xom va pishgan ovqatni ajrating; yaxshilab pishiring; ovqatni xavfsiz haroratda saqlang; xavfsiz suv va xomashyodan foydalaning.",
       "harm": "JSST xavfsiz boʻlmagan ovqat diareyadan saratongacha 200 dan ortiq kasallikka sabab boʻlishi mumkinligini aytadi. Xavfsiz boʻlmagan ovqatdan sogʻliqqa yetadigan zararning 29 foizi 5 yoshgacha boʻlgan bolalarga toʻgʻri keladi.",
       "whatToDo": [
         "Ovqatga tegishdan oldin va pishirish davomida tez-tez qoʻlingizni yuving.",
@@ -69,7 +69,7 @@
       "id": "garlic-covid",
       "topic": "Sarimsoq va COVID-19",
       "myth": "Sarimsoq COVID-19 ni davolaydi.",
-      "fact": "JSST sarimsoq yeyish odamlarni COVID-19 dan himoya qilgani haqida dalil yoʻqligini aytadi, garchi sarimsoqda baʼzi antimikrob xususiyatlar boʻlishi mumkin boʻlsa ham. Hech qanday ovqat yoki parhez qoʻshimchasi COVID-19 ning oldini ololmaydi yoki uni davolay olmaydi, ammo sogʻlom ovqatlanish immunitetni qoʻllab-quvvatlaydi.",
+      "fact": "Sarimsoq COVID-19 ni davolamaydi. JSST sarimsoq yeyish odamlarni COVID-19 dan himoya qilgani haqida dalil yoʻqligini aytadi, garchi sarimsoqda baʼzi antimikrob xususiyatlar boʻlishi mumkin boʻlsa ham. Hech qanday ovqat yoki parhez qoʻshimchasi COVID-19 ning oldini ololmaydi yoki uni davolay olmaydi, ammo sogʻlom ovqatlanish immunitetni qoʻllab-quvvatlaydi.",
       "harm": "Tadqiqotchilar tibbiy yordam oʻrniga sarimsoqqa tayanganlar jiddiy asoratlar va oʻlim xavfiga duch kelishi mumkinligidan ogohlantiradi.",
       "whatToDo": [
         "Sarimsoqni dori emas, ovqat sifatida isteʼmol qiling.",
@@ -98,7 +98,7 @@
       "id": "lemon-water-cancer",
       "topic": "Limonli suv va saraton",
       "myth": "Shakarsiz issiq limonli suv ichish saratonning oldini oladi, saraton hujayralarini oʻldiradi va umrni uzaytiradi.",
-      "fact": "JSST koʻplab saraton turlarini erta aniqlab, toʻgʻri davolansa, tuzatish mumkinligini aytadi. Saraton holatlarining taxminan 38 foizini tamaki kabi xavf omillaridan qochish hamda tavsiya etilgan joyda HPV va gepatit B ga qarshi emlanish orqali oldini olish mumkin.",
+      "fact": "Issiq limonli suv saratonning oldini olishi yoki uni davolashi haqida dalil yoʻq. JSST koʻplab saraton turlarini erta aniqlab, toʻgʻri davolansa, tuzatish mumkinligini aytadi. Saraton holatlarining taxminan 38 foizini tamaki kabi xavf omillaridan qochish hamda tavsiya etilgan joyda HPV va gepatit B ga qarshi emlanish orqali oldini olish mumkin.",
       "harm": "Tadqiqotchilar faqat limonli suvga tayanish saraton bilan ogʻrigan odamlarni jiddiy xavf ostiga qoʻyishi mumkinligidan ogohlantiradi.",
       "whatToDo": [
         "Tanangizda sizni tashvishga solayotgan oʻzgarishni sezsangiz, tezroq tibbiyot xodimiga boring.",
@@ -123,7 +123,7 @@
       "id": "bitter-leaf-diabetes",
       "topic": "Achchiq barg va qandli diabet",
       "myth": "Har kuni ertalab bir stakan achchiq barg va utazi sharbati qandli diabetni davolaydi.",
-      "fact": "JSST qandli diabet parhez, jismoniy faollik va dori bilan davolanishini, uning asoratlarining oldini esa muntazam tekshiruvlar va oʻz vaqtida davolash orqali olish mumkinligini aytadi. Sogʻlom ovqatlanish, muntazam faollik, meʼyoriy vazn va tamakidan voz kechish 2-tur diabetning oldini olishga yoki kechiktirishga yordam beradi.",
+      "fact": "Achchiq barg va utazi sharbati qandli diabetni davolashi haqida dalil yoʻq. JSST qandli diabet parhez, jismoniy faollik va dori bilan davolanishini, uning asoratlarining oldini esa muntazam tekshiruvlar va oʻz vaqtida davolash orqali olish mumkinligini aytadi. Sogʻlom ovqatlanish, muntazam faollik, meʼyoriy vazn va tamakidan voz kechish 2-tur diabetning oldini olishga yoki kechiktirishga yordam beradi.",
       "harm": "Tadqiqotchilar odamlar tibbiy yordamdan voz kechishi yoki buyurilgan dorini ichishni toʻxtatishi mumkinligidan ogohlantiradi, bu esa xavfli.",
       "whatToDo": [
         "Tibbiyot xodimi buyurgan diabet dorisini ichishda davom eting.",
@@ -134,7 +134,7 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Ibo",
+          "language": "Igbo",
           "refersTo": "bitter leaf"
         },
         {
@@ -170,7 +170,7 @@
       "id": "coconut-water-poison",
       "topic": "Kokos suvi va zaharlanish",
       "myth": "Kokos suvi zaharni zararsizlantiradi.",
-      "fact": "Zaharlanishda shoshilinch tibbiy yordam kerak. NHS aytadi: kimdir zaharlangan deb oʻylasangiz, unga hech narsa yedirmang va ichirmang, qustirishga ham urinmang, chunki u boʻgʻilib qolishi mumkin.",
+      "fact": "Kokos suvi zaharni zararsizlantirishi haqida dalil yoʻq. Zaharlanishda shoshilinch tibbiy yordam kerak. NHS aytadi: kimdir zaharlangan deb oʻylasangiz, unga hech narsa yedirmang va ichirmang, qustirishga ham urinmang, chunki u boʻgʻilib qolishi mumkin.",
       "harm": "Tadqiqotchilarning aytishicha, bu daʼvoning ilmiy asosi yoʻq va favqulodda vaziyatda odamlarni chalgʻitishi mumkin.",
       "whatToDo": [
         "Odamni darhol kasalxonaga olib boring yoki shoshilinch yordam chaqiring.",

@@ -7,7 +7,7 @@
       "id": "safe-water",
       "topic": "Safe drinking water",
       "myth": "\"Alkaline water\" made from lemon kills cancer, disinfects, and treats many conditions from bad breath to cholera.",
-      "fact": "Cholera comes from food or water contaminated with cholera bacteria. WHO says safe water, basic sanitation and hygiene are essential to prevent it. Most people with cholera can be treated with oral rehydration solution (ORS), and severe cases need fluids through a drip and antibiotics. Water that looks clear can still be unsafe.",
+      "fact": "There is no proof that lemon \"alkaline water\" kills cancer or treats cholera. Cholera comes from food or water contaminated with cholera bacteria. WHO says safe water, basic sanitation and hygiene are essential to prevent it. Most people with cholera can be treated with oral rehydration solution (ORS), and severe cases need fluids through a drip and antibiotics. Water that looks clear can still be unsafe.",
       "harm": "The researchers warn the claim could raise false hope and stop people from getting prompt medical care. WHO says cholera can get worse quickly, so starting treatment fast saves lives.",
       "whatToDo": [
         "Drink water from a safe source.",
@@ -42,7 +42,7 @@
       "id": "safe-food",
       "topic": "Safe food",
       "myth": "If food looks, smells and tastes fine, it is safe to eat.",
-      "fact": "WHO says most germs that make people sick do not change how food looks, and the smell, taste and look of food are not good signs of whether it will make you sick. WHO's Five Keys to Safer Food are: keep clean; separate raw and cooked food; cook thoroughly; keep food at safe temperatures; use safe water and raw materials.",
+      "fact": "Food that looks, smells and tastes fine is not always safe. WHO says most germs that make people sick do not change how food looks, and the smell, taste and look of food are not good signs of whether it will make you sick. WHO's Five Keys to Safer Food are: keep clean; separate raw and cooked food; cook thoroughly; keep food at safe temperatures; use safe water and raw materials.",
       "harm": "WHO says unsafe food can cause more than 200 diseases, from diarrhoea to cancers. Children under 5 carry 29% of the health burden from unsafe food.",
       "whatToDo": [
         "Wash your hands before handling food and often while cooking.",
@@ -69,7 +69,7 @@
       "id": "garlic-covid",
       "topic": "Garlic and COVID-19",
       "myth": "Garlic cures COVID-19.",
-      "fact": "WHO says there is no evidence that eating garlic has protected people from COVID-19, even though garlic may have some antimicrobial properties. No foods or dietary supplements can prevent or cure COVID-19, but a healthy diet supports your immune system.",
+      "fact": "Garlic does not cure COVID-19. WHO says there is no evidence that eating garlic has protected people from COVID-19, even though garlic may have some antimicrobial properties. No foods or dietary supplements can prevent or cure COVID-19, but a healthy diet supports your immune system.",
       "harm": "The researchers warn that people who use garlic instead of medical care may face serious health problems and death.",
       "whatToDo": [
         "Enjoy garlic as food, not as a cure.",
@@ -98,7 +98,7 @@
       "id": "lemon-water-cancer",
       "topic": "Lemon water and cancer",
       "myth": "Drinking hot lemon water without sugar prevents cancer, kills cancer cells and helps you live longer.",
-      "fact": "WHO says many cancers can be cured if they are found early and treated well, and about 38% of cancers can be prevented by avoiding risk factors such as tobacco, and by getting vaccinated against HPV and hepatitis B where this is recommended.",
+      "fact": "There is no proof that hot lemon water prevents or cures cancer. WHO says many cancers can be cured if they are found early and treated well, and about 38% of cancers can be prevented by avoiding risk factors such as tobacco, and by getting vaccinated against HPV and hepatitis B where this is recommended.",
       "harm": "The researchers warn that relying only on lemon water could place people with cancer at serious risk.",
       "whatToDo": [
         "See a health worker early if you notice a change in your body that worries you.",
@@ -123,7 +123,7 @@
       "id": "bitter-leaf-diabetes",
       "topic": "Bitter leaf and diabetes",
       "myth": "A glass of bitter leaf and utazi juice every morning treats diabetes.",
-      "fact": "WHO says diabetes is treated with diet, physical activity and medicine, and its damage can be avoided with regular check-ups and timely treatment. A healthy diet, regular activity, a healthy weight and avoiding tobacco help prevent or delay type 2 diabetes.",
+      "fact": "There is no proof that bitter leaf and utazi juice treat diabetes. WHO says diabetes is treated with diet, physical activity and medicine, and its damage can be avoided with regular check-ups and timely treatment. A healthy diet, regular activity, a healthy weight and avoiding tobacco help prevent or delay type 2 diabetes.",
       "harm": "The researchers warn that people may skip medical care or stop their prescribed medicine, which can be dangerous.",
       "whatToDo": [
         "Keep taking the diabetes medicine your health worker prescribed.",
@@ -134,7 +134,7 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Ibo",
+          "language": "Igbo",
           "refersTo": "bitter leaf"
         },
         {
@@ -170,7 +170,7 @@
       "id": "coconut-water-poison",
       "topic": "Coconut water and poisoning",
       "myth": "Coconut water neutralises poison.",
-      "fact": "Poisoning needs urgent medical help. The NHS says that if you think someone has been poisoned, do not give them anything to eat or drink, and do not try to make them sick, because they could choke.",
+      "fact": "There is no proof that coconut water neutralises poison. Poisoning needs urgent medical help. The NHS says that if you think someone has been poisoned, do not give them anything to eat or drink, and do not try to make them sick, because they could choke.",
       "harm": "The researchers say the claim lacks scientific merit and could mislead people during an emergency.",
       "whatToDo": [
         "Get the person to a hospital or call for emergency help straight away.",

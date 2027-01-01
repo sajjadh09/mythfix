@@ -6,8 +6,8 @@
     {
       "id": "malaria-fever",
       "topic": "Ibà ẹ̀fọn àti ibà",
-      "myth": "Ewé dogonyaro tàbí òróró èso rẹ̀ máa ń wo ibà ẹ̀fọn, ibà jẹ̀funjẹ̀fun (typhoid) àti ọ̀pọ̀ àìsàn mìíràn sàn.",
-      "fact": "Kì í ṣe gbogbo ibà ni ibà ẹ̀fọn. Ní ìbẹ̀rẹ̀, ibà ẹ̀fọn máa ń dà bí ọ̀pọ̀ ibà mìíràn, nítorí náà WHO sọ pé kí a fi àyẹ̀wò (àyẹ̀wò kíákíá tàbí máíkírósíkóòpù) jẹ́rìí sí gbogbo ibà tí a fura sí kí a tó tọ́jú rẹ̀. Oògùn tòótọ́ ni a fi ń tọ́jú ibà ẹ̀fọn tí a ti jẹ́rìí sí, bí ìtọ́jú àdàpọ̀ artemisinin (ACT).",
+      "myth": "Ewé Dogonyaro tàbí òróró èso rẹ̀ máa ń wo ibà ẹ̀fọn, ibà jẹ̀funjẹ̀fun (typhoid) àti ọ̀pọ̀ àìsàn mìíràn sàn.",
+      "fact": "Kò sí ẹ̀rí pé Dogonyaro (neem) máa ń wo ibà ẹ̀fọn sàn. Kì í ṣe gbogbo ibà ni ibà ẹ̀fọn. Ní ìbẹ̀rẹ̀, ibà ẹ̀fọn máa ń dà bí ọ̀pọ̀ ibà mìíràn, nítorí náà WHO sọ pé kí a fi àyẹ̀wò (àyẹ̀wò kíákíá tàbí máíkírósíkóòpù) jẹ́rìí sí gbogbo ibà tí a fura sí kí a tó tọ́jú rẹ̀. Oògùn tòótọ́ ni a fi ń tọ́jú ibà ẹ̀fọn tí a ti jẹ́rìí sí, bí ìtọ́jú àdàpọ̀ artemisinin (ACT).",
       "harm": "Fífi ewé tọ́jú ibà nílé lè fa ìdádúró ìtọ́jú tòótọ́. WHO kìlọ̀ pé irú ibà ẹ̀fọn tó léwu jù lè di líle, kí ó sì pa ènìyàn láàárín wákàtí 24 bí a kò bá tọ́jú rẹ̀.",
       "whatToDo": [
         "Tí o bá ní ibà, lọ sí ilé ìwòsàn, ilé oògùn tàbí ọ̀dọ̀ òṣìṣẹ́ ìlera, kí o béèrè fún àyẹ̀wò ibà ẹ̀fọn.",
@@ -39,7 +39,7 @@
       "id": "mosquito-nets",
       "topic": "Àwọ̀n ẹ̀fọn",
       "myth": "Ewé efinrin máa ń lé ẹ̀fọn lọ, ó sì máa ń dín ibà, ikọ́ àti ọ̀pọ̀ ìṣòro mìíràn kù.",
-      "fact": "WHO sọ pé ọ̀nà pàtàkì méjì láti kápá ẹ̀fọn tó ń tan ibà ẹ̀fọn ni àwọ̀n ẹ̀fọn tí a fi oògùn kòkòrò sí àti fífọ́n oògùn kòkòrò sínú ilé. Wọ́n múná dóko gidigidi ní dídènà àkóràn.",
+      "fact": "Kò sí ẹ̀rí pé ewé efinrin máa ń dáàbò bò ọ́ lọ́wọ́ ẹ̀fọn tó ń tan ibà ẹ̀fọn. WHO sọ pé ọ̀nà pàtàkì méjì láti kápá ẹ̀fọn tó ń tan ibà ẹ̀fọn ni àwọ̀n ẹ̀fọn tí a fi oògùn kòkòrò sí àti fífọ́n oògùn kòkòrò sínú ilé. Wọ́n múná dóko gidigidi ní dídènà àkóràn.",
       "harm": "Tí o bá gbẹ́kẹ̀lé ewé dípò àwọ̀n tí a fi oògùn sí, o lè má ní ààbò lọ́wọ́ ẹ̀fọn ibà. Àwọn olùwádìí tún kìlọ̀ pé gbígbẹ́kẹ̀lé ewé nìkan lè dí àwọn ènìyàn lọ́wọ́ láti lọ rí òṣìṣẹ́ ìlera.",
       "whatToDo": [
         "Sùn sínú àwọ̀n ẹ̀fọn tí a fi oògùn kòkòrò sí.",
@@ -77,7 +77,7 @@
       "id": "handwashing",
       "topic": "Fífọ ọwọ́",
       "myth": "Omi ọsàn wẹ́wẹ́ (lime tàbí lẹ́mọ́ọ̀nù) máa ń ṣiṣẹ́ bí oògùn ìfọwọ́ àdánidá.",
-      "fact": "WHO gbani nímọ̀ràn láti fi oògùn ìfọwọ́ oní-ọtí pa ọwọ́ mọ́ tàbí láti fi ọṣẹ àti omi fọ ọwọ́. NHS sọ pé kí a fọ ọwọ́ fún nǹkan bí ìṣẹ́jú-àáyá 20, ìyẹn bí ó ṣe máa ń pẹ́ tó láti kọ orin \"Happy Birthday\" lẹ́ẹ̀mejì. WHO tún sọ pé fífi ọṣẹ fọ ọwọ́ ń ṣèrànwọ́ láti dènà ìgbẹ́ gbuuru.",
+      "fact": "Kò sí ẹ̀rí pé omi ọsàn wẹ́wẹ́ máa ń ṣiṣẹ́ bí oògùn ìfọwọ́. WHO gbani nímọ̀ràn láti fi oògùn ìfọwọ́ oní-ọtí pa ọwọ́ mọ́ tàbí láti fi ọṣẹ àti omi fọ ọwọ́. NHS sọ pé kí a fọ ọwọ́ fún nǹkan bí ìṣẹ́jú-àáyá 20, ìyẹn bí ó ṣe máa ń pẹ́ tó láti kọ orin \"Happy Birthday\" lẹ́ẹ̀mejì. WHO tún sọ pé fífi ọṣẹ fọ ọwọ́ ń ṣèrànwọ́ láti dènà ìgbẹ́ gbuuru.",
       "harm": "Àwọn olùwádìí sọ pé ọ̀rọ̀ yìí kò ní ẹ̀rí, ó sì lè fa àìsàn líle tí a bá lò ó dípò fífọ ọwọ́ dáadáa.",
       "whatToDo": [
         "Fi ọṣẹ àti omi fọ ọwọ́ fún nǹkan bí ìṣẹ́jú-àáyá 20, kí o fọ àárín ìka àti ẹ̀yìn ọwọ́.",
@@ -112,7 +112,7 @@
       "id": "vaccines",
       "topic": "Àjẹsára",
       "myth": "Wọ́n ṣe kòkòrò àrùn kòrónà láti dín iye ènìyàn àgbáyé kù, wọn yóò sì lo àjẹsára láti gún àwọn ọmọ Áfíríkà ní kòkòrò náà, nítorí náà kọ àjẹsára.",
-      "fact": "WHO sọ pé àjẹsára jẹ́ ọ̀nà tó rọrùn, tó láàbò, tó sì múná dóko láti dáàbò bò ọ́ lọ́wọ́ àwọn àrùn eléwu. Kí a tó lo àjẹsára, ó máa ń la ọ̀pọ̀ ìpele àyẹ̀wò ìṣègùn tó le kọjá, àwọn aláṣẹ ìlera sì ń bá a lọ láti máa ṣàyẹ̀wò ààbò rẹ̀ lẹ́yìn náà. Láàárín ọdún 50 sẹ́yìn, àjẹsára fún àrùn 14 péré ti gba ẹ̀mí ó kéré tán mílíọ̀nù 154 là.",
+      "fact": "Kò sí ẹ̀rí pé wọ́n ń lo àjẹsára láti kó kòkòrò àrùn kòrónà ran ènìyàn tàbí láti dín iye ènìyàn kù. WHO sọ pé àjẹsára jẹ́ ọ̀nà tó rọrùn, tó láàbò, tó sì múná dóko láti dáàbò bò ọ́ lọ́wọ́ àwọn àrùn eléwu. Kí a tó lo àjẹsára, ó máa ń la ọ̀pọ̀ ìpele àyẹ̀wò ìṣègùn tó le kọjá, àwọn aláṣẹ ìlera sì ń bá a lọ láti máa ṣàyẹ̀wò ààbò rẹ̀ lẹ́yìn náà. Láàárín ọdún 50 sẹ́yìn, àjẹsára fún àrùn 14 péré ti gba ẹ̀mí ó kéré tán mílíọ̀nù 154 là.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé àhesọ yìí lè mú kí àwọn ènìyàn kọ àjẹsára, kí wọ́n sì pa ìmọ̀ràn ààbò àwọn amòye ìṣègùn tì.",
       "whatToDo": [
         "Mú ọmọ rẹ lọ gba gbogbo àjẹsára gẹ́gẹ́ bí ètò rẹ̀ ní ilé ìwòsàn.",
@@ -140,8 +140,8 @@
     {
       "id": "see-a-health-worker",
       "topic": "Ìgbà tí o gbọ́dọ̀ rí òṣìṣẹ́ ìlera: àrùn ẹ̀gbà (stroke)",
-      "myth": "Omi ìgbín tí a pò mọ́ wàrà Peak, ṣíbí kékeré mẹ́ta lẹ́ẹ̀mẹta lójúmọ́, máa ń wo àrùn ẹ̀gbà (stroke) sàn.",
-      "fact": "Àrùn ẹ̀gbà (stroke) nílò ìtọ́jú pàjáwìrì. NHS sọ pé kí a rántí FAST: ojú (Face) wó sí ẹ̀gbẹ́ kan, ọwọ́ (Arm) di aláìlágbára, ọ̀rọ̀ sísọ (Speech) dàrú — àkókò (Time) ti tó láti pe ìrànlọ́wọ́ pàjáwìrì. Wá ìrànlọ́wọ́ lójú ẹsẹ̀, kódà bí àwọn àmì náà bá lọ.",
+      "myth": "Omi ìgbín tí a pò mọ́ wàrà Peak máa ń wo àrùn ẹ̀gbà (stroke) sàn.",
+      "fact": "Kò sí ẹ̀rí pé omi ìgbín àti wàrà máa ń wo àrùn ẹ̀gbà (stroke) sàn. Àrùn ẹ̀gbà (stroke) nílò ìtọ́jú pàjáwìrì. NHS sọ pé kí a rántí FAST: ojú (Face) wó sí ẹ̀gbẹ́ kan, ọwọ́ (Arm) di aláìlágbára, ọ̀rọ̀ sísọ (Speech) dàrú — àkókò (Time) ti tó láti pe ìrànlọ́wọ́ pàjáwìrì. Wá ìrànlọ́wọ́ lójú ẹsẹ̀, kódà bí àwọn àmì náà bá lọ.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé oògùn ìbílẹ̀ yìí kò ní ẹ̀rí, àti pé tí a bá lò ó dípò ìtọ́jú dókítà, ó lè yọrí sí ikú tàbí ìṣòro ìlera líle.",
       "whatToDo": [
         "Tí o bá rí i pé ojú wó, ọwọ́ di aláìlágbára tàbí ọ̀rọ̀ sísọ dàrú, gbé ẹni náà lọ sí ilé ìwòsàn lójú ẹsẹ̀.",
@@ -165,7 +165,7 @@
       "id": "ors-diarrhoea",
       "topic": "Ìgbẹ́ gbuuru: lo ORS",
       "myth": "Ewé efinrin máa ń wo ìgbẹ́ gbuuru, ìgbẹ́ ọ̀rìn (dysentery), inú rírun àti èébì sàn.",
-      "fact": "WHO sọ pé ojútùú ìmupadà omi-ara (ORS) ni kí a fi tọ́jú ìgbẹ́ gbuuru. Àdàpọ̀ omi mímọ́, iyọ̀ àti ṣúgà ni, tó ń dá omi àti iyọ̀ tí ara pàdánù padà. Lílo oògùn zinc fún ọjọ́ 10 sí 14 ń dín gígùn ìgbẹ́ gbuuru kù, ó sì ń ṣèrànwọ́ fún ìmúláradá. Ìgbẹ́ gbuuru ni ó jẹ́ ìkẹta nínú àwọn ohun tó ń pa àwọn ọmọdé tí kò tíì pé ọdún márùn-ún jù.",
+      "fact": "Kò sí ẹ̀rí pé ewé efinrin máa ń wo ìgbẹ́ gbuuru sàn. WHO sọ pé ojútùú ìmupadà omi-ara (ORS) ni kí a fi tọ́jú ìgbẹ́ gbuuru. Àdàpọ̀ omi mímọ́, iyọ̀ àti ṣúgà ni, tó ń dá omi àti iyọ̀ tí ara pàdánù padà. Lílo oògùn zinc fún ọjọ́ 10 sí 14 ń dín gígùn ìgbẹ́ gbuuru kù, ó sì ń ṣèrànwọ́ fún ìmúláradá. Ìgbẹ́ gbuuru ni ó jẹ́ ìkẹta nínú àwọn ohun tó ń pa àwọn ọmọdé tí kò tíì pé ọdún márùn-ún jù.",
       "harm": "Àwọn olùwádìí kìlọ̀ pé ọ̀rọ̀ yìí lè dí àwọn ènìyàn lọ́wọ́ láti wá ìtọ́jú tòótọ́. WHO ṣàlàyé pé ìgbẹ́ gbuuru lè gba omi àti iyọ̀ tí ara nílò láti wà láàyè kúrò lára.",
       "whatToDo": [
         "Fún un ní ORS láti dá omi àti iyọ̀ tí ó sọnù padà.",

@@ -119,7 +119,7 @@ export interface MythCardSource {
 
 export interface MythCardLocalName {
   name: string;
-  /** Language label exactly as printed in the original report. */
+  /** Language label from the original report, with spelling standardised (e.g. "Igbo", not "Ibo"). */
   language: string;
   refersTo?: string;
 }
