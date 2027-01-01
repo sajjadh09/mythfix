@@ -18,17 +18,17 @@
       "factSources": [
         {
           "label": "WHO: Bayani kan kwalara",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
         },
         {
           "label": "WHO: Bayani kan ruwan sha",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],
@@ -54,12 +54,12 @@
       "factSources": [
         {
           "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         },
         {
           "label": "WHO: Bayani kan tsaftar abinci",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
@@ -79,12 +79,12 @@
       "factSources": [
         {
           "label": "WHO: Tambayoyi da amsoshi kan abinci da COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
         },
         {
           "label": "WHO: #HealthyAtHome – Abinci mai gina jiki",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
         }
       ],
@@ -109,7 +109,7 @@
       "factSources": [
         {
           "label": "WHO: Bayani kan ciwon daji",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
         }
       ],
@@ -134,29 +134,29 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Igbo",
-          "refersTo": "bitter leaf"
+          "language": "Igbo (Inyamuranci)",
+          "refersTo": "shuwaka (ganyen bitter leaf)"
         },
         {
           "name": "Ewuro",
-          "language": "Yoruba",
-          "refersTo": "bitter leaf"
+          "language": "Yarbanci",
+          "refersTo": "shuwaka (ganyen bitter leaf)"
         },
         {
           "name": "Utazi",
-          "language": "Igbo",
+          "language": "Igbo (Inyamuranci)",
           "refersTo": "Gongronema latifolium"
         },
         {
           "name": "Arokeke",
-          "language": "Yoruba",
+          "language": "Yarbanci",
           "refersTo": "Gongronema latifolium"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Bayani kan ciwon suga",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
         }
       ],
@@ -181,7 +181,7 @@
       "factSources": [
         {
           "label": "NHS: Guba",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Birtaniya)",
           "url": "https://www.nhs.uk/conditions/poisoning/"
         }
       ],

@@ -1,165 +1,164 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "nutrition",
-  "title": "Nutrition",
-  "description": "Clear, practical facts about nourishing foods, vitamins, and minerals — backed by public health guidance.",
+  "title": "Abinci mai gina jiki",
+  "description": "Bayanai bayyanannu kuma masu amfani game da abinci mai gina jiki, bitamin, da ma'adanai — bisa jagorar lafiyar jama'a.",
   "icon": "apple",
   "colorTheme": "sage",
   "order": 2,
   "topics": [
     {
       "slug": "everyday-balanced-meals",
-      "title": "Everyday Balanced Meals",
-      "summary": "Simple building blocks for everyday meals using fruits, vegetables, beans, whole grains, and safe fats.",
+      "title": "Abinci mai daidaito na yau da kullum",
+      "summary": "Tubalan gini masu sauƙi don abincin yau da kullum ta amfani da 'ya'yan itace, kayan lambu, wake, hatsi cikakku, da mai mai aminci.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Good nutrition does not require expensive imported foods or complicated rules. A nourishing way of eating simply means enjoying a variety of everyday foods that give your body energy, strength, and protection against illness.",
-        "Local fruits, leafy greens, vegetables, beans, lentils, nuts, eggs, fish, and whole grains all work together to keep your heart, brain, muscles, and immune system working well.",
-        "Eating fewer heavily packaged foods high in salt and added sugar — and choosing clean water as your main drink — helps protect long-term health at every stage of life."
+        "Abinci mai gina jiki ba ya buƙatar abinci masu tsada da aka shigo da su ko dokoki masu rikitarwa. Cin abinci mai gina jiki yana nufin jin daɗin abinci iri-iri na yau da kullum da ke ba jikinka kuzari, ƙarfi, da kariya daga cututtuka.",
+        "'Ya'yan itace na gida, ganyaye, kayan lambu, wake, gyaɗa da sauran ƙwayoyi, ƙwai, kifi, da hatsi cikakku duka suna aiki tare don sa zuciyarka, ƙwaƙwalwarka, tsokarka, da garkuwar jikinka su yi aiki da kyau.",
+        "Rage cin abincin kwali mai gishiri da sukari da yawa — da zaɓar ruwa mai tsafta a matsayin babban abin sha — yana kare lafiya na dogon lokaci a kowane mataki na rayuwa."
       ],
       "keyTips": [
         {
-          "text": "Include a colourful mix of fruits and vegetables in your meals throughout the week, whether fresh, cooked, or locally grown.",
+          "text": "Ka haɗa 'ya'yan itace da kayan lambu masu launuka daban-daban a abincinka cikin mako, ko sababbi, ko dafaffe, ko na gida.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Add beans, lentils, peas, nuts, and whole grains like millet, oats, brown rice, or maize for steady energy and fibre.",
+          "text": "Ka ƙara wake, waken soya, gyaɗa, da hatsi cikakku kamar gero, oats, shinkafa mara goge, ko masara don kuzari mai ɗorewa da fiber.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Season meals with herbs, garlic, ginger, or spices so you can enjoy rich flavour while using less added salt and salty seasoning cubes.",
+          "text": "Ka ɗanɗana abinci da ganyaye, tafarnuwa, citta, ko kayan yaji domin ka ji daɗin ɗanɗano yayin da kake amfani da ƙaramin gishiri da magi (kubewan gishiri).",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Drink safe, clean water more often than sweet fizzy drinks, packaged juices, or sweetened teas.",
+          "text": "Ka sha ruwa mai tsafta mai aminci fiye da lemon kwalba mai sukari, lemon kwali, ko shayi mai sukari.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Cook with small amounts of unsaturated plant oils (such as groundnut, sunflower, olive, or soybean oil) rather than hard fats high in trans fats.",
+          "text": "Ka dafa da ɗan kaɗan na man shuka (kamar man gyaɗa, man sunflower, man zaitun, ko man waken soya) maimakon mai mai tauri da ke da yawan trans fats.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Healthy food is always expensive and only found in supermarkets.",
-          "fact": "Everyday local staples like beans, leafy greens, seasonal fruits, groundnuts, sweet potatoes, and eggs are often affordable and packed with nutrients.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Abinci mai lafiya koyaushe yana da tsada kuma ana samunsa ne kawai a manyan shaguna.",
+          "fact": "Abincin gida na yau da kullum kamar wake, ganyaye, 'ya'yan itace na lokaci, gyaɗa, dankalin hausa, da ƙwai galibi suna da araha kuma suna cike da sinadarai masu gina jiki.",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Packaged fruit juices are just as healthy as whole fruit.",
-          "fact": "Whole fruit contains fibre and natural nutrients that help your body use its sugar slowly. Packaged drinks often contain lots of added sugar with little fibre.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Lemon 'ya'yan itace na kwali yana da amfani daidai da cikakken 'ya'yan itace.",
+          "fact": "Cikakken 'ya'yan itace yana da fiber da sinadarai na halitta da ke taimaka wa jikinka ya yi amfani da sukarinsa a hankali. Abin sha na kwali galibi yana da sukari mai yawa da aka ƙara da ɗan fiber kaɗan.",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Sea salt or pink salt is completely harmless compared to regular salt.",
-          "fact": "All types of salt contain sodium. Eating too much sodium from any type of salt can raise blood pressure over time.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Gishirin teku ko gishiri mai ruwan hoda ba shi da illa kwata-kwata idan aka kwatanta da gishiri na yau da kullum.",
+          "fact": "Dukkan nau'o'in gishiri suna ɗauke da sodium. Cin sodium da yawa daga kowane irin gishiri na iya ɗaga hawan jini a hankali.",
+          "sourceLabel": "WHO: Abinci mai lafiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "intro": "Ka yi magana da likita, nas, ko ƙwararren mai ba da shawara kan abinci idan:",
         "signs": [
-          "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
-          "You feel tired, dizzy, or weak for weeks even when eating regularly",
-          "A child seems unusually slow to grow or loses interest in eating",
-          "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+          "Kana da matsalar lafiya kamar ciwon suga, hawan jini, ciwon ƙoda, ko rashin jituwa da wani abinci (allergy) kuma kana buƙatar shawarar abinci ta musamman",
+          "Kana jin gajiya, jiri, ko rashin ƙarfi na makonni ko da kana cin abinci akai-akai",
+          "Yaro yana ganin yana girma a hankali fiye da yadda aka saba ko ya rasa sha'awar ci",
+          "Kana jin ciwon ciki, amai, ko gudawa bayan cin wasu abinci"
         ]
       },
       "sources": [
         {
           "id": "who-diet",
-          "label": "Healthy diet fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan abinci mai lafiya",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ]
     },
     {
       "slug": "understanding-iron-and-anaemia",
-      "title": "Iron and Anaemia",
-      "summary": "Why your body needs iron to carry oxygen, common signs of low iron, and simple foods that help your body absorb it.",
+      "title": "Sinadarin iron da ƙarancin jini",
+      "summary": "Dalilin da ya sa jikinka yake buƙatar iron don ɗaukar iskar oxygen, alamomin ƙarancin iron da aka saba gani, da abinci masu sauƙi da ke taimaka wa jikinka ya sha shi.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Iron is a mineral your body uses to make red blood cells. Those blood cells carry oxygen from your lungs to every part of your body, giving you energy to think, learn, work, and play.",
-        "When your body does not have enough healthy red blood cells or haemoglobin, it is called anaemia. Anaemia is very common, especially among young children, teenage girls, and pregnant women.",
-        "People with anaemia may feel unusually tired, weak, dizzy, or short of breath easily. Because many things can cause anaemia — including low iron, infections, or malaria — a simple blood test at a clinic is the best way to know for sure."
+        "Iron ma'adani ne da jikinka ke amfani da shi don yin jajayen ƙwayoyin jini. Waɗannan ƙwayoyin jini suna ɗaukar iskar oxygen daga huhunka zuwa kowane sashe na jikinka, suna ba ka kuzarin tunani, koyo, aiki, da wasa.",
+        "Idan jikinka ba shi da isassun jajayen ƙwayoyin jini masu lafiya ko haemoglobin, ana kiran wannan ƙarancin jini (anaemia). Ƙarancin jini ya zama ruwan dare, musamman a tsakanin ƙananan yara, 'yan mata matasa, da mata masu ciki.",
+        "Masu ƙarancin jini suna iya jin gajiya fiye da yadda aka saba, rashin ƙarfi, jiri, ko ƙarancin numfashi cikin sauƙi. Saboda abubuwa da yawa na iya haddasa ƙarancin jini — ciki har da ƙarancin iron, cututtuka, ko zazzaɓin cizon sauro — gwajin jini mai sauƙi a asibiti shi ne hanya mafi kyau ta tabbatarwa."
       ],
       "keyTips": [
         {
-          "text": "Eat iron-rich foods regularly, such as beans, lentils, dark leafy greens, eggs, fish, liver, or lean meat.",
+          "text": "Ka riƙa cin abinci mai yawan iron, kamar wake, waken soya, ganyaye masu duhu, ƙwai, kifi, hanta, ko nama mara kitse.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Pair plant-based iron foods (like beans and greens) with vitamin C foods such as oranges, mangoes, tomatoes, or peppers to help your body absorb more iron.",
+          "text": "Ka haɗa abincin shuka masu iron (kamar wake da ganyaye) da abinci masu bitamin C kamar lemu, mangwaro, tumatir, ko tattasai domin jikinka ya sha iron da yawa.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "If you are pregnant or have heavy monthly periods, ask your health worker whether iron and folic acid tablets are right for you.",
+          "text": "Idan kina da ciki ko kina zubar jinin al'ada mai yawa, ki tambayi ma'aikaciyar lafiya ko ƙwayoyin iron da folic acid sun dace da ke.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Prevent infections that can contribute to anaemia, such as malaria and intestinal worms, by using mosquito nets and practising good hygiene.",
+          "text": "Ka hana cututtukan da ke iya haddasa ƙarancin jini, kamar zazzaɓin cizon sauro da tsutsar ciki, ta amfani da gidan sauro da kiyaye tsafta.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Feeling exhausted all the time is just laziness or normal life.",
-          "fact": "Ongoing tiredness, dizziness, or pale inner eyelids can be signs of anaemia — a treatable medical condition that a clinic can check quickly.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Jin gajiya koyaushe kasala ce kawai ko rayuwa ta yau da kullum.",
+          "fact": "Gajiya mai ɗorewa, jiri, ko farar cikin fatar ido na iya zama alamomin ƙarancin jini — yanayin lafiya da ake iya magancewa wanda asibiti zai iya dubawa da sauri.",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Only people who eat very little can get anaemia.",
-          "fact": "Anaemia can happen even when you eat full meals if foods are low in iron, if your body has trouble absorbing it, or because of blood loss or infections like malaria.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Masu cin abinci kaɗan sosai ne kawai ke iya samun ƙarancin jini.",
+          "fact": "Ƙarancin jini na iya faruwa ko da kana cin abinci sosai idan abincin ba shi da iron, idan jikinka yana da wahalar shan sa, ko saboda zubar jini ko cututtuka kamar zazzaɓin cizon sauro.",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Everyone should take strong iron pills without asking a doctor.",
-          "fact": "Too much iron can be harmful, especially for children or people with certain blood conditions. Always check with a health worker before taking supplements.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Ya kamata kowa ya sha ƙwayoyin iron masu ƙarfi ba tare da tambayar likita ba.",
+          "fact": "Iron da yawa na iya cutarwa, musamman ga yara ko mutanen da ke da wasu cututtukan jini. Koyaushe ka tuntuɓi ma'aikacin lafiya kafin shan ƙarin sinadarai.",
+          "sourceLabel": "WHO: Ƙarancin jini (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic for a check-up if you notice:",
+        "intro": "Ka je asibiti don duba lafiya idan ka lura da:",
         "signs": [
-          "Constant tiredness or weakness that does not improve with rest",
-          "Dizziness, frequent headaches, or feeling faint when standing up",
-          "Shortness of breath during everyday activities",
-          "Very pale skin, lips, gums, or inside of the lower eyelids",
-          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+          "Gajiya ko rashin ƙarfi koyaushe da ba ya samun sauƙi da hutu",
+          "Jiri, yawan ciwon kai, ko jin kamar za ka suma lokacin tashi tsaye",
+          "Ƙarancin numfashi yayin ayyukan yau da kullum",
+          "Fata, leɓe, dasashi, ko cikin fatar idon ƙasa masu fari sosai",
+          "Bugun zuciya da sauri ko da ƙarfi, ko ciwon ƙirji (nemi kulawa cikin gaggawa)"
         ]
       },
       "sources": [
         {
           "id": "who-anaemia",
-          "label": "Anaemia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan ƙarancin jini (anaemia)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ]

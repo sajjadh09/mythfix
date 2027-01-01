@@ -1,186 +1,185 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "mothers-and-children",
-  "title": "Mothers and Children",
-  "description": "Trusted care tips for pregnancy, newborns, and growing children — written simply for parents and caregivers.",
+  "title": "Uwaye da yara",
+  "description": "Amintattun shawarwarin kulawa don lokacin ciki, jarirai, da yara masu girma — a rubuce cikin sauƙi ga iyaye da masu kula.",
   "icon": "baby",
   "colorTheme": "rose",
   "order": 4,
   "topics": [
     {
       "slug": "safe-pregnancy-care",
-      "title": "Staying Well During Pregnancy",
-      "summary": "Why regular clinic visits, rest, safe birth planning, and knowing warning signs protect both mother and baby.",
+      "title": "Zama lafiya lokacin ciki",
+      "summary": "Dalilin da ya sa zuwa asibiti akai-akai, hutu, tsara haihuwa lafiya, da sanin alamomin haɗari ke kare uwa da jariri.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Most pregnancies go smoothly, and regular care from a trained midwife, nurse, or doctor helps catch small problems before they become serious.",
-        "During check-ups, health workers check blood pressure, test for anaemia and infections, offer safe vaccines, and help families plan a safe delivery with skilled care.",
-        "Knowing the warning signs during pregnancy and after birth helps mothers and families get fast help when it matters most."
+        "Yawancin ciki suna tafiya lafiya, kuma kulawa akai-akai daga ƙwararriyar ungozoma, nas, ko likita tana taimakawa wajen gano ƙananan matsaloli kafin su yi tsanani.",
+        "Yayin duba lafiya, ma'aikatan lafiya suna auna hawan jini, gwada ƙarancin jini da cututtuka, ba da allurar rigakafi masu aminci, da taimaka wa iyalai su tsara haihuwa lafiya tare da ƙwararriyar kulawa.",
+        "Sanin alamomin haɗari lokacin ciki da bayan haihuwa yana taimaka wa uwaye da iyalai su samu taimako da sauri lokacin da ya fi muhimmanci."
       ],
       "keyTips": [
         {
-          "text": "Attend all recommended antenatal check-ups, starting as early in pregnancy as you can.",
+          "text": "Ki halarci dukkan ziyarar awon ciki da aka ba da shawara, ki fara da wuri gwargwadon iko.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Have your blood pressure checked at every visit, because high blood pressure during pregnancy (pre-eclampsia) needs early medical care.",
+          "text": "Ki sa a auna hawan jininki a kowace ziyara, domin hawan jini lokacin ciki (pre-eclampsia) yana buƙatar kulawar likita da wuri.",
           "sourceId": "who-preeclampsia",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "sourceLabel": "WHO: Pre-eclampsia (hawan jini lokacin ciki)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "text": "Take only medicines, vitamins, or iron/folic acid supplements approved by your doctor or midwife.",
+          "text": "Ki sha magunguna, bitamin, ko ƙarin sinadarin iron/folic acid kawai waɗanda likitanki ko ungozoma ta amince da su.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Plan ahead to give birth at a clinic or with a skilled birth attendant, and arrange transport in case labour starts suddenly.",
+          "text": "Ki tsara tun da wuri don haihuwa a asibiti ko tare da ƙwararriyar ungozoma, kuma ki shirya abin hawa idan naƙuda ta fara farat ɗaya.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Go for postnatal check-ups after delivery as well — the weeks after birth are just as important for a mother's recovery and wellbeing.",
+          "text": "Ki je duba lafiya bayan haihuwa ma — makonnin bayan haihuwa suna da muhimmanci daidai ga murmurewar uwa da lafiyarta.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If a pregnant woman feels fine, she does not need clinic check-ups.",
-          "fact": "Serious conditions like high blood pressure or anaemia can have few early signs. Check-ups spot them early while they are easy to treat.",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "myth": "Idan mace mai ciki tana jin daɗi, ba ta buƙatar duba lafiya a asibiti.",
+          "fact": "Matsaloli masu tsanani kamar hawan jini ko ƙarancin jini ba sa nuna alamomi da yawa da wuri. Duba lafiya yana gano su da wuri lokacin da suke da sauƙin magani.",
+          "sourceLabel": "WHO: Pre-eclampsia (hawan jini lokacin ciki)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "myth": "Unproven herbal mixtures are always safe during pregnancy because they are natural.",
-          "fact": "Even natural herbs can contain strong chemicals that may harm a mother or baby. Always ask a midwife or doctor before taking anything.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Haɗe-haɗen magungunan gargajiya da ba a tabbatar da su ba koyaushe suna da aminci lokacin ciki saboda na halitta ne.",
+          "fact": "Ko ganyaye na halitta suna iya ƙunsar sinadarai masu ƙarfi da ka iya cutar da uwa ko jariri. Koyaushe ki tambayi ungozoma ko likita kafin shan komai.",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "myth": "Once the baby is born safely, the mother no longer needs medical care.",
-          "fact": "Complications like heavy bleeding, infections, or postnatal depression can happen after delivery. Follow-up visits protect the mother's life and health.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Da zarar an haifi jariri lafiya, uwa ba ta ƙara buƙatar kulawar likita.",
+          "fact": "Matsaloli kamar zubar jini mai yawa, cututtuka, ko baƙin ciki bayan haihuwa suna iya faruwa bayan haihuwa. Ziyarar bibiya tana kare rayuwar uwa da lafiyarta.",
+          "sourceLabel": "WHO: Mutuwar mata masu juna biyu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital immediately during pregnancy or after birth if there is:",
+        "intro": "Ki je asibiti nan take lokacin ciki ko bayan haihuwa idan akwai:",
         "signs": [
-          "Any vaginal bleeding or leaking fluid",
-          "A severe headache that does not go away, blurred vision, or seeing spots",
-          "Sudden swelling of the face or hands",
-          "Severe belly pain or high fever",
-          "Noticeably less movement from the baby",
-          "Trouble breathing, chest pain, or seizures"
+          "Duk wani zubar jini ko ruwa daga gaba",
+          "Ciwon kai mai tsanani da ba ya tafiya, dishewar gani, ko ganin tabo",
+          "Kumburin fuska ko hannaye farat ɗaya",
+          "Ciwon ciki mai tsanani ko zazzaɓi mai zafi",
+          "Raguwar motsin jariri a ciki da za a iya lura da ita",
+          "Wahalar numfashi, ciwon ƙirji, ko farfaɗiya"
         ]
       },
       "sources": [
         {
           "id": "who-maternal",
-          "label": "Maternal mortality fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan mutuwar mata masu juna biyu",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
           "id": "who-preeclampsia",
-          "label": "Pre-eclampsia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan pre-eclampsia",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         }
       ]
     },
     {
       "slug": "feeding-babies-and-young-children",
-      "title": "Feeding Babies and Young Children",
-      "summary": "WHO guidance on breastfeeding in the first 6 months and adding safe, nourishing family foods as babies grow.",
+      "title": "Ciyar da jarirai da ƙananan yara",
+      "summary": "Jagorar WHO kan shayarwa da nono a watanni 6 na farko da ƙara abincin iyali mai gina jiki mai aminci yayin da jarirai ke girma.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A baby's first two years are a special time of fast brain and body growth. Breast milk gives newborns all the nourishment and gentle germ protection they need in the early months.",
-        "WHO recommends starting breastfeeding within the first hour after birth and giving only breast milk (no water or other drinks) for the first 6 months of life.",
-        "At 6 months, babies are ready to keep breastfeeding while slowly trying safe, soft, nourishing foods such as mashed fruits, vegetables, beans, eggs, fish, and grains."
+        "Shekaru biyu na farko na jariri lokaci ne na musamman na saurin girman ƙwaƙwalwa da jiki. Ruwan nono yana ba jarirai dukkan abinci mai gina jiki da kariya daga ƙwayoyin cuta da suke buƙata a watannin farko.",
+        "WHO ta ba da shawarar fara shayarwa cikin awa ɗaya ta farko bayan haihuwa da ba da ruwan nono kaɗai (ba ruwa ko wani abin sha) a watanni 6 na farkon rayuwa.",
+        "A wata 6, jarirai suna shirye su ci gaba da shan nono yayin da suke gwada abinci mai laushi, mai aminci, mai gina jiki a hankali kamar dakakken 'ya'yan itace, kayan lambu, wake, ƙwai, kifi, da hatsi."
       ],
       "keyTips": [
         {
-          "text": "Start breastfeeding within 1 hour of birth when possible — the first thick milk (colostrum) is rich in natural protection against infection.",
+          "text": "Ki fara shayarwa cikin awa 1 da haihuwa idan zai yiwu — nono na farko mai kauri (kwalostrum / nonon farko) yana cike da kariya ta halitta daga cututtuka.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Give only breast milk for the first 6 months. Breast milk already contains all the water a healthy baby needs, even in hot weather.",
+          "text": "Ki ba da ruwan nono kaɗai a watanni 6 na farko. Ruwan nono ya riga ya ƙunshi dukkan ruwan da jariri mai lafiya yake buƙata, ko lokacin zafi.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "At 6 months, introduce safe, soft, nourishing foods alongside continued breastfeeding.",
+          "text": "A wata 6, ki fara ba da abinci mai laushi, mai aminci, mai gina jiki tare da ci gaba da shayarwa.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Keep spoons, bowls, hands, and food clean when preparing baby meals to help prevent diarrhoea and infections.",
+          "text": "Ki tsaftace cokula, kwanuka, hannaye, da abinci lokacin shirya abincin jariri don taimakawa hana gudawa da cututtuka.",
           "sourceId": "who-child-mortality",
-          "sourceLabel": "WHO: Child mortality (under 5)",
+          "sourceLabel": "WHO: Mutuwar yara (ƙasa da shekara 5)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         },
         {
-          "text": "Support breastfeeding mothers with rest, kindness, help at home, and good care — if breastfeeding hurts or feels hard, ask a nurse or midwife for help.",
+          "text": "Ku tallafa wa masu shayarwa da hutu, kirki, taimako a gida, da kulawa mai kyau — idan shayarwa tana ciwo ko tana da wahala, ki nemi taimakon nas ko ungozoma.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Newborn babies need plain water or herbal tea in hot weather.",
-          "fact": "Breast milk is mostly water and keeps babies well hydrated. Giving water or tea before 6 months can bring germs and fill a baby's small tummy instead of milk.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Jarirai sababbin haihuwa suna buƙatar ruwa kawai ko shayin ganye lokacin zafi.",
+          "fact": "Ruwan nono galibi ruwa ne kuma yana hana jarirai bushewar jiki. Ba da ruwa ko shayi kafin wata 6 na iya kawo ƙwayoyin cuta kuma ya cika ƙaramin cikin jariri maimakon nono.",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "The yellowish first milk (colostrum) is dirty and should be thrown away.",
-          "fact": "Colostrum is safe and precious — it works like a baby's first natural shield against germs and helps the newborn's gut mature.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Nono na farko mai launin rawaya (kwalostrum) datti ne kuma ya kamata a zubar da shi.",
+          "fact": "Nonon farko (kwalostrum) yana da aminci kuma yana da daraja — yana aiki kamar garkuwar farko ta halitta ga jariri daga ƙwayoyin cuta kuma yana taimaka wa hanjin jariri ya girma.",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "Babies should stop breastfeeding as soon as they start solid foods at 6 months.",
-          "fact": "WHO recommends continuing breastfeeding alongside safe family foods up to 2 years of age or beyond, if mother and child both want to.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Ya kamata jarirai su daina shan nono da zarar sun fara cin abinci mai tauri a wata 6.",
+          "fact": "WHO ta ba da shawarar ci gaba da shayarwa tare da abincin iyali mai aminci har zuwa shekara 2 ko fiye, idan uwa da yaro duka suna so.",
+          "sourceLabel": "WHO: Ciyar da jarirai da ƙananan yara",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Take a baby or young child to a health worker right away if they:",
+        "intro": "Ka kai jariri ko ƙaramin yaro wurin ma'aikacin lafiya nan take idan:",
         "signs": [
-          "Are too sleepy or weak to wake up for feeds, or refuse to drink",
-          "Vomit everything they eat or drink",
-          "Have a fever (especially any fever in a newborn under 3 months old)",
-          "Have fast or difficult breathing, or their chest pulls in when breathing",
-          "Have very few wet diapers or signs of dehydration",
-          "Have a seizure (fit)"
+          "Yana barci sosai ko ba shi da ƙarfin farkawa don shan nono, ko ya ƙi sha",
+          "Yana amayar da duk abin da ya ci ko ya sha",
+          "Yana da zazzaɓi (musamman kowane zazzaɓi ga jariri ɗan ƙasa da wata 3)",
+          "Yana numfashi da sauri ko da wahala, ko ƙirjinsa yana lotsawa ciki lokacin numfashi",
+          "Kunzugunsa yana jikewa kaɗan sosai ko yana da alamomin bushewar jiki",
+          "Yana farfaɗiya (jijjiga)"
         ]
       },
       "sources": [
         {
           "id": "who-iycf",
-          "label": "Infant and young child feeding fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan ciyar da jarirai da ƙananan yara",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
           "id": "who-child-mortality",
-          "label": "Child mortality (under 5 years) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan mutuwar yara (ƙasa da shekara 5)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         }
       ]

@@ -18,14 +18,14 @@
       "localNames": [
         {
           "name": "Dogonyaro",
-          "language": "popular name in Nigeria (language not stated)",
-          "refersTo": "neem"
+          "language": "sunan da aka saba amfani da shi a Najeriya (ba a faɗi harshen ba)",
+          "refersTo": "dogonyaro (neem)"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Bayani kan zazzaɓin cizon sauro",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -49,11 +49,11 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "Yarbanci"
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "Igbo (Inyamuranci)"
         },
         {
           "name": "Daidoya",
@@ -63,7 +63,7 @@
       "factSources": [
         {
           "label": "WHO: Bayani kan zazzaɓin cizon sauro",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -88,17 +88,17 @@
       "factSources": [
         {
           "label": "WHO: Karyata jita-jitar COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
         },
         {
           "label": "NHS: Hanya mafi kyau ta wanke hannu",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Birtaniya)",
           "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
         },
         {
           "label": "WHO: Bayani kan cutar gudawa",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
@@ -122,12 +122,12 @@
       "factSources": [
         {
           "label": "WHO: Menene allurar rigakafi?",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
         },
         {
           "label": "WHO: Amincin allurar rigakafi",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
         }
       ],
@@ -151,7 +151,7 @@
       "factSources": [
         {
           "label": "NHS: Alamomin shanyewar ɓarin jiki",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Birtaniya)",
           "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
         }
       ],
@@ -176,7 +176,7 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "Yarbanci"
         },
         {
           "name": "Daidoya",
@@ -184,18 +184,18 @@
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "Igbo (Inyamuranci)"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Bayani kan cutar gudawa",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
-          "organization": "World Health Organization",
+          "organization": "Hukumar Lafiya ta Duniya",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],

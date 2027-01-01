@@ -1,193 +1,192 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "common-illnesses",
-  "title": "Common Illnesses",
-  "description": "Simple, trusted guides for everyday illnesses like seasonal flu and malaria — how they spread, how to care for yourself, and when to get help.",
+  "title": "Cututtukan da aka saba yi",
+  "description": "Jagorori masu sauƙi kuma amintattu game da cututtukan yau da kullum kamar mura ta lokaci-lokaci da zazzaɓin cizon sauro — yadda suke yaɗuwa, yadda za ka kula da kanka, da lokacin neman taimako.",
   "icon": "thermometer",
   "colorTheme": "teal",
   "order": 1,
   "topics": [
     {
       "slug": "seasonal-flu",
-      "title": "Seasonal Flu (Influenza)",
-      "summary": "What the flu is, how to recover safely at home, and why antibiotics do not treat viral infections.",
+      "title": "Mura ta lokaci-lokaci (Influenza)",
+      "summary": "Menene mura, yadda za a warke lafiya a gida, da dalilin da ya sa maganin ƙwayoyin cuta (antibiotics) ba sa warkar da cututtukan ƙwayar cuta ta virus.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Seasonal flu is an infection caused by a virus that affects your nose, throat, and sometimes your lungs. It spreads easily through tiny droplets when someone with the flu coughs, sneezes, or talks.",
-        "Common signs include fever, cough, sore throat, runny nose, muscle aches, headache, and feeling very tired. Most healthy people start to feel better within about a week, though a cough or tiredness can last a little longer.",
-        "Because the flu is caused by a virus and not bacteria, antibiotics will not cure it. Rest, fluids, and simple comfort care help your body recover while protecting the people around you."
+        "Mura ta lokaci-lokaci cuta ce da ƙwayar cuta ta virus ke haddasawa, tana shafar hanci, maƙogwaro, wani lokacin kuma huhu. Tana yaɗuwa cikin sauƙi ta ƙananan ɗigon ruwa idan mai mura ya yi tari, atishawa ko magana.",
+        "Alamomin da aka saba gani sun haɗa da zazzaɓi, tari, ciwon maƙogwaro, zubar majina, ciwon tsoka, ciwon kai, da gajiya sosai. Yawancin mutane masu lafiya suna fara samun sauƙi cikin kusan mako ɗaya, ko da yake tari ko gajiya na iya ɗan daɗewa.",
+        "Domin ƙwayar cuta ta virus ce ke haddasa mura ba bakteriya ba, maganin ƙwayoyin cuta (antibiotics) ba zai warkar da ita ba. Hutu, shan ruwa, da kulawa mai sauƙi suna taimaka wa jikinka ya warke tare da kare mutanen da ke kusa da kai."
       ],
       "keyTips": [
         {
-          "text": "Rest at home when you feel unwell so your body can recover and you do not spread the virus to family, classmates, or coworkers.",
+          "text": "Ka huta a gida idan ba ka jin daɗi domin jikinka ya warke kuma kada ka yaɗa cutar ga iyali, abokan makaranta ko abokan aiki.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Cover your mouth and nose with a tissue or the bend of your elbow when you cough or sneeze, then throw used tissues away.",
+          "text": "Ka rufe bakinka da hancinka da tsumma ko lanƙwasar gwiwar hannunka idan kana tari ko atishawa, sannan ka zubar da tsummar da ka yi amfani da ita.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Wash your hands often with soap and clean water, especially after coughing, sneezing, or blowing your nose.",
+          "text": "Ka riƙa wanke hannunka da sabulu da ruwa mai tsafta, musamman bayan tari, atishawa ko fyace majina.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Drink plenty of clean fluids like water, broth, or warm tea to stay hydrated while you have a fever.",
+          "text": "Ka sha ruwa mai tsafta da yawa kamar ruwa, romo ko shayi mai ɗumi don kada jikinka ya bushe yayin da kake da zazzaɓi.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Do not take antibiotics for the flu unless a doctor prescribes them for a separate bacterial infection. Taking antibiotics when you do not need them makes medicines less effective over time.",
+          "text": "Kada ka sha maganin ƙwayoyin cuta (antibiotics) don mura sai dai idan likita ya rubuta maka don wata cuta ta bakteriya daban. Shan antibiotics ba tare da buƙata ba yana sa magunguna su rage aiki a hankali.",
           "sourceId": "who-amr",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "sourceLabel": "WHO: Juriyar ƙwayoyin cuta ga magani",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "text": "Ask your clinic about the yearly flu vaccine, especially if you are pregnant, older, have a long-term illness, or care for young children.",
+          "text": "Ka tambayi asibiti game da allurar rigakafin mura ta kowace shekara, musamman idan kina da ciki, kai tsoho ne, kana da doguwar rashin lafiya, ko kana kula da ƙananan yara.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Antibiotics help you get over the flu faster.",
-          "fact": "Antibiotics only kill bacteria. The flu is caused by a virus, so antibiotics do not treat it and can cause harmful side effects and drug resistance.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "Maganin ƙwayoyin cuta (antibiotics) yana taimaka maka ka warke daga mura da sauri.",
+          "fact": "Antibiotics suna kashe bakteriya kawai. Ƙwayar cuta ta virus ce ke haddasa mura, don haka antibiotics ba sa warkar da ita kuma suna iya haifar da illoli da juriyar ƙwayoyin cuta ga magani.",
+          "sourceLabel": "WHO: Juriyar ƙwayoyin cuta ga magani",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "The flu is just a harmless cold.",
-          "fact": "The flu usually comes on more suddenly and feels stronger than a cold. For older adults, pregnant women, young children, and people with health conditions, it can cause serious illness.",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "myth": "Mura kawai sanyi ne marar illa.",
+          "fact": "Mura takan zo farat ɗaya kuma ta fi sanyi ƙarfi. Ga tsofaffi, mata masu ciki, ƙananan yara, da masu wasu cututtuka, tana iya haifar da rashin lafiya mai tsanani.",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "myth": "You only catch the flu by going outside in cold or rainy weather.",
-          "fact": "Cold air alone cannot give you the flu. You catch the flu from another person's virus droplets, often indoors where people sit close together.",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "myth": "Kana kamuwa da mura ne kawai idan ka fita waje lokacin sanyi ko ruwan sama.",
+          "fact": "Iskar sanyi kaɗai ba ta ba ka mura. Kana kamuwa da mura ne daga ɗigon ruwan da ke ɗauke da ƙwayar cutar daga wani mutum, sau da yawa a cikin gida inda mutane suke zaune kusa da juna.",
+          "sourceLabel": "WHO: Mura ta lokaci-lokaci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical care right away if you or someone you care for has any of these signs:",
+        "intro": "Nemi kulawar likita nan take idan kai ko wanda kake kula da shi yana da ɗaya daga cikin waɗannan alamomi:",
         "signs": [
-          "Trouble breathing, fast breathing, or shortness of breath",
-          "Pain or pressure in the chest",
-          "Dizziness, confusion, or trouble waking up",
-          "A high fever that lasts more than a few days or comes back after improving",
-          "Signs of severe dehydration, such as very little urine or being unable to keep fluids down",
-          "Flu symptoms in a pregnant woman, a baby, an older adult, or someone with asthma, heart disease, or diabetes"
+          "Wahalar numfashi, numfashi da sauri, ko ƙarancin numfashi",
+          "Ciwo ko matsi a ƙirji",
+          "Jiri, ruɗewar hankali, ko wahalar farkawa",
+          "Zazzaɓi mai zafi da ya wuce kwanaki kaɗan ko ya dawo bayan an samu sauƙi",
+          "Alamomin bushewar jiki mai tsanani, kamar ƙarancin fitsari sosai ko rashin iya riƙe ruwan da aka sha",
+          "Alamomin mura ga mace mai ciki, jariri, tsoho, ko wanda ke da asma, ciwon zuciya ko ciwon suga"
         ]
       },
       "sources": [
         {
           "id": "who-flu",
-          "label": "Influenza (seasonal) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan mura ta lokaci-lokaci",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan juriyar ƙwayoyin cuta ga magani",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "malaria-basics",
-      "title": "Malaria",
-      "summary": "How mosquitoes spread malaria, simple ways to protect your family, and why early testing and full treatment matter.",
+      "title": "Zazzaɓin cizon sauro (Malaria)",
+      "summary": "Yadda sauro ke yaɗa zazzaɓin cizon sauro, hanyoyi masu sauƙi na kare iyalinka, da dalilin da ya sa gwaji da wuri da cikakken magani suke da muhimmanci.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Malaria is a serious illness caused by tiny parasites that enter the body through the bite of an infected female Anopheles mosquito. It does not spread directly from one person to another like a cold or flu.",
-        "Symptoms usually appear 10 to 15 days after the mosquito bite. Early signs can include fever, chills, headache, sweating, body aches, nausea, and feeling weak.",
-        "Malaria is preventable and curable when caught early. Quick testing at a clinic and completing the full course of prescribed medicine save lives — especially for young children and pregnant women."
+        "Zazzaɓin cizon sauro cuta ce mai tsanani da ƙananan ƙwayoyin cuta (parasites) ke haddasawa, waɗanda ke shiga jiki ta cizon macen sauro ta Anopheles mai ɗauke da cutar. Ba ya yaɗuwa kai tsaye daga mutum zuwa mutum kamar sanyi ko mura.",
+        "Alamomi sukan bayyana kwanaki 10 zuwa 15 bayan cizon sauro. Alamomin farko na iya haɗawa da zazzaɓi, rawar sanyi, ciwon kai, gumi, ciwon jiki, tashin zuciya, da rashin ƙarfi.",
+        "Ana iya kauce wa zazzaɓin cizon sauro kuma ana iya warkar da shi idan an gano shi da wuri. Gwaji da sauri a asibiti da kammala dukkan maganin da aka rubuta suna ceton rayuka — musamman na ƙananan yara da mata masu ciki."
       ],
       "keyTips": [
         {
-          "text": "Sleep under an insecticide-treated mosquito net every night, making sure the edges are tucked safely around the bed.",
+          "text": "Ka kwana a cikin gidan sauro mai magani kowane dare, ka tabbatar an shigar da gefensa da kyau ƙarƙashin katifa.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Clear or cover standing water around your home — such as old tires, buckets, and clogged drains — where mosquitoes lay eggs.",
+          "text": "Ka kawar ko rufe ruwan da ya taru a kewayen gidanka — kamar tsofaffin tayoyi, bokiti, da magudanan ruwa da suka toshe — inda sauro ke ƙyanƙyashe ƙwai.",
           "sourceId": "who-vectors",
-          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceLabel": "WHO: Cututtukan da ƙwari ke yaɗawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         },
         {
-          "text": "If you get a fever, ask for a malaria test (a quick blood test) at a clinic before starting treatment, so you receive the right medicine.",
+          "text": "Idan ka kamu da zazzaɓi, ka nemi gwajin zazzaɓin cizon sauro (gwajin jini mai sauri) a asibiti kafin fara magani, don ka samu maganin da ya dace.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Finish every dose of malaria medicine prescribed by your health worker, even if your fever goes away early.",
+          "text": "Ka kammala kowace allurar maganin zazzaɓin cizon sauro da ma'aikacin lafiya ya rubuta maka, ko da zazzaɓinka ya sauka da wuri.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Use window screens or wear long-sleeved light clothing in the evening when malaria-carrying mosquitoes are most active.",
+          "text": "Ka sa raga a tagogi ko ka sa tufafi masu sauƙi masu dogon hannu da yamma, lokacin da sauron da ke ɗauke da cutar ya fi aiki.",
           "sourceId": "who-vectors",
-          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceLabel": "WHO: Cututtukan da ƙwari ke yaɗawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "You can catch malaria from standing in the sun, eating oily food, or drinking cold water.",
-          "fact": "Malaria is only spread by infected mosquitoes (and very rarely through blood transfusions or from mother to baby). Sun, food, and weather do not cause malaria.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Za ka iya kamuwa da zazzaɓin cizon sauro idan ka tsaya a rana, ka ci abinci mai mai, ko ka sha ruwan sanyi.",
+          "fact": "Sauro mai ɗauke da cutar ne kaɗai ke yaɗa zazzaɓin cizon sauro (kuma da wuya sosai ta ƙarin jini ko daga uwa zuwa jariri). Rana, abinci da yanayi ba sa haddasa zazzaɓin cizon sauro.",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "myth": "Every fever means malaria, so you do not need a test.",
-          "fact": "Many illnesses cause fever. A quick blood test confirms whether it is malaria so you get the right care quickly and do not miss another serious illness.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Kowane zazzaɓi zazzaɓin cizon sauro ne, don haka ba ka buƙatar gwaji.",
+          "fact": "Cututtuka da yawa suna haddasa zazzaɓi. Gwajin jini mai sauri yana tabbatar ko zazzaɓin cizon sauro ne domin ka samu kulawar da ta dace da sauri kuma kada ka rasa gano wata cuta mai tsanani.",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "myth": "Once the fever drops, you can stop taking the medicine and save the rest.",
-          "fact": "Stopping early leaves parasites alive in your body, so the illness can return worse than before and medicines can stop working as well.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Da zarar zazzaɓi ya sauka, za ka iya daina shan magani ka ajiye sauran.",
+          "fact": "Dakatar da magani da wuri yana barin ƙwayoyin cutar a raye a jikinka, don haka cutar na iya dawowa fiye da da, kuma magunguna na iya daina aiki sosai.",
+          "sourceLabel": "WHO: Zazzaɓin cizon sauro",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital urgently if you have a fever in a malaria area and notice any of these danger signs:",
+        "intro": "Ka je asibiti cikin gaggawa idan kana da zazzaɓi a yankin da ake fama da zazzaɓin cizon sauro kuma ka lura da ɗaya daga cikin waɗannan alamomin haɗari:",
         "signs": [
-          "Extreme tiredness, confusion, or trouble staying awake",
-          "Repeated vomiting or being unable to drink liquids",
-          "Fast or difficult breathing",
-          "Seizures (fits or convulsions)",
-          "Yellow eyes or skin, or very dark urine",
-          "Any fever in a child under 5 years old or in a pregnant woman"
+          "Gajiya mai tsanani, ruɗewar hankali, ko wahalar zama a farke",
+          "Amai akai-akai ko rashin iya shan ruwa",
+          "Numfashi da sauri ko da wahala",
+          "Farfaɗiya (jijjiga ko firgita)",
+          "Idanu ko fata masu launin rawaya, ko fitsari mai duhu sosai",
+          "Kowane zazzaɓi ga yaro ɗan ƙasa da shekara 5 ko mace mai ciki"
         ],
-        "urgentNote": "Severe malaria can get worse very quickly. Seeking care within 24 hours of a fever starting can be life-saving."
+        "urgentNote": "Zazzaɓin cizon sauro mai tsanani na iya yin muni da sauri sosai. Neman kulawa cikin awa 24 da fara zazzaɓi na iya ceton rai."
       },
       "sources": [
         {
           "id": "who-malaria",
-          "label": "Malaria fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan zazzaɓin cizon sauro",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
           "id": "who-vectors",
-          "label": "Vector-borne diseases fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan cututtukan da ƙwari ke yaɗawa",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         }
       ]

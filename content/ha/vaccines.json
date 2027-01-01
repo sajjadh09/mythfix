@@ -1,159 +1,158 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "vaccines",
-  "title": "Vaccines",
-  "description": "Straightforward answers about how vaccines train the immune system, protect children, and prevent dangerous outbreaks.",
+  "title": "Allurar rigakafi",
+  "description": "Amsoshi kai tsaye game da yadda allurar rigakafi ke horar da garkuwar jiki, kare yara, da hana ɓarkewar cututtuka masu haɗari.",
   "icon": "shield",
   "colorTheme": "sky",
   "order": 5,
   "topics": [
     {
       "slug": "how-vaccines-protect-us",
-      "title": "How Vaccines Protect Us",
-      "summary": "A simple look at how vaccines safely teach your immune system to fight serious diseases before you ever get sick.",
+      "title": "Yadda allurar rigakafi ke kare mu",
+      "summary": "Duba mai sauƙi kan yadda allurar rigakafi ke koya wa garkuwar jikinka lafiya yadda za ta yaƙi cututtuka masu tsanani kafin ma ka yi rashin lafiya.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Vaccines work like a safe practice drill for your body's natural defences (the immune system). They introduce a harmless piece or weakened form of a germ so your body learns how to fight it.",
-        "Later, if you ever meet the real germ, your immune system remembers it quickly and stops the disease — or keeps it much milder.",
-        "When most people in a family and community are vaccinated, germs have a harder time spreading. This also helps protect newborn babies, older adults, and people who cannot get certain vaccines."
+        "Allurar rigakafi tana aiki kamar atisaye mai aminci ga kariyar jikinka ta halitta (garkuwar jiki). Tana gabatar da wani ɓangare marar illa ko raunannen nau'in ƙwayar cuta domin jikinka ya koyi yadda zai yaƙe ta.",
+        "Daga baya, idan ka haɗu da ainihin ƙwayar cutar, garkuwar jikinka tana tuna ta da sauri kuma ta dakatar da cutar — ko ta sa ta yi sauƙi sosai.",
+        "Idan yawancin mutane a iyali da al'umma sun karɓi rigakafi, ƙwayoyin cuta suna da wahalar yaɗuwa. Wannan kuma yana taimakawa kare jarirai sababbin haihuwa, tsofaffi, da mutanen da ba za su iya karɓar wasu alluran rigakafi ba."
       ],
       "keyTips": [
         {
-          "text": "Keep a child's vaccination card in a safe place and try to follow the routine schedule on time at your local clinic.",
+          "text": "Ka ajiye katin rigakafin yaro a wuri mai aminci kuma ka yi ƙoƙarin bin jadawalin rigakafi a kan lokaci a asibitin yankinka.",
           "sourceId": "who-immunization",
-          "sourceLabel": "WHO: Immunization coverage",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         },
         {
-          "text": "If a dose was missed, ask a nurse or doctor how to catch up — it is usually safe to continue from where you left off.",
+          "text": "Idan an rasa wata allura, ka tambayi nas ko likita yadda za a cike gurbin — galibi yana da aminci a ci gaba daga inda aka tsaya.",
           "sourceId": "who-immunization",
-          "sourceLabel": "WHO: Immunization coverage",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         },
         {
-          "text": "Mild side effects like a sore arm, slight tiredness, or low fever for a day or two are normal signs that the body is building protection.",
+          "text": "Ƙananan illoli kamar ciwon hannu, ɗan gajiya, ko ɗan zazzaɓi na kwana ɗaya ko biyu alamomi ne na al'ada cewa jiki yana gina kariya.",
           "sourceId": "who-immunization",
-          "sourceLabel": "WHO: Immunization coverage",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         },
         {
-          "text": "Ask about vaccines recommended for teenagers and adults too, such as HPV, tetanus boosters, or seasonal flu.",
+          "text": "Ka tambaya game da alluran rigakafi da ake ba da shawara ga matasa da manya ma, kamar na HPV, ƙarin allurar tetanus, ko na mura ta lokaci-lokaci.",
           "sourceId": "who-immunization",
-          "sourceLabel": "WHO: Immunization coverage",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Vaccines weaken the immune system or overload babies.",
-          "fact": "Every day, babies safely meet thousands of harmless germs in air and food. Routine vaccines use tiny, carefully tested signals to train the immune system and make protection stronger.",
-          "sourceLabel": "WHO: Immunization coverage",
+          "myth": "Allurar rigakafi tana raunana garkuwar jiki ko ta cika wa jarirai nauyi.",
+          "fact": "Kowace rana, jarirai suna haɗuwa lafiya da dubban ƙwayoyin cuta marasa illa a iska da abinci. Alluran rigakafi na yau da kullum suna amfani da ƙananan saƙonni da aka gwada a hankali don horar da garkuwar jiki da ƙarfafa kariya.",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         },
         {
-          "myth": "Catching a disease naturally is safer than getting a vaccine.",
-          "fact": "Real infections like measles, polio, and tetanus can cause permanent disability or death. Vaccines give protection safely without those dangerous risks.",
-          "sourceLabel": "WHO: Immunization coverage",
+          "myth": "Kamuwa da cuta ta halitta ya fi aminci fiye da karɓar allurar rigakafi.",
+          "fact": "Ainihin cututtuka kamar kyanda, shan inna (polio), da tetanus na iya haifar da naƙasa ta dindindin ko mutuwa. Allurar rigakafi tana ba da kariya lafiya ba tare da waɗannan haɗarurruka ba.",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         },
         {
-          "myth": "We do not need vaccines anymore because those diseases are rare.",
-          "fact": "Diseases stay rare only because communities keep vaccinating. When coverage drops, outbreaks quickly return.",
-          "sourceLabel": "WHO: Immunization coverage",
+          "myth": "Ba ma buƙatar allurar rigakafi kuma saboda waɗannan cututtuka ba a cika samun su ba.",
+          "fact": "Cututtuka suna zama ba kasafai ba ne kawai saboda al'umma suna ci gaba da karɓar rigakafi. Idan yawan karɓa ya ragu, ɓarkewar cututtuka tana dawowa da sauri.",
+          "sourceLabel": "WHO: Yawan karɓar rigakafi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Serious reactions to vaccines are very rare, but talk to a health worker or seek urgent care if after a vaccine someone has:",
+        "intro": "Martani mai tsanani ga allurar rigakafi ba kasafai ake samu ba, amma ka yi magana da ma'aikacin lafiya ko ka nemi kulawar gaggawa idan bayan allura wani yana da:",
         "signs": [
-          "Trouble breathing, wheezing, or swelling of the face, lips, or throat",
-          "A very high fever that does not settle after a couple of days",
-          "Extreme sleepiness, confusion, or a seizure",
-          "Any worry or question before getting vaccinated — nurses and doctors are glad to explain what to expect"
+          "Wahalar numfashi, numfashi mai fitar da kuka, ko kumburin fuska, leɓe, ko maƙogwaro",
+          "Zazzaɓi mai zafi sosai da bai sauka ba bayan kwana biyu",
+          "Barci mai tsanani, ruɗewar hankali, ko farfaɗiya",
+          "Duk wata damuwa ko tambaya kafin karɓar rigakafi — nas da likitoci suna farin cikin bayyana abin da za a yi tsammani"
         ]
       },
       "sources": [
         {
           "id": "who-immunization",
-          "label": "Immunization coverage fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan yawan karɓar rigakafi",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/immunization-coverage"
         }
       ]
     },
     {
       "slug": "measles-and-why-vaccination-matters",
-      "title": "Measles and Vaccination",
-      "summary": "Why measles spreads so quickly, what symptoms to look for, and how two vaccine doses give strong lifelong protection.",
+      "title": "Kyanda da allurar rigakafi",
+      "summary": "Dalilin da ya sa kyanda ke yaɗuwa da sauri, alamomin da za a lura da su, da yadda alluran rigakafi guda biyu ke ba da kariya mai ƙarfi ta rayuwa.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Measles is a serious airborne disease caused by a virus. It spreads very easily when an infected person coughs, sneezes, or even breathes in a shared room.",
-        "Signs usually begin with a high fever, runny nose, red watery eyes, and cough. A few days later, a blotchy rash appears, often starting on the face and spreading downward.",
-        "Measles can lead to dangerous complications like severe ear infections, pneumonia, severe diarrhoea, or brain swelling — especially in young children. Two doses of the safe measles vaccine protect against it very effectively."
+        "Kyanda cuta ce mai tsanani da ke yaɗuwa ta iska, wadda ƙwayar cuta ta virus ke haddasawa. Tana yaɗuwa cikin sauƙi sosai idan mai cutar ya yi tari, atishawa, ko ma numfashi a ɗaki ɗaya da wasu.",
+        "Alamomi galibi suna farawa da zazzaɓi mai zafi, zubar majina, jajayen idanu masu hawaye, da tari. Bayan 'yan kwanaki, ƙuraje masu tabo-tabo suna bayyana, galibi suna farawa daga fuska su bazu zuwa ƙasa.",
+        "Kyanda na iya haifar da matsaloli masu haɗari kamar ciwon kunne mai tsanani, ciwon huhu, gudawa mai tsanani, ko kumburin ƙwaƙwalwa — musamman ga ƙananan yara. Alluran rigakafin kyanda masu aminci guda biyu suna kare mutum daga ita sosai."
       ],
       "keyTips": [
         {
-          "text": "Make sure children receive both recommended doses of the measles vaccine for strong, lasting protection.",
+          "text": "Ka tabbatar yara sun karɓi dukkan alluran rigakafin kyanda guda biyu da aka ba da shawara don kariya mai ƙarfi mai ɗorewa.",
           "sourceId": "who-measles",
-          "sourceLabel": "WHO: Measles",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         },
         {
-          "text": "If you suspect measles in your household, call ahead to the clinic if possible so staff can guide you safely and prevent spreading it in waiting rooms.",
+          "text": "Idan kana zargin kyanda a gidanka, ka kira asibiti kafin zuwa idan zai yiwu domin ma'aikata su jagorance ka lafiya kuma su hana yaɗuwarta a ɗakin jira.",
           "sourceId": "who-measles",
-          "sourceLabel": "WHO: Measles",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         },
         {
-          "text": "Keep someone with measles resting at home, drinking plenty of clean fluids, and away from babies, pregnant women, and unvaccinated people.",
+          "text": "Ka bar mai kyanda ya huta a gida, ya sha ruwa mai tsafta da yawa, kuma ya nisanta daga jarirai, mata masu ciki, da mutanen da ba su karɓi rigakafi ba.",
           "sourceId": "who-measles",
-          "sourceLabel": "WHO: Measles",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         },
         {
-          "text": "Follow a health worker's guidance on vitamin A support for children with measles, which helps protect eyesight and lowers the risk of severe complications.",
+          "text": "Ka bi jagorar ma'aikacin lafiya kan ba da bitamin A ga yara masu kyanda, wanda ke taimakawa kare gani da rage haɗarin matsaloli masu tsanani.",
           "sourceId": "who-measles",
-          "sourceLabel": "WHO: Measles",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Measles is just a harmless childhood rash.",
-          "fact": "Measles can cause life-threatening complications including pneumonia, severe diarrhoea, blindness, and brain swelling — even in previously healthy children.",
-          "sourceLabel": "WHO: Measles",
+          "myth": "Kyanda kawai ƙurajen yara ne marasa illa.",
+          "fact": "Kyanda na iya haifar da matsaloli masu barazana ga rai ciki har da ciwon huhu, gudawa mai tsanani, makanta, da kumburin ƙwaƙwalwa — ko ga yaran da suke da lafiya a da.",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         },
         {
-          "myth": "One dose of measles vaccine is always enough.",
-          "fact": "A small number of children do not build full protection after just one dose. Two doses raise protection to nearly full safety against measles.",
-          "sourceLabel": "WHO: Measles",
+          "myth": "Allurar rigakafin kyanda guda ɗaya koyaushe ta isa.",
+          "fact": "Wasu 'yan yara ba sa gina cikakkiyar kariya bayan allura ɗaya kawai. Allurai biyu suna ɗaga kariya kusan zuwa cikakkiyar kariya daga kyanda.",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         },
         {
-          "myth": "Good hygiene alone stops measles from spreading.",
-          "fact": "Handwashing helps prevent many illnesses, but measles travels through the air and can linger in a room. Vaccination is the only reliable shield.",
-          "sourceLabel": "WHO: Measles",
+          "myth": "Tsafta kaɗai tana hana kyanda yaɗuwa.",
+          "fact": "Wanke hannu yana taimakawa hana cututtuka da yawa, amma kyanda tana tafiya ta iska kuma tana iya daɗewa a cikin ɗaki. Allurar rigakafi ita ce kaɗai garkuwa mai inganci.",
+          "sourceLabel": "WHO: Kyanda",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/measles"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Seek medical care right away if someone with measles develops:",
+        "intro": "Nemi kulawar likita nan take idan mai kyanda ya samu:",
         "signs": [
-          "Fast breathing, trouble breathing, or worsening cough (possible pneumonia)",
-          "Confusion, stiff neck, extreme sleepiness, or seizures",
-          "Severe diarrhoea or inability to drink fluids",
-          "Eye pain, severe redness, or sudden vision changes",
-          "Ear pain or fluid coming from the ear"
+          "Numfashi da sauri, wahalar numfashi, ko tari mai ƙara muni (mai yiwuwa ciwon huhu)",
+          "Ruɗewar hankali, taurin wuya, barci mai tsanani, ko farfaɗiya",
+          "Gudawa mai tsanani ko rashin iya shan ruwa",
+          "Ciwon ido, jan ido mai tsanani, ko canjin gani farat ɗaya",
+          "Ciwon kunne ko ruwa da ke fita daga kunne"
         ]
       },
       "sources": [
         {
           "id": "who-measles",
-          "label": "Measles fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan kyanda",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/measles"
         }
       ]

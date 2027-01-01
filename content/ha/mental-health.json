@@ -1,8 +1,7 @@
 {
-  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Hausa (ha) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
-  "title": "Mental Health",
-  "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
+  "title": "Lafiyar ƙwaƙwalwa",
+  "description": "Jagorori masu tausayi bisa kimiyya don fahimtar ji, damuwa, da ƙwaƙwalwa — ba tare da kunya ba, da hanyoyi bayyanannu na samun taimako.",
   "icon": "brain",
   "colorTheme": "amber",
   "order": 3,
@@ -250,95 +249,95 @@
     },
     {
       "slug": "handling-stress-and-worry",
-      "title": "Stress, Worry and Low Mood",
-      "summary": "Plain-language guide to everyday stress, anxiety, and depression — simple daily steps that help and when to talk to a professional.",
+      "title": "Damuwa, fargaba da ɓacin rai",
+      "summary": "Jagora cikin kalmomi masu sauƙi kan damuwar yau da kullum, fargaba, da baƙin ciki mai tsanani (depression) — matakai masu sauƙi na kowace rana da ke taimakawa, da lokacin magana da ƙwararre.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Feeling stressed, worried, or sad sometimes is a normal part of life. Your mind and body react to pressure, loss, money worries, illness, or big changes.",
-        "When heavy worry lasts for weeks and interrupts your daily life, it may be an anxiety disorder. When deep sadness, emptiness, or loss of interest in things you once loved lasts for most of the day for at least two weeks, it may be depression.",
-        "Both anxiety and depression are common, real health conditions — not signs of weakness. Talking with someone you trust and getting care from a health worker can make a real difference."
+        "Jin damuwa, fargaba, ko baƙin ciki lokaci-lokaci wani ɓangare ne na rayuwa. Hankalinka da jikinka suna mayar da martani ga matsi, rashi, damuwar kuɗi, rashin lafiya, ko manyan canje-canje.",
+        "Idan fargaba mai nauyi ta ɗauki makonni kuma tana hana ka gudanar da rayuwarka ta yau da kullum, tana iya zama cutar fargaba (anxiety disorder). Idan baƙin ciki mai zurfi, jin fanko, ko rashin sha'awar abubuwan da ka taɓa so ya ɗauki mafi yawan yini na aƙalla makonni biyu, yana iya zama baƙin ciki mai tsanani (depression).",
+        "Fargaba da baƙin ciki mai tsanani duka matsalolin lafiya ne na gaske kuma ana yawan samun su — ba alamar rauni ba ne. Magana da wanda ka amince da shi da samun kulawa daga ma'aikacin lafiya na iya kawo babban canji."
       ],
       "keyTips": [
         {
-          "text": "Keep talking to people you trust — staying connected with friends, family, or community members protects your mental wellbeing.",
+          "text": "Ka ci gaba da magana da mutanen da ka amince da su — kasancewa tare da abokai, iyali, ko 'yan unguwa yana kare lafiyar hankalinka.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Baƙin ciki mai tsanani (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Try gentle daily movement like walking, stretching, or dancing to release built-up tension and lift your mood.",
+          "text": "Gwada motsa jiki mai sauƙi kowace rana kamar tafiya, miƙe jiki, ko rawa don sakin tashin hankali da ɗaga yanayin zuciyarka.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "WHO: Cututtukan fargaba",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
-          "text": "Stick to regular sleep and rest routines as much as you can, because tired brains find worry harder to manage.",
+          "text": "Ka riƙe tsarin barci da hutu na yau da kullum gwargwadon iko, domin ƙwaƙwalwa mai gajiya tana da wahalar shawo kan damuwa.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Baƙin ciki mai tsanani (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Limit alcohol and avoid using unprescribed substances to cope with stress, as they can deepen low mood and anxiety over time.",
+          "text": "Ka rage shan barasa kuma ka guji amfani da ƙwayoyi ko abubuwan da ba likita ya rubuta ba don jure damuwa, domin suna iya ƙara ɓacin rai da fargaba a hankali.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Baƙin ciki mai tsanani (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Take slow, steady breaths when worry spikes — breathing out slowly helps tell your nervous system that you are safe right now.",
+          "text": "Ka ja numfashi a hankali kuma a daidaice idan damuwa ta tashi — fitar da numfashi a hankali yana taimaka wa jijiyoyinka su gane cewa kana lafiya a yanzu.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "WHO: Cututtukan fargaba",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Depression just means being lazy or ungrateful.",
-          "fact": "Depression is a recognized medical condition affecting mood, energy, sleep, and thinking. People cannot simply 'snap out of it' by trying harder.",
-          "sourceLabel": "WHO: Depression",
+          "myth": "Baƙin ciki mai tsanani (depression) kasala ce kawai ko rashin godiya.",
+          "fact": "Baƙin ciki mai tsanani (depression) yanayin lafiya ne da aka amince da shi wanda ke shafar yanayin zuciya, kuzari, barci, da tunani. Mutane ba za su iya fita daga cikinsa kawai ta hanyar ƙara ƙoƙari ba.",
+          "sourceLabel": "WHO: Baƙin ciki mai tsanani (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "myth": "Talking about mental health makes feelings worse.",
-          "fact": "Speaking safely with a trusted person or trained professional reduces isolation and is often the first step toward feeling better.",
-          "sourceLabel": "WHO: Mental disorders",
+          "myth": "Magana game da lafiyar ƙwaƙwalwa yana ƙara muni ga ji.",
+          "fact": "Magana cikin aminci da wanda ka amince da shi ko ƙwararren da aka horar yana rage kaɗaici kuma sau da yawa shi ne matakin farko na samun sauƙi.",
+          "sourceLabel": "WHO: Cututtukan ƙwaƙwalwa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         },
         {
-          "myth": "Only adults face anxiety or depression.",
-          "fact": "Children, teenagers, and adults can all experience mental health struggles, and early care helps young people thrive.",
-          "sourceLabel": "WHO: Mental health",
+          "myth": "Manya ne kaɗai ke fama da fargaba ko baƙin ciki mai tsanani.",
+          "fact": "Yara, matasa, da manya duka suna iya fuskantar matsalolin lafiyar ƙwaƙwalwa, kuma kulawa da wuri tana taimaka wa matasa su bunƙasa.",
+          "sourceLabel": "WHO: Lafiyar ƙwaƙwalwa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Reach out to a doctor, clinic, or counsellor if:",
+        "intro": "Ka tuntuɓi likita, asibiti, ko mai ba da shawara idan:",
         "signs": [
-          "Low mood, hopelessness, or heavy worry lasts more than two weeks",
-          "You lose interest in daily routines, school, work, or activities you used to enjoy",
-          "You have frequent racing heartbeat, panic feelings, or constant restlessness",
-          "Sleep is badly disrupted or you feel exhausted almost every day",
-          "You have any thoughts of self-harm or feel you cannot keep yourself safe"
+          "Ɓacin rai, rashin bege, ko fargaba mai nauyi ya wuce makonni biyu",
+          "Ka rasa sha'awar ayyukan yau da kullum, makaranta, aiki, ko abubuwan da ka saba jin daɗinsu",
+          "Kana yawan jin bugun zuciya da sauri, firgici, ko rashin natsuwa koyaushe",
+          "Barci ya lalace sosai ko kana jin gajiya mai tsanani kusan kowace rana",
+          "Kana da wani tunani na cutar da kanka ko kana jin ba za ka iya kiyaye kanka ba"
         ],
-        "urgentNote": "If you are in immediate danger or thinking about hurting yourself, tell someone near you and contact local emergency services right away."
+        "urgentNote": "Idan kana cikin haɗari nan take ko kana tunanin cutar da kanka, ka gaya wa wani da ke kusa da kai kuma ka tuntuɓi ma'aikatan agajin gaggawa na yankinka nan take."
       },
       "sources": [
         {
           "id": "who-depression",
-          "label": "Depressive disorder (depression) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan baƙin ciki mai tsanani (depression)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
           "id": "who-anxiety",
-          "label": "Anxiety disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan cututtukan fargaba",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
           "id": "who-mental-disorders",
-          "label": "Mental disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan cututtukan ƙwaƙwalwa",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         }
       ]

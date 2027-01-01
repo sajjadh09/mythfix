@@ -1,181 +1,180 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "symptoms-of-disease",
-  "title": "Symptoms of Disease",
-  "description": "Learn how to recognize important body signals and red-flag warning signs so you know when home care is enough and when to get urgent help.",
+  "title": "Alamomin cututtuka",
+  "description": "Koyi yadda ake gane muhimman saƙonnin jiki da alamomin haɗari domin ka san lokacin da kulawar gida ta isa da lokacin neman taimakon gaggawa.",
   "icon": "activity",
   "colorTheme": "coral",
   "order": 6,
   "topics": [
     {
       "slug": "fever-and-warning-signs",
-      "title": "Fever and Serious Warning Signs",
-      "summary": "What a fever really means, safe comfort steps at home, and the warning signs that call for urgent medical care.",
+      "title": "Zazzaɓi da alamomin haɗari masu tsanani",
+      "summary": "Abin da zazzaɓi yake nufi da gaske, matakan kulawa masu aminci a gida, da alamomin haɗari da ke buƙatar kulawar likita cikin gaggawa.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A fever is a temporary rise in body temperature. It is not a disease by itself — it is a signal that your body's immune system is working to fight an infection.",
-        "Many mild fevers come from common viral infections and improve with rest, fluids, and simple care. Other times, a fever can be the first sign of malaria, pneumonia, typhoid, or a serious infection called sepsis.",
-        "Instead of looking only at a thermometer number, always pay close attention to how the person looks, breathes, drinks, and responds."
+        "Zazzaɓi hauhawar zafin jiki ne na ɗan lokaci. Ba cuta ba ne shi kaɗai — alama ce cewa garkuwar jikinka tana aiki don yaƙar wata cuta.",
+        "Yawancin zazzaɓi masu sauƙi suna zuwa daga cututtukan virus na gama-gari kuma suna samun sauƙi da hutu, shan ruwa, da kulawa mai sauƙi. Wasu lokuta, zazzaɓi na iya zama alamar farko ta zazzaɓin cizon sauro, ciwon huhu (namoniya), taifot, ko wata cuta mai tsanani da ake kira gubar jini (sepsis).",
+        "Maimakon duba lambar ma'aunin zafi kawai, koyaushe ka mai da hankali sosai ga yadda mutumin yake kama, yadda yake numfashi, sha, da amsawa."
       ],
       "keyTips": [
         {
-          "text": "Offer plenty of clean fluids often, because fever makes the body lose water faster.",
+          "text": "Ka riƙa ba da ruwa mai tsafta da yawa akai-akai, domin zazzaɓi yana sa jiki ya rasa ruwa da sauri.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "WHO: Gubar jini (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "text": "Keep the person comfortably dressed in light clothing in a cool, airy room — do not wrap someone with a high fever in heavy blankets.",
+          "text": "Ka sa mutumin ya sa tufafi masu sauƙi masu daɗi a ɗaki mai sanyi mai iska — kada ka nannaɗe mai zazzaɓi mai zafi da barguna masu nauyi.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "WHO: Ciwon huhu (Namoniya)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Check breathing in children with fever and cough — fast breathing or the lower chest pulling in when they breathe in is a warning sign of pneumonia.",
+          "text": "Ka duba numfashin yara masu zazzaɓi da tari — numfashi da sauri ko lotsawar ƙasan ƙirji ciki lokacin shaƙar numfashi alamar haɗari ce ta ciwon huhu.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "WHO: Ciwon huhu (Namoniya)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Watch for signs of sepsis — a life-threatening emergency where the body reacts dangerously to infection, causing confusion, fast breathing, or clammy skin.",
+          "text": "Ka lura da alamomin gubar jini (sepsis) — gaggawa mai barazana ga rai inda jiki ke mayar da martani mai haɗari ga cuta, yana haifar da ruɗewar hankali, numfashi da sauri, ko fata mai sanyi da danshi.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "WHO: Gubar jini (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "A fever should be 'sweated out' under thick blankets.",
-          "fact": "Heavy blankets trap heat and can make someone feel much worse or dehydrated. Light clothes and clean fluids help the body stay safer and more comfortable.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Ya kamata a fitar da zazzaɓi ta gumi a ƙarƙashin barguna masu kauri.",
+          "fact": "Barguna masu nauyi suna riƙe zafi kuma suna iya sa mutum ya ji muni sosai ko ya bushe. Tufafi masu sauƙi da ruwa mai tsafta suna taimaka wa jiki ya zauna lafiya da jin daɗi.",
+          "sourceLabel": "WHO: Gubar jini (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "myth": "A fever always means you must start antibiotics right away.",
-          "fact": "Many fevers are caused by viruses or malaria, where antibiotics do not work. A health worker should find the cause first.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "Zazzaɓi koyaushe yana nufin dole ka fara shan antibiotics nan take.",
+          "fact": "Yawancin zazzaɓi ƙwayoyin cuta ta virus ko zazzaɓin cizon sauro ne ke haddasa su, inda antibiotics ba sa aiki. Ya kamata ma'aikacin lafiya ya fara gano dalilin.",
+          "sourceLabel": "WHO: Juriyar ƙwayoyin cuta ga magani",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "If the temperature drops briefly, the serious illness is gone.",
-          "fact": "Fever medicine can lower temperature temporarily without curing the underlying illness. Always watch breathing, alertness, and drinking.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Idan zafin jiki ya sauka na ɗan lokaci, cutar mai tsanani ta tafi.",
+          "fact": "Maganin zazzaɓi na iya rage zafin jiki na ɗan lokaci ba tare da warkar da ainihin cutar ba. Koyaushe ka lura da numfashi, farkawa, da shan ruwa.",
+          "sourceLabel": "WHO: Gubar jini (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "intro": "Nemi kulawar likita cikin gaggawa nan take idan zazzaɓi ya zo tare da ɗaya daga cikin waɗannan alamomi:",
         "signs": [
-          "Any fever in a newborn baby under 3 months old",
-          "Fast breathing, difficulty breathing, or lower chest pulling in",
-          "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
-          "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
-          "Seizures (fits), repeated vomiting, or inability to drink fluids",
-          "A fever lasting more than 3 days without a clear, mild cause"
+          "Kowane zazzaɓi ga jariri sabon haihuwa ɗan ƙasa da wata 3",
+          "Numfashi da sauri, wahalar numfashi, ko lotsawar ƙasan ƙirji ciki",
+          "Ruɗewar hankali, rashin iya magana sosai, ciwon kai mai tsanani, taurin wuya, ko wahalar farkawa",
+          "Fata mai fari, mai tabo-tabo, ko ƙuraje da ba sa ɓacewa idan an danna su",
+          "Farfaɗiya, amai akai-akai, ko rashin iya shan ruwa",
+          "Zazzaɓin da ya wuce kwanaki 3 ba tare da bayyanannen dalili mai sauƙi ba"
         ],
-        "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
+        "urgentNote": "Ka amince da zuciyarka — idan wani yana ganin ba shi da lafiya sosai, kada ka jira kafin neman kulawa."
       },
       "sources": [
         {
           "id": "who-sepsis",
-          "label": "Sepsis fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan gubar jini (sepsis)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
           "id": "who-pneumonia",
-          "label": "Pneumonia in children fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan ciwon huhu ga yara",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan juriyar ƙwayoyin cuta ga magani",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "diarrhoea-and-dehydration",
-      "title": "Diarrhoea and Dehydration",
-      "summary": "Why replacing lost water and salts saves lives during diarrhoea, and how to spot dehydration early in children and adults.",
+      "title": "Gudawa da bushewar jiki",
+      "summary": "Dalilin da ya sa maye gurbin ruwa da gishirin da aka rasa ke ceton rayuka yayin gudawa, da yadda za a gane bushewar jiki da wuri ga yara da manya.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Diarrhoea means passing loose or watery stools three or more times in a day. It is usually caused by an infection spread through unsafe drinking water, contaminated food, or poor hand hygiene.",
-        "The biggest danger of diarrhoea is dehydration — losing too much water and essential salts from the body. Young children and older adults can become dehydrated very quickly.",
-        "Most cases can be treated safely and effectively with oral rehydration salts (ORS) mixed in clean water, plus regular feeding and zinc supplements for children when advised by a health worker."
+        "Gudawa na nufin yin bayan gida mai laushi ko ruwa sau uku ko fiye a rana. Galibi cuta ce ke haddasa ta wadda ke yaɗuwa ta ruwan sha marar tsafta, abinci da ya gurɓata, ko rashin tsaftar hannu.",
+        "Babban haɗarin gudawa shi ne bushewar jiki — rasa ruwa da muhimman gishiri da yawa daga jiki. Ƙananan yara da tsofaffi na iya bushewa da sauri sosai.",
+        "Yawancin lokuta ana iya magance su lafiya kuma da inganci da gishirin ORS (gishirin sake shayar da jiki ta baki) da aka haɗa da ruwa mai tsafta, tare da ci gaba da ciyarwa da ƙarin zinc ga yara idan ma'aikacin lafiya ya ba da shawara."
       ],
       "keyTips": [
         {
-          "text": "Give oral rehydration salts (ORS) mixed with safe, clean water after every loose stool to replace lost water and salts.",
+          "text": "Ka ba da ORS (gishirin sake shayar da jiki ta baki) da aka haɗa da ruwa mai tsafta mai aminci bayan kowane bayan gida mai laushi don maye gurbin ruwa da gishirin da aka rasa.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Keep breastfeeding babies and keep offering regular nourishing food to older children and adults during recovery.",
+          "text": "Ki ci gaba da shayar da jarirai kuma ku ci gaba da ba da abinci mai gina jiki na yau da kullum ga manyan yara da manya yayin murmurewa.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Ask a clinic about zinc tablets for children with diarrhoea — zinc helps shorten the illness and keeps future episodes milder.",
+          "text": "Ka tambayi asibiti game da ƙwayoyin zinc ga yara masu gudawa — zinc yana taimakawa wajen gajarta cutar kuma yana sa gudawar nan gaba ta yi sauƙi.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Prevent diarrhoea with safe drinking water, handwashing with soap, clean toilets, and rotavirus vaccination for babies.",
+          "text": "Ka hana gudawa da ruwan sha mai aminci, wanke hannu da sabulu, banɗaki mai tsafta, da allurar rigakafin rotavirus ga jarirai.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Stop giving water and food so the diarrhoea will dry up.",
-          "fact": "Stopping fluids is dangerous and can cause deadly dehydration. Keep replacing fluids with ORS and continue gentle feeding.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Ka daina ba da ruwa da abinci domin gudawar ta tsaya.",
+          "fact": "Dakatar da ruwa yana da haɗari kuma yana iya haifar da bushewar jiki mai kisa. Ka ci gaba da maye gurbin ruwa da ORS kuma ka ci gaba da ciyarwa a hankali.",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Sweet fizzy drinks or energy drinks are just as good as ORS.",
-          "fact": "Fizzy drinks have too much sugar and the wrong balance of salts, which can actually pull more water into the gut and worsen diarrhoea.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Lemon kwalba mai sukari ko abin sha na ƙarfin jiki (energy drinks) suna da kyau daidai da ORS.",
+          "fact": "Lemon kwalba yana da sukari da yawa da rashin daidaiton gishiri, wanda zai iya jawo ƙarin ruwa zuwa cikin hanji ya ƙara gudawa.",
+          "sourceLabel": "WHO: Cututtukan gudawa",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Typhoid and all stomach bugs look identical and need home leftover pills.",
-          "fact": "A clinic should evaluate persistent fever with stomach illness (like typhoid) so the right tested treatment is used safely.",
-          "sourceLabel": "WHO: Typhoid",
+          "myth": "Taifot da dukkan cututtukan ciki iri ɗaya ne kuma suna buƙatar ragowar ƙwayoyin magani da ke gida.",
+          "fact": "Ya kamata asibiti ya duba zazzaɓin da ya daɗe tare da ciwon ciki (kamar taifot) domin a yi amfani da maganin da ya dace da aka gwada lafiya.",
+          "sourceLabel": "WHO: Taifot",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "intro": "Ka je cibiyar lafiya nan take idan akwai alamomin bushewar jiki ko cuta mai tsanani:",
         "signs": [
-          "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
-          "Little or no urine for several hours, or very dark yellow urine",
-          "Unusual sleepiness, irritability, dizziness, or confusion",
-          "Blood in the stool or a high fever alongside diarrhoea",
-          "Constant vomiting that makes it impossible to keep ORS down",
-          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+          "Bushewar baki sosai, idanu da suka lotsa, kuka ba tare da hawaye ba, ko ƙishirwa mai tsanani",
+          "Ƙarancin fitsari ko babu fitsari na awoyi da dama, ko fitsari mai ruwan ɗorawa mai duhu sosai",
+          "Barci fiye da yadda aka saba, saurin fushi, jiri, ko ruɗewar hankali",
+          "Jini a bayan gida ko zazzaɓi mai zafi tare da gudawa",
+          "Amai koyaushe da ke hana riƙe ORS",
+          "Gudawar da ta wuce kwanaki kaɗan (ko fiye da kwana 1 ga ƙaramin jariri sosai)"
         ]
       },
       "sources": [
         {
           "id": "who-diarrhoea",
-          "label": "Diarrhoeal disease fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan cututtukan gudawa",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "id": "who-typhoid",
-          "label": "Typhoid fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan taifot",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ]

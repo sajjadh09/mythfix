@@ -1,177 +1,176 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
   "slug": "hygiene",
-  "title": "Hygiene",
-  "description": "Simple everyday habits with soap, clean water, and safe kitchens that prevent hundreds of infections before they start.",
+  "title": "Tsafta",
+  "description": "Ɗabi'u masu sauƙi na yau da kullum da sabulu, ruwa mai tsafta, da kicin mai tsafta waɗanda ke hana ɗaruruwan cututtuka kafin su fara.",
   "icon": "droplets",
   "colorTheme": "mint",
   "order": 7,
   "topics": [
     {
       "slug": "handwashing-and-clean-water",
-      "title": "Handwashing and Clean Water",
-      "summary": "How clean hands, safe drinking water, and good sanitation protect entire families from stomach and breathing infections.",
+      "title": "Wanke hannu da ruwa mai tsafta",
+      "summary": "Yadda hannaye masu tsafta, ruwan sha mai aminci, da tsaftar muhalli ke kare dukkan iyali daga cututtukan ciki da na numfashi.",
       "readingTimeMinutes": 3,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Many germs that cause diarrhoea, cholera, typhoid, and respiratory infections are completely invisible to the eye. They travel easily on unwashed hands, unsafe water, and dirty surfaces.",
-        "Washing your hands well with soap and clean running water breaks that chain of germs. It is one of the simplest, lowest-cost, and most effective ways to stay healthy.",
-        "Using clean, covered storage for drinking water and keeping toilets clean and separate from water sources further protects your whole neighbourhood."
+        "Ƙwayoyin cuta da yawa da ke haddasa gudawa, kwalara, taifot, da cututtukan numfashi ba a ganin su da ido kwata-kwata. Suna tafiya cikin sauƙi ta hannayen da ba a wanke ba, ruwa marar tsafta, da wurare masu datti.",
+        "Wanke hannunka da kyau da sabulu da ruwa mai gudana mai tsafta yana katse wannan sarƙar ƙwayoyin cuta. Yana ɗaya daga cikin hanyoyi mafi sauƙi, mafi arha, kuma mafi inganci na zama lafiya.",
+        "Ajiye ruwan sha a cikin abubuwa masu tsafta da aka rufe, da tsaftace banɗaki da nisanta shi daga inda ake ɗiban ruwa, suna ƙara kare dukkan unguwarka."
       ],
       "keyTips": [
         {
-          "text": "Wash hands with soap and clean running water after using the toilet, after changing diapers, before preparing food, and before eating.",
+          "text": "Ka wanke hannu da sabulu da ruwa mai gudana mai tsafta bayan amfani da banɗaki, bayan canza kunzugun jariri, kafin shirya abinci, da kafin cin abinci.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Ruwan sha",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Scrub all parts of your hands — palms, backs of hands, between fingers, and under fingernails — then rinse and dry with a clean cloth or air dry.",
+          "text": "Ka goge dukkan sassan hannunka — tafin hannu, bayan hannu, tsakanin yatsu, da ƙarƙashin farce — sannan ka kurkure ka shanya da tsumma mai tsafta ko a iska.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "WHO: Tsaftar muhalli",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "text": "If you are unsure whether water is safe to drink, boil it (let it reach a rolling boil) or use an approved water filter or treatment tablets.",
+          "text": "Idan ba ka da tabbas ko ruwa yana da aminci don sha, ka tafasa shi (har sai ya tafasa sosai) ko ka yi amfani da matacin ruwa da aka amince da shi ko ƙwayoyin tsabtace ruwa.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Ruwan sha",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Store drinking water in clean, covered containers with a narrow opening or tap so hands and cups do not dip inside.",
+          "text": "Ka ajiye ruwan sha a cikin abubuwa masu tsafta da aka rufe, masu ƙaramin baki ko famfo, domin hannaye da kofuna kada su shiga ciki.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Ruwan sha",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Keep toilets clean and dispose of child waste safely into a toilet or latrine so flies and rain do not carry germs to food or water.",
+          "text": "Ka tsaftace banɗaki kuma ka zubar da kashin yara lafiya a cikin banɗaki ko salga domin ƙudaje da ruwan sama kada su kai ƙwayoyin cuta ga abinci ko ruwa.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "WHO: Tsaftar muhalli",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Clear, cool water is always safe to drink.",
-          "fact": "Harmful bacteria, viruses, and parasites are invisible. Even water that looks sparkling clear can carry germs if it has not been treated or protected.",
-          "sourceLabel": "WHO: Drinking-water",
+          "myth": "Ruwa mai haske da sanyi koyaushe yana da aminci a sha.",
+          "fact": "Bakteriya, ƙwayoyin cuta ta virus, da parasites masu cutarwa ba a ganin su. Ko ruwan da ke walƙiya saboda haske yana iya ɗauke da ƙwayoyin cuta idan ba a tsabtace shi ko kare shi ba.",
+          "sourceLabel": "WHO: Ruwan sha",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "myth": "Rinsing hands quickly with plain water is enough if they look clean.",
-          "fact": "Plain water leaves oily dirt and many germs behind. Soap lifts germs off your skin so water can wash them away.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Kurkure hannu da ruwa kawai da sauri ya isa idan suna ganin tsafta.",
+          "fact": "Ruwa kawai yana barin datti mai mai da ƙwayoyin cuta da yawa. Sabulu yana ɗauke ƙwayoyin cuta daga fatarka domin ruwa ya wanke su.",
+          "sourceLabel": "WHO: Tsaftar muhalli",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "myth": "Scented or very expensive soap kills far more germs than plain bar soap.",
-          "fact": "Ordinary bar or liquid soap works extremely well when you rub your hands thoroughly and rinse with clean water.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Sabulu mai ƙamshi ko mai tsada sosai yana kashe ƙwayoyin cuta fiye da sabulun gama-gari.",
+          "fact": "Sabulun gama-gari, na gwangwani ko na ruwa, yana aiki sosai idan ka goge hannunka da kyau kuma ka kurkure da ruwa mai tsafta.",
+          "sourceLabel": "WHO: Tsaftar muhalli",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "intro": "Ka je asibiti idan wani a gidanka yana da alamomin cutar da ke da alaƙa da ruwa ko rashin tsafta:",
         "signs": [
-          "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
-          "A fever that keeps rising after drinking unsafe water or eating suspicious food",
-          "Yellowing of the eyes or skin, or very dark urine",
-          "Skin sores, redness, or swelling that feels warm or gets worse"
+          "Yawan gudawa mai ruwa, murɗewar ciki, ko amai akai-akai",
+          "Zazzaɓin da ke ci gaba da hauhawa bayan shan ruwa marar tsafta ko cin abincin da ake shakku a kansa",
+          "Rawayar idanu ko fata, ko fitsari mai duhu sosai",
+          "Gyambo a fata, ja, ko kumburin da ke jin zafi ko ke ƙara muni"
         ]
       },
       "sources": [
         {
           "id": "who-water",
-          "label": "Drinking-water fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan ruwan sha",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "id": "who-sanitation",
-          "label": "Sanitation fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan tsaftar muhalli",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ]
     },
     {
       "slug": "safe-food-handling",
-      "title": "Safe Food Handling",
-      "summary": "Five simple kitchen habits from WHO to prevent food poisoning and keep every home meal safe.",
+      "title": "Kula da abinci lafiya",
+      "summary": "Ɗabi'un kicin guda biyar masu sauƙi daga WHO don hana gubar abinci da kiyaye kowane abincin gida.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Unsafe food contaminated by harmful bacteria, viruses, parasites, or chemicals can cause more than 200 different illnesses — from mild stomach upset to serious infections.",
-        "Good news: almost all foodborne illnesses at home can be prevented with five simple habits recommended by the World Health Organization.",
-        "Those five keys are: keep clean, separate raw and cooked food, cook food thoroughly, keep food at safe temperatures, and use safe water and fresh raw ingredients."
+        "Abinci marar tsafta da bakteriya, ƙwayoyin cuta ta virus, parasites ko sinadarai masu cutarwa suka gurɓata na iya haddasa cututtuka daban-daban fiye da 200 — daga ɗan ciwon ciki zuwa cututtuka masu tsanani.",
+        "Albishir: kusan dukkan cututtukan da ake samu ta abinci a gida ana iya hana su da ɗabi'u guda biyar masu sauƙi da Hukumar Lafiya ta Duniya ta ba da shawara.",
+        "Waɗannan muhimman abubuwa biyar su ne: kiyaye tsafta, raba ɗanyen abinci da dafaffe, dafa abinci sosai, ajiye abinci a yanayin zafi mai aminci, da amfani da ruwa mai aminci da kayan abinci sababbi."
       ],
       "keyTips": [
         {
-          "text": "Keep clean: wash your hands, knives, cutting boards, and kitchen counters well before and after touching food.",
+          "text": "Kiyaye tsafta: ka wanke hannunka, wuƙaƙe, allunan yanka, da teburan kicin da kyau kafin da bayan taɓa abinci.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Separate raw and cooked food: keep raw meat, poultry, and fish away from ready-to-eat foods like salads, bread, or fruit.",
+          "text": "Raba ɗanyen abinci da dafaffe: ka nisanta ɗanyen nama, kaza, da kifi daga abincin da aka shirya don ci kamar salad, burodi ko 'ya'yan itace.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Cook thoroughly: make sure meats, eggs, soups, and stews are cooked all the way through and steaming hot before serving.",
+          "text": "Dafa abinci sosai: ka tabbatar nama, ƙwai, miya, da miyar stew sun dahu gaba ɗaya kuma suna tururi da zafi kafin a ci.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Keep food at safe temperatures: do not leave cooked food sitting out at room temperature for hours; refrigerate leftovers promptly and reheat thoroughly before eating.",
+          "text": "Ajiye abinci a yanayin zafi mai aminci: kada ka bar dafaffen abinci a waje na awoyi; ka sa ragowar abinci a firiji da wuri kuma ka ɗumama shi sosai kafin ci.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Use safe water and raw materials: wash fruits and vegetables with clean water, choose fresh foods, and check expiry dates on packaged items.",
+          "text": "Yi amfani da ruwa mai aminci da kayan abinci masu kyau: ka wanke 'ya'yan itace da kayan lambu da ruwa mai tsafta, ka zaɓi abinci sababbi, kuma ka duba ranar ƙarewar abubuwan da ke cikin kwali.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If food smells and looks fine, it is always safe to eat.",
-          "fact": "Many dangerous food germs do not change the smell, taste, or look of food at all. Proper cooking and temperature storage keep food safe.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Idan abinci yana da ƙamshi mai kyau kuma yana ganin lafiya, koyaushe yana da aminci a ci.",
+          "fact": "Ƙwayoyin cuta masu haɗari da yawa a abinci ba sa canza ƙamshi, ɗanɗano ko kamannin abinci kwata-kwata. Dafawa yadda ya kamata da ajiyewa a yanayin zafi mai kyau suna kiyaye abinci.",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Washing raw chicken removes germs safely.",
-          "fact": "Splashing water actually spreads bacteria around the sink and nearby foods. Cooking chicken thoroughly is what kills the germs.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Wanke ɗanyen kaza yana cire ƙwayoyin cuta lafiya.",
+          "fact": "Fantsamar ruwa tana yaɗa bakteriya a kewayen wurin wanke-wanke da abincin da ke kusa. Dafa kaza sosai ne ke kashe ƙwayoyin cutar.",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Reheating spoiled leftovers kills everything dangerous.",
-          "fact": "Some bacteria leave heat-resistant toxins behind when food sits out too long. Throw out food you are unsure about.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Ɗumama ragowar abincin da ya lalace yana kashe duk abin da ke da haɗari.",
+          "fact": "Wasu bakteriya suna barin guba da zafi ba ya kashewa idan abinci ya daɗe a waje. Ka zubar da abincin da ba ka da tabbas a kansa.",
+          "sourceLabel": "WHO: Lafiyar abinci",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "intro": "Nemi taimakon likita bayan zargin gubar abinci idan ka lura da:",
         "signs": [
-          "High fever or severe belly cramps",
-          "Bloody stools or diarrhoea that lasts more than a couple of days",
-          "Repeated vomiting so you cannot keep fluids down",
-          "Signs of dehydration (dry mouth, dizziness, very little urine)",
-          "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+          "Zazzaɓi mai zafi ko murɗewar ciki mai tsanani",
+          "Bayan gida mai jini ko gudawar da ta wuce kwana biyu",
+          "Amai akai-akai har ba za ka iya riƙe ruwan da ka sha ba",
+          "Alamomin bushewar jiki (bushewar baki, jiri, ƙarancin fitsari sosai)",
+          "Alamomi ga mace mai ciki, ƙaramin yaro, tsoho, ko wanda garkuwar jikinsa ba ta da ƙarfi"
         ]
       },
       "sources": [
         {
           "id": "who-food",
-          "label": "Food safety fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bayani kan lafiyar abinci",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ]
