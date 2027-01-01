@@ -17,11 +17,19 @@ export function LanguageSwitcher() {
   }
 
   return (
-    <div className="relative inline-flex items-center">
-      <Globe
-        className="w-4 h-4 text-[#0e6359] absolute left-3 pointer-events-none"
+    <div className="relative inline-flex items-center shrink-0 min-h-[44px] rounded-full bg-white border border-[#dfd8cb] hover:border-[#0e6359] has-[select:focus-visible]:ring-2 has-[select:focus-visible]:ring-[#0e6359] transition-colors">
+      {/* Visible label: short code on phones, full name from sm up. The real
+          <select> sits on top (transparent) so the native picker still opens. */}
+      <span
+        className="flex items-center gap-1.5 pl-2.5 pr-7 sm:pl-3 text-[14px] sm:text-[15px] font-semibold text-[#152420] pointer-events-none"
         aria-hidden="true"
-      />
+      >
+        <Globe className="w-4 h-4 text-[#0e6359] shrink-0" />
+        <span className="sm:hidden">{LOCALE_INFO[locale].shortLabel}</span>
+        <span className="hidden sm:inline">
+          {LOCALE_INFO[locale].nativeName} ({LOCALE_INFO[locale].shortLabel})
+        </span>
+      </span>
       <label htmlFor="language-switcher" className="sr-only">
         {t("languageLabel")}
       </label>
@@ -30,7 +38,7 @@ export function LanguageSwitcher() {
         value={locale}
         onChange={(e) => handleChange(e.target.value)}
         aria-label={t("languageLabel")}
-        className="min-h-[44px] pl-9 pr-8 py-2 rounded-full bg-white border border-[#dfd8cb] text-[15px] font-medium text-[#152420] cursor-pointer hover:border-[#0e6359] transition-colors appearance-none"
+        className="absolute inset-0 w-full h-full opacity-0 cursor-pointer appearance-none text-[16px]"
       >
         {LOCALES.map((code) => (
           <option key={code} value={code}>
