@@ -64,14 +64,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Isitma bilan birga quyidagi belgilardan biri boʻlsa, darhol shoshilinch tibbiy yordamga murojaat qiling:",
+        "intro": "Agar quyidagilar boʻlsa, tez orada tibbiyot xodimiga murojaat qiling:",
         "signs": [
+          "Aniq, yengil sababsiz 3 kundan ortiq davom etadigan isitma"
+        ],
+        "urgentHeading": "Agar isitma bilan birga quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "3 oylikdan kichik yangi tugʻilgan chaqaloqdagi har qanday isitma",
           "Tez nafas olish, nafas olish qiyinligi yoki koʻkrakning pastki qismi ichiga tortilishi",
           "Es-hushning chalkashishi, tilning gʻoʻldirashi, kuchli bosh ogʻrigʻi, boʻyin qotishi yoki uygʻonish qiyinligi",
           "Oqargan, marmarsimon yoki dogʻ-dogʻ teri yoki bosganda yoʻqolmaydigan toshma",
-          "Tutqanoq, takroriy qusish yoki suyuqlik icha olmaslik",
-          "Aniq, yengil sababsiz 3 kundan ortiq davom etadigan isitma"
+          "Tutqanoq, takroriy qusish yoki suyuqlik icha olmaslik"
         ],
         "urgentNote": "Ichki sezgingizga ishoning — agar odam jiddiy betob koʻrinsa, yordam soʻrashni kechiktirmang."
       },
@@ -154,14 +157,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Suvsizlanish yoki ogʻir infeksiya belgilari boʻlsa, darhol tibbiyot muassasasiga boring:",
+        "intro": "Agar quyidagilar boʻlsa, tez orada tibbiyot xodimiga murojaat qiling:",
         "signs": [
+          "Bir necha kundan ortiq (juda kichik chaqaloqda 1 kundan ortiq) davom etadigan ich ketishi"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Ogʻizning juda qurishi, koʻzlarning ichga botishi, koʻz yoshisiz yigʻlash yoki haddan tashqari chanqoq",
           "Bir necha soat davomida siydik kam yoki umuman yoʻq, yoki siydik juda toʻq sariq",
           "Gʻayrioddiy uyquchanlik, jizzakilik, bosh aylanishi yoki es-hushning chalkashishi",
           "Najasda qon yoki ich ketishi bilan birga yuqori isitma",
-          "ORT ichda turmaydigan darajada doimiy qusish",
-          "Bir necha kundan ortiq (juda kichik chaqaloqda 1 kundan ortiq) davom etadigan ich ketishi"
+          "ORT ichda turmaydigan darajada doimiy qusish"
         ]
       },
       "sources": [

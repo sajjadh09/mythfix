@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Uyingizda kimdadir suv yoki gigiyena bilan bogʻliq kasallik belgilari boʻlsa, klinikaga boring:",
+        "intro": "Agar uyingizdagi kimdadir suv yoki gigiyena bilan bogʻliq kasallik belgilari boʻlsa, tez orada klinikaga boring:",
         "signs": [
           "Tez-tez suvli ich ketishi, qorin sanchigʻi yoki takroriy qusish",
           "Xavfli suv ichgandan yoki shubhali ovqat yegandan keyin koʻtarilib borayotgan isitma",
           "Koʻz yoki terining sargʻayishi yoki siydikning juda toʻq rangda boʻlishi",
           "Teridagi yaralar, qizarish yoki issiq boʻlib turgan yoki kuchayib borayotgan shish"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Ich ketishi yoki qusishdan keyin juda uyquchanlik yoki uygʻonish qiyinligi, koʻzlarning ichiga botishi yoki ichishga qodir emaslik"
+        ],
+        "urgentSources": [
+          {
+            "label": "JSST: Diareya kasalliklari",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+          }
         ]
       },
       "sources": [
@@ -157,13 +167,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ovqatdan zaharlanishga shubha qilsangiz va quyidagilarni sezsangiz, tibbiy yordamga murojaat qiling:",
+        "intro": "Ovqatdan zaharlanish gumon qilinsa va quyidagilarni sezsangiz, tez orada tibbiyot xodimiga murojaat qiling:",
         "signs": [
-          "Yuqori isitma yoki kuchli qorin sanchigʻi",
-          "Qonli najas yoki bir-ikki kundan ortiq davom etadigan ich ketishi",
-          "Takroriy qusish tufayli suyuqlik ichda turmasligi",
-          "Suvsizlanish belgilari (ogʻiz qurishi, bosh aylanishi, siydik juda kam)",
-          "Homilador ayol, kichik bola, keksa odam yoki immuniteti zaif odamdagi belgilar"
+          "Yuqori isitma yoki qorindagi kuchli sanchiq",
+          "Bir-ikki kundan ortiq davom etadigan ich ketishi",
+          "Homilador ayol, yosh bola, keksa odam yoki immuniteti zaif odamda belgilar"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Najasda qon",
+          "Suyuqlikni ushlab turolmaydigan darajada takroriy qusish",
+          "Suvsizlanish belgilari (ogʻiz qurishi, bosh aylanishi, juda kam siydik)"
         ]
       },
       "sources": [

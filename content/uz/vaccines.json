@@ -64,12 +64,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Vaksinalarga jiddiy reaksiyalar juda kam uchraydi, lekin emlashdan keyin odamda quyidagilar boʻlsa, tibbiyot xodimi bilan gaplashing yoki shoshilinch yordamga murojaat qiling:",
+        "intro": "Emlashga jiddiy reaksiyalar juda kam uchraydi. Agar quyidagilar boʻlsa, tibbiyot xodimi bilan gaplashing:",
         "signs": [
-          "Nafas olish qiyinligi, xirillash yoki yuz, lablar yoki tomoqning shishishi",
           "Bir-ikki kundan keyin ham tushmaydigan juda yuqori isitma",
-          "Haddan tashqari uyquchanlik, es-hushning chalkashishi yoki tutqanoq",
           "Emlanishdan oldin har qanday xavotir yoki savol — hamshira va shifokorlar nimalarni kutish kerakligini bajonidil tushuntirib berishadi"
+        ],
+        "urgentHeading": "Agar emlashdan keyin odamda quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Nafas olish qiyinligi, xirillash yoki yuz, lablar yoki tomoqning shishishi",
+          "Haddan tashqari uyquchanlik, es-hushning chalkashishi yoki tutqanoq"
         ]
       },
       "sources": [
@@ -139,13 +142,16 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Qizamiq bilan ogʻrigan odamda quyidagilar paydo boʻlsa, darhol tibbiy yordamga murojaat qiling:",
+        "intro": "Agar qizamiq bilan kasallangan odamda quyidagilar boʻlsa, tez orada tibbiyot xodimiga murojaat qiling:",
         "signs": [
+          "Quloq ogʻrigʻi yoki quloqdan suyuqlik oqishi"
+        ],
+        "urgentHeading": "Agar qizamiq bilan kasallangan odamda quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Tez nafas olish, nafas olish qiyinligi yoki kuchayib borayotgan yoʻtal (zotiljam boʻlishi mumkin)",
           "Es-hushning chalkashishi, boʻyin qotishi, haddan tashqari uyquchanlik yoki tutqanoq",
           "Kuchli ich ketishi yoki suyuqlik icha olmaslik",
-          "Koʻz ogʻrigʻi, kuchli qizarish yoki koʻrishning toʻsatdan oʻzgarishi",
-          "Quloq ogʻrigʻi yoki quloqdan suyuqlik oqishi"
+          "Koʻz ogʻrigʻi, kuchli qizarish yoki koʻrishning toʻsatdan oʻzgarishi"
         ]
       },
       "sources": [

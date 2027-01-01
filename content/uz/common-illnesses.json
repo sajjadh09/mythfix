@@ -76,14 +76,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Agar sizda yoki siz qaraydigan odamda quyidagi belgilardan biri boʻlsa, darhol tibbiy yordamga murojaat qiling:",
+        "intro": "Agar quyidagilar boʻlsa, tez orada tibbiyot xodimiga murojaat qiling:",
         "signs": [
+          "Bir necha kundan ortiq davom etadigan yoki yaxshilangandan keyin qaytadigan yuqori isitma",
+          "Homilador ayol, chaqaloq, keksa odam yoki astma, yurak kasalligi yoki qandli diabeti bor odamdagi gripp belgilari"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Nafas olish qiyinlashishi, tez nafas olish yoki hansirash",
           "Koʻkrakda ogʻriq yoki siqilish",
           "Bosh aylanishi, es-hushning chalkashishi yoki uygʻonish qiyinligi",
-          "Bir necha kundan ortiq davom etadigan yoki yaxshilangandan keyin qaytadigan yuqori isitma",
-          "Kuchli suvsizlanish belgilari: siydik juda kam yoki ichilgan suyuqlik ichda turmaydi",
-          "Homilador ayol, chaqaloq, keksa odam yoki astma, yurak kasalligi yoki qandli diabeti bor odamdagi gripp belgilari"
+          "Kuchli suvsizlanish belgilari: siydik juda kam yoki ichilgan suyuqlik ichda turmaydi"
         ]
       },
       "sources": [
@@ -165,14 +168,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Bezgak bor hududda isitmangiz boʻlsa va quyidagi xavfli belgilardan birini sezsangiz, zudlik bilan klinika yoki kasalxonaga boring:",
+        "intro": "Agar bezgak tarqalgan hududda isitmangiz chiqsa, 24 soat ichida klinikada tahlil topshiring. Quyidagi holatda yanada tezroq boring:",
         "signs": [
+          "5 yoshgacha boʻlgan bola yoki homilador ayoldagi har qanday isitma"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Haddan tashqari charchoq, es-hushning chalkashishi yoki uygʻoq turish qiyinligi",
           "Takroriy qusish yoki suyuqlik icha olmaslik",
           "Tez yoki qiyin nafas olish",
           "Tutqanoq (talvasa)",
-          "Koʻz yoki terining sargʻayishi yoki siydikning juda toʻq rangda boʻlishi",
-          "5 yoshgacha boʻlgan bola yoki homilador ayoldagi har qanday isitma"
+          "Koʻz yoki terining sargʻayishi yoki siydikning juda toʻq rangda boʻlishi"
         ],
         "urgentNote": "Ogʻir bezgak juda tez yomonlashishi mumkin. Isitma boshlanganidan keyin 24 soat ichida yordam soʻrash hayotni saqlab qolishi mumkin."
       },

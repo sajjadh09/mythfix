@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Quyidagi hollarda shifokor, hamshira yoki dietolog bilan gaplashing:",
+        "intro": "Agar quyidagilar boʻlsa, shifokor, hamshira yoki dietolog bilan gaplashing:",
         "signs": [
           "Qandli diabet, yuqori qon bosimi, buyrak kasalligi yoki oziq-ovqat allergiyasi kabi kasalligingiz boʻlsa va sizga mos ovqatlanish maslahati kerak boʻlsa",
           "Muntazam ovqatlansangiz ham haftalab charchoq, bosh aylanishi yoki holsizlik his qilsangiz",
           "Bola gʻayrioddiy sekin oʻsayotgandek tuyulsa yoki ovqatga qiziqishi yoʻqolsa",
           "Muayyan ovqatlardan keyin qorin ogʻrigʻi, qusish yoki ich ketishi boʻlsa"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Ovqatdan keyin tez orada tomoq yoki til shishishi, nafas olish yoki yutish qiyinligi (kuchli allergik reaksiya)"
+        ],
+        "urgentSources": [
+          {
+            "label": "NHS: Anafilaksiya (ingliz tilida)",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
         ]
       },
       "sources": [
@@ -145,13 +155,23 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Quyidagilarni sezsangiz, koʻrikdan oʻtish uchun klinikaga boring:",
+        "intro": "Agar quyidagilarni sezsangiz, tekshiruv uchun klinikaga boring:",
         "signs": [
           "Dam olgandan keyin ham oʻtmaydigan doimiy charchoq yoki holsizlik",
           "Bosh aylanishi, tez-tez bosh ogʻrigʻi yoki turganda hushdan ketay deyish",
           "Kundalik ishlarda hansirash",
-          "Teri, lablar, milklar yoki pastki qovoqlar ichining juda oqarishi",
-          "Yurakning tez yoki qattiq urishi yoki koʻkrak ogʻrigʻi (zudlik bilan yordam soʻrang)"
+          "Teri, lablar, milklar yoki pastki qovoqlar ichining juda oqarishi"
+        ],
+        "urgentHeading": "Agar quyidagilarni koʻrsangiz, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Yurakning tez yoki kuchli urishi, yoki koʻkrakdagi ogʻriq",
+          "Dam olayotganda ham tez nafas olish"
+        ],
+        "urgentSources": [
+          {
+            "label": "JSST: Kamqonlik",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+          }
         ]
       },
       "sources": [

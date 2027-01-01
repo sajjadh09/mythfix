@@ -70,8 +70,10 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Homiladorlik paytida yoki tugʻruqdan keyin quyidagilar boʻlsa, darhol klinika yoki kasalxonaga boring:",
-        "signs": [
+        "intro": "Homiladorlik davridagi barcha tekshiruvlarga boring va iloji boricha erta boshlang.",
+        "signs": [],
+        "urgentHeading": "Homiladorlik paytida yoki tugʻruqdan keyin quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Qindan har qanday qon ketishi yoki suyuqlik oqishi",
           "Oʻtib ketmaydigan kuchli bosh ogʻrigʻi, koʻrishning xiralashishi yoki koʻz oldida dogʻlar",
           "Yuz yoki qoʻllarning toʻsatdan shishishi",
@@ -159,11 +161,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Chaqaloq yoki kichik bolada quyidagilar boʻlsa, darhol tibbiyot xodimiga olib boring:",
+        "intro": "Agar chaqaloq yoki kichik bolada quyidagilar boʻlsa, uni tez orada tibbiyot xodimiga olib boring:",
         "signs": [
+          "Isitmasi bor"
+        ],
+        "urgentHeading": "Agar bolada quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
           "Emish uchun uygʻona olmaydigan darajada uyquchan yoki holsiz boʻlsa yoki ichishdan bosh tortsa",
           "Yegan yoki ichgan hamma narsasini qusib tashlasa",
-          "Isitmasi boʻlsa (ayniqsa 3 oylikdan kichik chaqaloqdagi har qanday isitma)",
+          "3 oylikdan kichik chaqaloqda har qanday isitma",
           "Tez yoki qiyin nafas olsa yoki nafas olganda koʻkragi ichiga tortilsa",
           "Taglik juda kam hoʻllansa yoki suvsizlanish belgilari boʻlsa",
           "Tutqanoq boʻlsa"
