@@ -18,17 +18,17 @@
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa onígbáméjì",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
         },
         {
           "label": "WHO: Àlàyé nípa omi mímu",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],
@@ -54,12 +54,12 @@
       "factSources": [
         {
           "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         },
         {
           "label": "WHO: Àlàyé nípa ààbò oúnjẹ",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
@@ -79,12 +79,12 @@
       "factSources": [
         {
           "label": "WHO: Ìbéèrè àti ìdáhùn nípa oúnjẹ àti COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
         },
         {
           "label": "WHO: #HealthyAtHome – Oúnjẹ aṣaralóore",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
         }
       ],
@@ -109,7 +109,7 @@
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa jẹjẹrẹ",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
         }
       ],
@@ -134,29 +134,29 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Igbo",
-          "refersTo": "bitter leaf"
+          "language": "Ìgbò",
+          "refersTo": "ewúro (bitter leaf)"
         },
         {
           "name": "Ewuro",
-          "language": "Yoruba",
-          "refersTo": "bitter leaf"
+          "language": "Yorùbá",
+          "refersTo": "ewúro (bitter leaf)"
         },
         {
           "name": "Utazi",
-          "language": "Igbo",
+          "language": "Ìgbò",
           "refersTo": "Gongronema latifolium"
         },
         {
           "name": "Arokeke",
-          "language": "Yoruba",
+          "language": "Yorùbá",
           "refersTo": "Gongronema latifolium"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa àtọ̀gbẹ",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
         }
       ],
@@ -181,7 +181,7 @@
       "factSources": [
         {
           "label": "NHS: Májèlé",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Ilẹ̀ Gẹ̀ẹ́sì)",
           "url": "https://www.nhs.uk/conditions/poisoning/"
         }
       ],

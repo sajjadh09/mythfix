@@ -1,8 +1,7 @@
 {
-  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Yoruba (yo) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
-  "title": "Mental Health",
-  "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
+  "title": "Ìlera ọpọlọ",
+  "description": "Ìtọ́sọ́nà onífẹ̀ẹ́, tó dá lórí ìmọ̀ sáyẹ́ǹsì, láti lóye ìmọ̀lára, ìdààmú, àti ọpọlọ — láìsí ìtìjú, pẹ̀lú ọ̀nà tó ṣe kedere sí ìrànlọ́wọ́.",
   "icon": "brain",
   "colorTheme": "amber",
   "order": 3,
@@ -250,95 +249,95 @@
     },
     {
       "slug": "handling-stress-and-worry",
-      "title": "Stress, Worry and Low Mood",
-      "summary": "Plain-language guide to everyday stress, anxiety, and depression — simple daily steps that help and when to talk to a professional.",
+      "title": "Ìdààmú, àníyàn àti ìbànújẹ́",
+      "summary": "Ìtọ́sọ́nà ní ọ̀rọ̀ tó rọrùn nípa ìdààmú ojoojúmọ́, àníyàn, àti ìsoríkọ́ (depression) — àwọn ìgbésẹ̀ ojoojúmọ́ kéékèèké tó ń ṣèrànwọ́, àti ìgbà tí o yẹ kí o bá akọ́ṣẹ́mọṣẹ́ sọ̀rọ̀.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Feeling stressed, worried, or sad sometimes is a normal part of life. Your mind and body react to pressure, loss, money worries, illness, or big changes.",
-        "When heavy worry lasts for weeks and interrupts your daily life, it may be an anxiety disorder. When deep sadness, emptiness, or loss of interest in things you once loved lasts for most of the day for at least two weeks, it may be depression.",
-        "Both anxiety and depression are common, real health conditions — not signs of weakness. Talking with someone you trust and getting care from a health worker can make a real difference."
+        "Kí ìdààmú, àníyàn, tàbí ìbànújẹ́ máa ṣe ọ́ nígbà míì jẹ́ apá kan ìgbésí ayé. Ọkàn àti ara rẹ máa ń fèsì sí ìfúnpá, àdánù, ìṣòro owó, àìsàn, tàbí àyípadà ńlá.",
+        "Tí àníyàn tó wúwo bá pẹ́ fún ọ̀pọ̀ ọ̀sẹ̀, tí ó sì ń dí ìgbésí ayé ojoojúmọ́ rẹ lọ́wọ́, ó lè jẹ́ àìsàn àníyàn (anxiety disorder). Tí ìbànújẹ́ jíjinlẹ̀, òfìfo ọkàn, tàbí àìnífẹ̀ẹ́ sí ohun tí o fẹ́ràn tẹ́lẹ̀ bá gba ọ̀pọ̀ jù lọ ọjọ́ fún ó kéré tán ọ̀sẹ̀ méjì, ó lè jẹ́ ìsoríkọ́ (depression).",
+        "Àníyàn àti ìsoríkọ́ jẹ́ àìsàn gidi tó wọ́pọ̀ — kì í ṣe àmì ìwà ọ̀lẹ tàbí àìlágbára. Bíbá ẹni tí o gbẹ́kẹ̀lé sọ̀rọ̀ àti gbígba ìtọ́jú lọ́wọ́ òṣìṣẹ́ ìlera lè mú àyípadà gidi wá."
       ],
       "keyTips": [
         {
-          "text": "Keep talking to people you trust — staying connected with friends, family, or community members protects your mental wellbeing.",
+          "text": "Máa bá àwọn tí o gbẹ́kẹ̀lé sọ̀rọ̀ — wíwà ní ìbáṣepọ̀ pẹ̀lú ọ̀rẹ́, ẹbí, tàbí àwọn ará àdúgbò ń dáàbò bo àlàáfíà ọkàn rẹ.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Ìsoríkọ́ (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Try gentle daily movement like walking, stretching, or dancing to release built-up tension and lift your mood.",
+          "text": "Gbìyànjú eré ìdárayá jẹ́ẹ́jẹ́ẹ́ ojoojúmọ́ bíi rírìn, nínà ara, tàbí jíjó láti tú ìfúnpá tó ti kó jọ sílẹ̀ kí inú rẹ lè dùn sí i.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "WHO: Àwọn àìsàn àníyàn",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
-          "text": "Stick to regular sleep and rest routines as much as you can, because tired brains find worry harder to manage.",
+          "text": "Máa tẹ̀lé ètò oorun àti ìsinmi déédéé bí o ti lè ṣe tó, nítorí ọpọlọ tó ti rẹ̀ kì í rọrùn láti kápá àníyàn.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Ìsoríkọ́ (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Limit alcohol and avoid using unprescribed substances to cope with stress, as they can deepen low mood and anxiety over time.",
+          "text": "Dín ọtí kù, kí o sì yẹra fún lílo oògùn tí dókítà kò kọ láti fi fara da ìdààmú, nítorí wọ́n lè mú ìbànújẹ́ àti àníyàn burú sí i bí àkókò ti ń lọ.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "WHO: Ìsoríkọ́ (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Take slow, steady breaths when worry spikes — breathing out slowly helps tell your nervous system that you are safe right now.",
+          "text": "Mí èémí jẹ́ẹ́jẹ́ẹ́, déédéé nígbà tí àníyàn bá gbéra — mímí síta jẹ́ẹ́jẹ́ẹ́ ń ran ara rẹ lọ́wọ́ láti mọ̀ pé o wà láìléwu báyìí.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "WHO: Àwọn àìsàn àníyàn",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Depression just means being lazy or ungrateful.",
-          "fact": "Depression is a recognized medical condition affecting mood, energy, sleep, and thinking. People cannot simply 'snap out of it' by trying harder.",
-          "sourceLabel": "WHO: Depression",
+          "myth": "Ìsoríkọ́ kàn túmọ̀ sí ìwà ọ̀lẹ tàbí àìmoore.",
+          "fact": "Ìsoríkọ́ jẹ́ àìsàn tí ìṣègùn mọ̀, tó ń kan ìṣesí, agbára, oorun, àti èrò. Ènìyàn kò lè kàn 'jáde nínú rẹ̀' nípa sísapá jù.",
+          "sourceLabel": "WHO: Ìsoríkọ́ (Depression)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "myth": "Talking about mental health makes feelings worse.",
-          "fact": "Speaking safely with a trusted person or trained professional reduces isolation and is often the first step toward feeling better.",
-          "sourceLabel": "WHO: Mental disorders",
+          "myth": "Sísọ̀rọ̀ nípa ìlera ọpọlọ ń mú kí ìmọ̀lára burú sí i.",
+          "fact": "Bíbá ẹni tí o gbẹ́kẹ̀lé tàbí akọ́ṣẹ́mọṣẹ́ tó kọ́ṣẹ́ sọ̀rọ̀ láìléwu ń dín ìdánìkanwà kù, ó sì sábà máa ń jẹ́ ìgbésẹ̀ àkọ́kọ́ sí ara yíyá.",
+          "sourceLabel": "WHO: Àwọn àìsàn ọpọlọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         },
         {
-          "myth": "Only adults face anxiety or depression.",
-          "fact": "Children, teenagers, and adults can all experience mental health struggles, and early care helps young people thrive.",
-          "sourceLabel": "WHO: Mental health",
+          "myth": "Àwọn àgbàlagbà nìkan ló máa ń ní àníyàn tàbí ìsoríkọ́.",
+          "fact": "Ọmọdé, ọ̀dọ́, àti àgbàlagbà ló lè ní ìṣòro ìlera ọpọlọ, ìtọ́jú ní kùtùkùtù sì ń ran àwọn ọ̀dọ́ lọ́wọ́ láti gbèrú.",
+          "sourceLabel": "WHO: Ìlera ọpọlọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Reach out to a doctor, clinic, or counsellor if:",
+        "intro": "Kàn sí dókítà, ilé ìwòsàn, tàbí olùdámọ̀ràn tí:",
         "signs": [
-          "Low mood, hopelessness, or heavy worry lasts more than two weeks",
-          "You lose interest in daily routines, school, work, or activities you used to enjoy",
-          "You have frequent racing heartbeat, panic feelings, or constant restlessness",
-          "Sleep is badly disrupted or you feel exhausted almost every day",
-          "You have any thoughts of self-harm or feel you cannot keep yourself safe"
+          "Ìbànújẹ́, àìnírètí, tàbí àníyàn tó wúwo bá pẹ́ ju ọ̀sẹ̀ méjì lọ",
+          "O kò nífẹ̀ẹ́ sí iṣẹ́ ojoojúmọ́, iléèwé, iṣẹ́, tàbí ohun tí o máa ń gbádùn tẹ́lẹ̀ mọ́",
+          "Ọkàn rẹ máa ń lù kíkankíkan lemọ́lemọ́, ìbẹ̀rù òjijì máa ń dé bá ọ, tàbí ara rẹ kì í balẹ̀ rárá",
+          "Oorun rẹ ti dàrú gan-an tàbí ó ń rẹ̀ ọ́ tẹnutẹnu fẹ́rẹ̀ẹ́ lójoojúmọ́",
+          "O ní èrò èyíkéyìí láti ṣe ara rẹ léṣe tàbí o rò pé o kò lè dáàbò bo ara rẹ"
         ],
-        "urgentNote": "If you are in immediate danger or thinking about hurting yourself, tell someone near you and contact local emergency services right away."
+        "urgentNote": "Tí o bá wà nínú ewu lọ́wọ́lọ́wọ́ tàbí tí o bá ń ronú láti ṣe ara rẹ léṣe, sọ fún ẹni tó wà nítòsí rẹ, kí o sì kàn sí iṣẹ́ pàjáwìrì àdúgbò rẹ lẹ́sẹ̀kẹsẹ̀."
       },
       "sources": [
         {
           "id": "who-depression",
-          "label": "Depressive disorder (depression) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ìsoríkọ́ (depression)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
           "id": "who-anxiety",
-          "label": "Anxiety disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa àwọn àìsàn àníyàn",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
           "id": "who-mental-disorders",
-          "label": "Mental disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa àwọn àìsàn ọpọlọ",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         }
       ]

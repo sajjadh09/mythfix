@@ -1,165 +1,164 @@
 {
-  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
   "slug": "nutrition",
-  "title": "Nutrition",
-  "description": "Clear, practical facts about nourishing foods, vitamins, and minerals — backed by public health guidance.",
+  "title": "Oúnjẹ aṣaralóore",
+  "description": "Òtítọ́ tó ṣe kedere, tó wúlò nípa oúnjẹ aṣaralóore, fítámìn, àti èròjà ara — tí ìtọ́sọ́nà ìlera gbogbogbòò tì lẹ́yìn.",
   "icon": "apple",
   "colorTheme": "sage",
   "order": 2,
   "topics": [
     {
       "slug": "everyday-balanced-meals",
-      "title": "Everyday Balanced Meals",
-      "summary": "Simple building blocks for everyday meals using fruits, vegetables, beans, whole grains, and safe fats.",
+      "title": "Oúnjẹ oníwọ̀ntúnwọ̀nsì ojoojúmọ́",
+      "summary": "Ìpìlẹ̀ tó rọrùn fún oúnjẹ ojoojúmọ́ pẹ̀lú èso, ẹ̀fọ́, ẹ̀wà, ọkà tí a kò fọ́, àti òróró tó dára.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Good nutrition does not require expensive imported foods or complicated rules. A nourishing way of eating simply means enjoying a variety of everyday foods that give your body energy, strength, and protection against illness.",
-        "Local fruits, leafy greens, vegetables, beans, lentils, nuts, eggs, fish, and whole grains all work together to keep your heart, brain, muscles, and immune system working well.",
-        "Eating fewer heavily packaged foods high in salt and added sugar — and choosing clean water as your main drink — helps protect long-term health at every stage of life."
+        "Oúnjẹ aṣaralóore kò nílò oúnjẹ olówó ńlá láti òkèèrè tàbí òfin tó díjú. Jíjẹun lọ́nà aṣaralóore kàn túmọ̀ sí gbígbádùn oríṣiríṣi oúnjẹ ojoojúmọ́ tó ń fún ara rẹ ní agbára, okun, àti ààbò lọ́wọ́ àìsàn.",
+        "Èso ìbílẹ̀, ẹ̀fọ́ eléwé, àwọn ẹ̀fọ́ mìíràn, ẹ̀wà, lẹ́ǹtìlì, èso onípòròpórò, ẹyin, ẹja, àti ọkà tí a kò fọ́ ń ṣiṣẹ́ pọ̀ láti jẹ́ kí ọkàn, ọpọlọ, iṣan, àti agbára ìdènà àìsàn ara rẹ ṣiṣẹ́ dáadáa.",
+        "Jíjẹ oúnjẹ inú páálí tí iyọ̀ àti ṣúgà tí a fi kún un pọ̀ nínú rẹ̀ díẹ̀ — àti yíyan omi mímọ́ gẹ́gẹ́ bí ohun mímu pàtàkì — ń dáàbò bo ìlera fún ìgbà pípẹ́ ní gbogbo ìpele ayé."
       ],
       "keyTips": [
         {
-          "text": "Include a colourful mix of fruits and vegetables in your meals throughout the week, whether fresh, cooked, or locally grown.",
+          "text": "Fi oríṣiríṣi èso àti ẹ̀fọ́ aláwọ̀ mèremère kún oúnjẹ rẹ jálẹ̀ ọ̀sẹ̀, yálà tútù, sísè, tàbí èyí tí a gbìn ládùúgbò.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Add beans, lentils, peas, nuts, and whole grains like millet, oats, brown rice, or maize for steady energy and fibre.",
+          "text": "Fi ẹ̀wà, lẹ́ǹtìlì, ẹ̀wà pupa kékeré, èso onípòròpórò, àti ọkà tí a kò fọ́ bíi ọkà bàbà, ọ̀ọ̀tì (oats), ìrẹsì pupa, tàbí àgbàdo kún un fún agbára tó dúró àti okun oúnjẹ (fibre).",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Season meals with herbs, garlic, ginger, or spices so you can enjoy rich flavour while using less added salt and salty seasoning cubes.",
+          "text": "Fi ewé olóòórùn, aáyù, ataare, tàbí èròjà amóúnjẹdùn se oúnjẹ, kí o lè gbádùn adùn tó dára nígbà tí o ń lo iyọ̀ àti mágì díẹ̀.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Drink safe, clean water more often than sweet fizzy drinks, packaged juices, or sweetened teas.",
+          "text": "Máa mu omi mímọ́ tó láàbò ju ohun mímu onígáàsì aládùn, oje inú páálí, tàbí tíì aládùn lọ.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Cook with small amounts of unsaturated plant oils (such as groundnut, sunflower, olive, or soybean oil) rather than hard fats high in trans fats.",
+          "text": "Fi òróró ewébẹ̀ díẹ̀ (bíi òróró ẹ̀pà, òróró sunflower, òróró olifi, tàbí òróró sóyà) se oúnjẹ dípò ọ̀rá líle tí trans fat pọ̀ nínú rẹ̀.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Healthy food is always expensive and only found in supermarkets.",
-          "fact": "Everyday local staples like beans, leafy greens, seasonal fruits, groundnuts, sweet potatoes, and eggs are often affordable and packed with nutrients.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Oúnjẹ tó dára fún ìlera máa ń wọ́n nígbà gbogbo, ilé ìtajà ńlá nìkan ni a sì ti ń rí i.",
+          "fact": "Oúnjẹ ìbílẹ̀ ojoojúmọ́ bíi ẹ̀wà, ẹ̀fọ́ eléwé, èso àsìkò, ẹ̀pà, ọ̀dùnkún, àti ẹyin sábà máa ń jẹ́ olówó pọ́ọ́kú, wọ́n sì kún fún èròjà aṣaralóore.",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Packaged fruit juices are just as healthy as whole fruit.",
-          "fact": "Whole fruit contains fibre and natural nutrients that help your body use its sugar slowly. Packaged drinks often contain lots of added sugar with little fibre.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Oje èso inú páálí dára fún ìlera bí èso odindi.",
+          "fact": "Èso odindi ní okun oúnjẹ (fibre) àti èròjà àdánidá tó ń ran ara lọ́wọ́ láti lo ṣúgà rẹ̀ jẹ́ẹ́jẹ́ẹ́. Ohun mímu inú páálí sábà máa ń ní ṣúgà púpọ̀ tí a fi kún un, pẹ̀lú okun oúnjẹ díẹ̀.",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Sea salt or pink salt is completely harmless compared to regular salt.",
-          "fact": "All types of salt contain sodium. Eating too much sodium from any type of salt can raise blood pressure over time.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Iyọ̀ òkun tàbí iyọ̀ aláwọ̀ pínkì kò léwu rárá ní ìfiwéra pẹ̀lú iyọ̀ lásán.",
+          "fact": "Gbogbo oríṣi iyọ̀ ló ní sódíọ̀mù. Jíjẹ sódíọ̀mù jù láti inú oríṣi iyọ̀ èyíkéyìí lè gbé ẹ̀jẹ̀ ríru sókè bí àkókò ti ń lọ.",
+          "sourceLabel": "WHO: Oúnjẹ tó dára fún ìlera",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "intro": "Bá dókítà, nọ́ọ̀sì, tàbí onímọ̀ oúnjẹ tó forúkọ sílẹ̀ sọ̀rọ̀ tí:",
         "signs": [
-          "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
-          "You feel tired, dizzy, or weak for weeks even when eating regularly",
-          "A child seems unusually slow to grow or loses interest in eating",
-          "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+          "O ní àìsàn bíi àtọ̀gbẹ, ẹ̀jẹ̀ ríru, àìsàn kíndìnrín, tàbí oúnjẹ tí kò bá ara rẹ mu (allergy), tí o sì nílò ìmọ̀ràn oúnjẹ tó bá ọ mu",
+          "Ó ń rẹ̀ ọ́, òòyì ń kọ́ ọ, tàbí o kò lágbára fún ọ̀pọ̀ ọ̀sẹ̀ bí o tilẹ̀ ń jẹun déédéé",
+          "Ọmọ kò dàgbà tó bí ó ti yẹ tàbí kò nífẹ̀ẹ́ sí oúnjẹ mọ́",
+          "Inú ń ro ọ́, o ń bì, tàbí o ń ya ìgbẹ́ gbuuru lẹ́yìn jíjẹ àwọn oúnjẹ kan"
         ]
       },
       "sources": [
         {
           "id": "who-diet",
-          "label": "Healthy diet fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa oúnjẹ tó dára fún ìlera",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ]
     },
     {
       "slug": "understanding-iron-and-anaemia",
-      "title": "Iron and Anaemia",
-      "summary": "Why your body needs iron to carry oxygen, common signs of low iron, and simple foods that help your body absorb it.",
+      "title": "Iron àti àìtó ẹ̀jẹ̀",
+      "summary": "Ìdí tí ara rẹ fi nílò iron láti gbé afẹ́fẹ́ ọ́síjìn, àwọn àmì tó wọ́pọ̀ pé iron kò tó, àti oúnjẹ tó rọrùn tó ń ran ara lọ́wọ́ láti gbà á.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Iron is a mineral your body uses to make red blood cells. Those blood cells carry oxygen from your lungs to every part of your body, giving you energy to think, learn, work, and play.",
-        "When your body does not have enough healthy red blood cells or haemoglobin, it is called anaemia. Anaemia is very common, especially among young children, teenage girls, and pregnant women.",
-        "People with anaemia may feel unusually tired, weak, dizzy, or short of breath easily. Because many things can cause anaemia — including low iron, infections, or malaria — a simple blood test at a clinic is the best way to know for sure."
+        "Iron jẹ́ èròjà tí ara rẹ ń lò láti ṣe sẹ́ẹ̀lì ẹ̀jẹ̀ pupa. Àwọn sẹ́ẹ̀lì ẹ̀jẹ̀ yìí ń gbé ọ́síjìn láti ẹ̀dọ̀fóró rẹ lọ sí gbogbo apá ara rẹ, wọ́n sì ń fún ọ ní agbára láti ronú, kẹ́kọ̀ọ́, ṣiṣẹ́, àti ṣeré.",
+        "Nígbà tí sẹ́ẹ̀lì ẹ̀jẹ̀ pupa tó dára tàbí hemoglobin kò bá tó nínú ara rẹ, a ń pè é ní àìtó ẹ̀jẹ̀ (anaemia). Àìtó ẹ̀jẹ̀ wọ́pọ̀ gan-an, pàápàá láàárín àwọn ọmọdé, àwọn ọmọbìnrin ọ̀dọ́, àti aboyún.",
+        "Ẹni tó ní àìtó ẹ̀jẹ̀ lè máa rẹ̀ ju bí ó ti yẹ lọ, kí ó máa ṣe aláìlágbára, kí òòyì máa kọ́ ọ, tàbí kí èémí máa tètè kúrú. Nítorí pé ọ̀pọ̀ nǹkan ló lè fa àìtó ẹ̀jẹ̀ — pẹ̀lú àìtó iron, àkóràn, tàbí ibà ẹ̀fọn — àyẹ̀wò ẹ̀jẹ̀ tó rọrùn ní ilé ìwòsàn ni ọ̀nà tó dára jù láti mọ̀ dájú."
       ],
       "keyTips": [
         {
-          "text": "Eat iron-rich foods regularly, such as beans, lentils, dark leafy greens, eggs, fish, liver, or lean meat.",
+          "text": "Máa jẹ oúnjẹ tí iron pọ̀ nínú rẹ̀ déédéé, bíi ẹ̀wà, lẹ́ǹtìlì, ẹ̀fọ́ eléwé dúdú, ẹyin, ẹja, ẹ̀dọ̀, tàbí ẹran tí kò lọ́ràá.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Pair plant-based iron foods (like beans and greens) with vitamin C foods such as oranges, mangoes, tomatoes, or peppers to help your body absorb more iron.",
+          "text": "Da oúnjẹ ewébẹ̀ tó ní iron (bíi ẹ̀wà àti ẹ̀fọ́) pọ̀ mọ́ oúnjẹ tó ní fítámìn C bíi ọsàn, mángòrò, tòmátì, tàbí ata, kí ara rẹ lè gba iron púpọ̀ sí i.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "If you are pregnant or have heavy monthly periods, ask your health worker whether iron and folic acid tablets are right for you.",
+          "text": "Tí o bá lóyún tàbí tí nǹkan oṣù rẹ bá ń pọ̀ gan-an, béèrè lọ́wọ́ òṣìṣẹ́ ìlera rẹ bóyá òògùn iron àti folic acid yẹ fún ọ.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Prevent infections that can contribute to anaemia, such as malaria and intestinal worms, by using mosquito nets and practising good hygiene.",
+          "text": "Dènà àkóràn tó lè fa àìtó ẹ̀jẹ̀, bíi ibà ẹ̀fọn àti kòkòrò inú, nípa lílo àwọ̀n ẹ̀fọn àti ṣíṣe ìmọ́tótó.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Feeling exhausted all the time is just laziness or normal life.",
-          "fact": "Ongoing tiredness, dizziness, or pale inner eyelids can be signs of anaemia — a treatable medical condition that a clinic can check quickly.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Kí ó máa rẹni ní gbogbo ìgbà kàn jẹ́ ìwà ọ̀lẹ tàbí ìgbésí ayé lásán.",
+          "fact": "Àárẹ̀ tí kò lọ, òòyì, tàbí ìpénpéjú inú tó funfun lè jẹ́ àmì àìtó ẹ̀jẹ̀ — àìsàn tí a lè tọ́jú, tí ilé ìwòsàn lè ṣàyẹ̀wò kíákíá.",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Only people who eat very little can get anaemia.",
-          "fact": "Anaemia can happen even when you eat full meals if foods are low in iron, if your body has trouble absorbing it, or because of blood loss or infections like malaria.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Àwọn tó ń jẹun díẹ̀ gan-an nìkan ló lè ní àìtó ẹ̀jẹ̀.",
+          "fact": "Àìtó ẹ̀jẹ̀ lè ṣẹlẹ̀ bí o tilẹ̀ ń jẹun yó, tí iron kò bá pọ̀ nínú oúnjẹ, tí ara rẹ kò bá gbà á dáadáa, tàbí nítorí ẹ̀jẹ̀ dídà tàbí àkóràn bíi ibà ẹ̀fọn.",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Everyone should take strong iron pills without asking a doctor.",
-          "fact": "Too much iron can be harmful, especially for children or people with certain blood conditions. Always check with a health worker before taking supplements.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Gbogbo ènìyàn ló yẹ kí ó lo òògùn iron líle láì béèrè lọ́wọ́ dókítà.",
+          "fact": "Iron tó pọ̀ jù lè pani lára, pàápàá fún ọmọdé tàbí àwọn tó ní àwọn àìsàn ẹ̀jẹ̀ kan. Máa bá òṣìṣẹ́ ìlera sọ̀rọ̀ nígbà gbogbo kí o tó lo èròjà àfikún.",
+          "sourceLabel": "WHO: Àìtó ẹ̀jẹ̀ (Anaemia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic for a check-up if you notice:",
+        "intro": "Lọ sí ilé ìwòsàn fún àyẹ̀wò tí o bá rí:",
         "signs": [
-          "Constant tiredness or weakness that does not improve with rest",
-          "Dizziness, frequent headaches, or feeling faint when standing up",
-          "Shortness of breath during everyday activities",
-          "Very pale skin, lips, gums, or inside of the lower eyelids",
-          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+          "Àárẹ̀ tàbí àìlágbára tí kò lọ bí o tilẹ̀ sinmi",
+          "Òòyì, ẹ̀fọ́rí lemọ́lemọ́, tàbí bí ẹni pé o fẹ́ dákú nígbà tí o bá dìde",
+          "Èémí kíkúrú nígbà iṣẹ́ ojoojúmọ́",
+          "Awọ ara, ètè, èrìgì, tàbí inú ìpénpéjú ìsàlẹ̀ tó funfun gan-an",
+          "Ọkàn tó ń lù kíákíá tàbí kíkankíkan, tàbí àyà ríro (wá ìtọ́jú pàjáwìrì)"
         ]
       },
       "sources": [
         {
           "id": "who-anaemia",
-          "label": "Anaemia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa àìtó ẹ̀jẹ̀ (anaemia)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ]

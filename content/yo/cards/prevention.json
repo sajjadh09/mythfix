@@ -18,14 +18,14 @@
       "localNames": [
         {
           "name": "Dogonyaro",
-          "language": "popular name in Nigeria (language not stated)",
-          "refersTo": "neem"
+          "language": "orúkọ tí ó wọ́pọ̀ ní Nàìjíríà (a kò sọ èdè rẹ̀)",
+          "refersTo": "dógóyárò (neem)"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa ibà ẹ̀fọn",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -49,21 +49,21 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "Yorùbá"
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "Ìgbò"
         },
         {
           "name": "Daidoya",
-          "language": "Hausa"
+          "language": "Haúsá"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa ibà ẹ̀fọn",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -88,17 +88,17 @@
       "factSources": [
         {
           "label": "WHO: Títú àṣírí àhesọ COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
         },
         {
           "label": "NHS: Ọ̀nà tó dára jù láti fọ ọwọ́",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Ilẹ̀ Gẹ̀ẹ́sì)",
           "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
         },
         {
           "label": "WHO: Àlàyé nípa àrùn ìgbẹ́ gbuuru",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
@@ -122,12 +122,12 @@
       "factSources": [
         {
           "label": "WHO: Kí ni àjẹsára?",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
         },
         {
           "label": "WHO: Ààbò àjẹsára",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
         }
       ],
@@ -151,7 +151,7 @@
       "factSources": [
         {
           "label": "NHS: Àmì àrùn ẹ̀gbà (stroke)",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Ilẹ̀ Gẹ̀ẹ́sì)",
           "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
         }
       ],
@@ -176,26 +176,26 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "Yorùbá"
         },
         {
           "name": "Daidoya",
-          "language": "Hausa"
+          "language": "Haúsá"
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "Ìgbò"
         }
       ],
       "factSources": [
         {
           "label": "WHO: Àlàyé nípa àrùn ìgbẹ́ gbuuru",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
-          "organization": "World Health Organization",
+          "organization": "Àjọ Ìlera Àgbáyé",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],

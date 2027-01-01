@@ -1,181 +1,180 @@
 {
-  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
   "slug": "symptoms-of-disease",
-  "title": "Symptoms of Disease",
-  "description": "Learn how to recognize important body signals and red-flag warning signs so you know when home care is enough and when to get urgent help.",
+  "title": "Àmì àìsàn",
+  "description": "Kọ́ bí a ṣe ń dá àwọn àmì pàtàkì ara àti àmì ewu mọ̀, kí o lè mọ ìgbà tí ìtọ́jú nílé tó, àti ìgbà tí o nílò ìrànlọ́wọ́ pàjáwìrì.",
   "icon": "activity",
   "colorTheme": "coral",
   "order": 6,
   "topics": [
     {
       "slug": "fever-and-warning-signs",
-      "title": "Fever and Serious Warning Signs",
-      "summary": "What a fever really means, safe comfort steps at home, and the warning signs that call for urgent medical care.",
+      "title": "Ibà àti àwọn àmì ewu líle",
+      "summary": "Ohun tí ibà (ara gbígbóná) túmọ̀ sí gan-an, ìgbésẹ̀ ìtọ́jú tó láàbò nílé, àti àwọn àmì ewu tó nílò ìtọ́jú ìṣègùn pàjáwìrì.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A fever is a temporary rise in body temperature. It is not a disease by itself — it is a signal that your body's immune system is working to fight an infection.",
-        "Many mild fevers come from common viral infections and improve with rest, fluids, and simple care. Other times, a fever can be the first sign of malaria, pneumonia, typhoid, or a serious infection called sepsis.",
-        "Instead of looking only at a thermometer number, always pay close attention to how the person looks, breathes, drinks, and responds."
+        "Ibà jẹ́ ìgbóná ara tó ga sókè fún ìgbà díẹ̀. Kì í ṣe àìsàn fúnra rẹ̀ — àmì ni pé agbára ìdènà àìsàn ara rẹ ń ṣiṣẹ́ láti bá àkóràn jà.",
+        "Ọ̀pọ̀ ibà kékeré máa ń wá láti inú àkóràn fáírọ́ọ̀sì tó wọ́pọ̀, wọ́n sì máa ń lọ pẹ̀lú ìsinmi, omi mímu, àti ìtọ́jú tó rọrùn. Nígbà míì, ibà lè jẹ́ àmì àkọ́kọ́ ibà ẹ̀fọn, òtútù àyà (pneumonia), ibà jẹ̀funjẹ̀fun (typhoid), tàbí àkóràn líle tí a ń pè ní májèlé ẹ̀jẹ̀ (sepsis).",
+        "Dípò kí o wo nọ́ńbà orí ẹ̀rọ ìwọn-ooru nìkan, máa kíyè sí bí ẹni náà ṣe rí, bí ó ṣe ń mí, bí ó ṣe ń mu omi, àti bí ó ṣe ń dáhùn."
       ],
       "keyTips": [
         {
-          "text": "Offer plenty of clean fluids often, because fever makes the body lose water faster.",
+          "text": "Máa fún un ní omi mímọ́ púpọ̀ lemọ́lemọ́, nítorí ibà ń jẹ́ kí ara pàdánù omi kíákíá.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "WHO: Májèlé ẹ̀jẹ̀ (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "text": "Keep the person comfortably dressed in light clothing in a cool, airy room — do not wrap someone with a high fever in heavy blankets.",
+          "text": "Jẹ́ kí ẹni náà wọ aṣọ fúyẹ́ẹ́ tó rọrùn nínú yàrá tó tutù tí atẹ́gùn ń wọ̀ — má ṣe fi aṣọ ìbora tó wúwo bo ẹni tí ibà rẹ̀ ga.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "WHO: Òtútù àyà (Pneumonia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Check breathing in children with fever and cough — fast breathing or the lower chest pulling in when they breathe in is a warning sign of pneumonia.",
+          "text": "Ṣàyẹ̀wò bí àwọn ọmọdé tó ní ibà àti ikọ́ ṣe ń mí — mímí kíákíá tàbí kí ìsàlẹ̀ àyà máa wọnú nígbà tí wọ́n bá ń mí sínú jẹ́ àmì ewu òtútù àyà (pneumonia).",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "WHO: Òtútù àyà (Pneumonia)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Watch for signs of sepsis — a life-threatening emergency where the body reacts dangerously to infection, causing confusion, fast breathing, or clammy skin.",
+          "text": "Ṣọ́ àwọn àmì májèlé ẹ̀jẹ̀ (sepsis) — pàjáwìrì tó ń fi ẹ̀mí wewu, níbi tí ara ti ń fèsì lọ́nà eléwu sí àkóràn, tó ń fa ìdàrúdàpọ̀ ọkàn, mímí kíákíá, tàbí awọ ara tó tutù tó sì lẹ̀ mọ́ra.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "WHO: Májèlé ẹ̀jẹ̀ (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "A fever should be 'sweated out' under thick blankets.",
-          "fact": "Heavy blankets trap heat and can make someone feel much worse or dehydrated. Light clothes and clean fluids help the body stay safer and more comfortable.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Ó yẹ kí a 'fi òógùn lé' ibà jáde lábẹ́ aṣọ ìbora tó nípọn.",
+          "fact": "Aṣọ ìbora tó wúwo ń há ooru mọ́lé, ó sì lè mú kí ara ẹni burú sí i tàbí kí omi gbẹ nínú ara. Aṣọ fúyẹ́ẹ́ àti omi mímọ́ ń ran ara lọ́wọ́ láti wà láìléwu àti ní ìtura.",
+          "sourceLabel": "WHO: Májèlé ẹ̀jẹ̀ (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "myth": "A fever always means you must start antibiotics right away.",
-          "fact": "Many fevers are caused by viruses or malaria, where antibiotics do not work. A health worker should find the cause first.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "Ibà máa ń túmọ̀ sí pé o gbọ́dọ̀ bẹ̀rẹ̀ antibiotics lẹ́sẹ̀kẹsẹ̀ nígbà gbogbo.",
+          "fact": "Fáírọ́ọ̀sì tàbí ibà ẹ̀fọn ló ń fa ọ̀pọ̀ ibà, níbi tí antibiotics kò ti ń ṣiṣẹ́. Òṣìṣẹ́ ìlera gbọ́dọ̀ kọ́kọ́ wá ohun tó fà á.",
+          "sourceLabel": "WHO: Bí kòkòrò àìsàn ṣe ń kọjú ìjà sí oògùn",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "If the temperature drops briefly, the serious illness is gone.",
-          "fact": "Fever medicine can lower temperature temporarily without curing the underlying illness. Always watch breathing, alertness, and drinking.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Tí ooru ara bá lọ sílẹ̀ fún ìgbà díẹ̀, àìsàn líle náà ti lọ.",
+          "fact": "Oògùn ibà lè dín ooru ara kù fún ìgbà díẹ̀ láì wo àìsàn tó wà nísàlẹ̀ sàn. Máa ṣọ́ bí ẹni náà ṣe ń mí, bí ó ṣe wà lójúfò, àti bí ó ṣe ń mu omi.",
+          "sourceLabel": "WHO: Májèlé ẹ̀jẹ̀ (Sepsis)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "intro": "Wá ìtọ́jú ìṣègùn pàjáwìrì lẹ́sẹ̀kẹsẹ̀ tí ibà bá wá pẹ̀lú èyíkéyìí nínú àwọn àmì wọ̀nyí:",
         "signs": [
-          "Any fever in a newborn baby under 3 months old",
-          "Fast breathing, difficulty breathing, or lower chest pulling in",
-          "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
-          "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
-          "Seizures (fits), repeated vomiting, or inability to drink fluids",
-          "A fever lasting more than 3 days without a clear, mild cause"
+          "Ibà èyíkéyìí lára ọmọ tuntun tí kò tíì pé oṣù 3",
+          "Mímí kíákíá, ìṣòro mímí, tàbí kí ìsàlẹ̀ àyà máa wọnú",
+          "Ìdàrúdàpọ̀ ọkàn, ọ̀rọ̀ tí kò yọ dáadáa, ẹ̀fọ́rí líle, ọrùn líle, tàbí ìṣòro láti jí",
+          "Awọ ara tó funfun, tó ní àmì-àmì, tàbí èérú ara tí kò pòórá nígbà tí a bá tẹ̀ ẹ́",
+          "Gìrì, ẹ̀bi lemọ́lemọ́, tàbí àìlè mu omi",
+          "Ibà tó pẹ́ ju ọjọ́ 3 lọ láìsí ìdí kékeré tó ṣe kedere"
         ],
-        "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
+        "urgentNote": "Gbẹ́kẹ̀lé ọkàn rẹ — tí ẹnìkan bá dà bí ẹni tí ara rẹ̀ kò yá rárá, má ṣe dúró kí o tó wá ìtọ́jú."
       },
       "sources": [
         {
           "id": "who-sepsis",
-          "label": "Sepsis fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa májèlé ẹ̀jẹ̀ (sepsis)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
           "id": "who-pneumonia",
-          "label": "Pneumonia in children fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa òtútù àyà (pneumonia) lára ọmọdé",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa bí kòkòrò àìsàn ṣe ń kọjú ìjà sí oògùn",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "diarrhoea-and-dehydration",
-      "title": "Diarrhoea and Dehydration",
-      "summary": "Why replacing lost water and salts saves lives during diarrhoea, and how to spot dehydration early in children and adults.",
+      "title": "Ìgbẹ́ gbuuru àti gbígbẹ omi ara",
+      "summary": "Ìdí tí rírọ́pò omi àti iyọ̀ tí ara pàdánù fi ń gba ẹ̀mí là nígbà ìgbẹ́ gbuuru, àti bí a ṣe lè tètè rí i pé omi ń gbẹ nínú ara ọmọdé àti àgbàlagbà.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Diarrhoea means passing loose or watery stools three or more times in a day. It is usually caused by an infection spread through unsafe drinking water, contaminated food, or poor hand hygiene.",
-        "The biggest danger of diarrhoea is dehydration — losing too much water and essential salts from the body. Young children and older adults can become dehydrated very quickly.",
-        "Most cases can be treated safely and effectively with oral rehydration salts (ORS) mixed in clean water, plus regular feeding and zinc supplements for children when advised by a health worker."
+        "Ìgbẹ́ gbuuru túmọ̀ sí yíyà ìgbẹ́ rírọ̀ tàbí olómi ní ẹ̀ẹ̀mẹta tàbí jù bẹ́ẹ̀ lọ lójúmọ́. Àkóràn tó ń tàn nípasẹ̀ omi mímu tí kò láàbò, oúnjẹ tó ti bàjẹ́, tàbí àìfọwọ́ dáadáa ló sábà máa ń fà á.",
+        "Ewu tó tóbi jù nínú ìgbẹ́ gbuuru ni gbígbẹ omi ara — kí ara pàdánù omi àti iyọ̀ pàtàkì jù. Omi lè gbẹ nínú ara ọmọdé àti àgbàlagbà kíákíá gan-an.",
+        "A lè tọ́jú ọ̀pọ̀ rẹ̀ láìléwu, lọ́nà tó múná dóko pẹ̀lú iyọ̀ ìdápadà omi ara (ORS) tí a pò mọ́ omi mímọ́, pẹ̀lú oúnjẹ déédéé àti èròjà zinc fún ọmọdé tí òṣìṣẹ́ ìlera bá gbà ní ìmọ̀ràn."
       ],
       "keyTips": [
         {
-          "text": "Give oral rehydration salts (ORS) mixed with safe, clean water after every loose stool to replace lost water and salts.",
+          "text": "Fún un ní iyọ̀ ìdápadà omi ara (ORS) tí a pò mọ́ omi mímọ́ tó láàbò lẹ́yìn ìgbẹ́ rírọ̀ kọ̀ọ̀kan, láti rọ́pò omi àti iyọ̀ tí ara pàdánù.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Keep breastfeeding babies and keep offering regular nourishing food to older children and adults during recovery.",
+          "text": "Máa fún ọmọ ọwọ́ lọ́mú nìṣó, kí o sì máa fún àwọn ọmọ tó dàgbà díẹ̀ àti àgbàlagbà ní oúnjẹ aṣaralóore déédéé nígbà tí ara bá ń yá.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Ask a clinic about zinc tablets for children with diarrhoea — zinc helps shorten the illness and keeps future episodes milder.",
+          "text": "Béèrè lọ́wọ́ ilé ìwòsàn nípa òògùn zinc fún ọmọ tó ní ìgbẹ́ gbuuru — zinc ń ràn lọ́wọ́ láti dín bí àìsàn náà ṣe pẹ́ kù, ó sì ń jẹ́ kí ti ọjọ́ iwájú fúyẹ́ẹ́.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Prevent diarrhoea with safe drinking water, handwashing with soap, clean toilets, and rotavirus vaccination for babies.",
+          "text": "Dènà ìgbẹ́ gbuuru pẹ̀lú omi mímu tó láàbò, fífọ ọwọ́ pẹ̀lú ọṣẹ, ilé ìgbọ̀nsẹ̀ tó mọ́, àti abẹ́rẹ́ àjẹsára rotavirus fún ọmọ ọwọ́.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Stop giving water and food so the diarrhoea will dry up.",
-          "fact": "Stopping fluids is dangerous and can cause deadly dehydration. Keep replacing fluids with ORS and continue gentle feeding.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Dá fífún un ní omi àti oúnjẹ dúró kí ìgbẹ́ gbuuru lè gbẹ.",
+          "fact": "Dídá omi dúró léwu, ó sì lè fa gbígbẹ omi ara tó lè pani. Máa rọ́pò omi pẹ̀lú ORS nìṣó, kí o sì máa fún un lóúnjẹ jẹ́ẹ́jẹ́ẹ́.",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Sweet fizzy drinks or energy drinks are just as good as ORS.",
-          "fact": "Fizzy drinks have too much sugar and the wrong balance of salts, which can actually pull more water into the gut and worsen diarrhoea.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Ohun mímu onígáàsì aládùn tàbí ohun mímu agbára (energy drinks) dára bí ORS.",
+          "fact": "Ṣúgà pọ̀ jù nínú ohun mímu onígáàsì, ìwọ̀n iyọ̀ inú rẹ̀ kò sì tọ́, èyí tó lè fa omi púpọ̀ sí i wọnú ìfun kí ó sì mú ìgbẹ́ gbuuru burú sí i.",
+          "sourceLabel": "WHO: Àìsàn ìgbẹ́ gbuuru",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Typhoid and all stomach bugs look identical and need home leftover pills.",
-          "fact": "A clinic should evaluate persistent fever with stomach illness (like typhoid) so the right tested treatment is used safely.",
-          "sourceLabel": "WHO: Typhoid",
+          "myth": "Ibà jẹ̀funjẹ̀fun (typhoid) àti gbogbo àìsàn inú jọra pátápátá, òògùn tó kù sílé ló sì yẹ wọ́n.",
+          "fact": "Ilé ìwòsàn ló yẹ kí ó ṣàyẹ̀wò ibà tí kò lọ tó wá pẹ̀lú àìsàn inú (bíi typhoid), kí a lè lo ìtọ́jú tó tọ́, tí a ti dán wò, láìléwu.",
+          "sourceLabel": "WHO: Ibà jẹ̀funjẹ̀fun (Typhoid)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "intro": "Lọ sí ilé ìwòsàn lẹ́sẹ̀kẹsẹ̀ tí àmì gbígbẹ omi ara tàbí àkóràn líle bá wà:",
         "signs": [
-          "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
-          "Little or no urine for several hours, or very dark yellow urine",
-          "Unusual sleepiness, irritability, dizziness, or confusion",
-          "Blood in the stool or a high fever alongside diarrhoea",
-          "Constant vomiting that makes it impossible to keep ORS down",
-          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+          "Ẹnu tó gbẹ gan-an, ojú tó jìn wọnú, ẹkún láìsí omijé, tàbí òùngbẹ tó pọ̀ jọjọ",
+          "Ìtọ̀ díẹ̀ tàbí kò sí ìtọ̀ rárá fún ọ̀pọ̀ wákàtí, tàbí ìtọ̀ aláwọ̀ ìyeyè tó dúdú gan-an",
+          "Oorun tó pọ̀ ju bí ó ti yẹ lọ, ìbínú kíákíá, òòyì, tàbí ìdàrúdàpọ̀ ọkàn",
+          "Ẹ̀jẹ̀ nínú ìgbẹ́ tàbí ibà gíga pẹ̀lú ìgbẹ́ gbuuru",
+          "Ẹ̀bi tí kò dáwọ́ dúró tí kò jẹ́ kí ORS dúró nínú",
+          "Ìgbẹ́ gbuuru tó pẹ́ ju ọjọ́ díẹ̀ lọ (tàbí ju ọjọ́ 1 lọ lára ọmọ ọwọ́ kékeré gan-an)"
         ]
       },
       "sources": [
         {
           "id": "who-diarrhoea",
-          "label": "Diarrhoeal disease fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa àìsàn ìgbẹ́ gbuuru",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "id": "who-typhoid",
-          "label": "Typhoid fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ibà jẹ̀funjẹ̀fun (typhoid)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ]

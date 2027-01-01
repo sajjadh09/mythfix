@@ -1,177 +1,176 @@
 {
-  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
   "slug": "hygiene",
-  "title": "Hygiene",
-  "description": "Simple everyday habits with soap, clean water, and safe kitchens that prevent hundreds of infections before they start.",
+  "title": "Ìmọ́tótó",
+  "description": "Àwọn ìṣe ojoojúmọ́ tó rọrùn pẹ̀lú ọṣẹ, omi mímọ́, àti ibi ìdáná tó mọ́ tó ń dènà ọgọ́rọ̀ọ̀rún àìsàn kí wọ́n tó bẹ̀rẹ̀.",
   "icon": "droplets",
   "colorTheme": "mint",
   "order": 7,
   "topics": [
     {
       "slug": "handwashing-and-clean-water",
-      "title": "Handwashing and Clean Water",
-      "summary": "How clean hands, safe drinking water, and good sanitation protect entire families from stomach and breathing infections.",
+      "title": "Fífọ ọwọ́ àti omi mímọ́",
+      "summary": "Bí ọwọ́ mímọ́, omi mímu tó láàbò, àti ìmọ́tótó àyíká ṣe ń dáàbò bo gbogbo ìdílé lọ́wọ́ àìsàn inú àti ti èémí.",
       "readingTimeMinutes": 3,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Many germs that cause diarrhoea, cholera, typhoid, and respiratory infections are completely invisible to the eye. They travel easily on unwashed hands, unsafe water, and dirty surfaces.",
-        "Washing your hands well with soap and clean running water breaks that chain of germs. It is one of the simplest, lowest-cost, and most effective ways to stay healthy.",
-        "Using clean, covered storage for drinking water and keeping toilets clean and separate from water sources further protects your whole neighbourhood."
+        "Ọ̀pọ̀ kòkòrò tó ń fa ìgbẹ́ gbuuru, onígbáméjì (cholera), ibà jẹ̀funjẹ̀fun (typhoid), àti àìsàn èémí kò ṣeé fi ojú rí rárá. Wọ́n máa ń rìn ní ìrọ̀rùn lórí ọwọ́ tí a kò fọ̀, omi tí kò láàbò, àti ibi tó dọ̀tí.",
+        "Fífọ ọwọ́ rẹ dáadáa pẹ̀lú ọṣẹ àti omi mímọ́ tó ń ṣàn ń já ẹ̀wọ̀n kòkòrò yẹn. Ó jẹ́ ọ̀kan lára ọ̀nà tó rọrùn jù, tí kò wọ́n, tó sì múná dóko jù láti wà ní àlàáfíà.",
+        "Títọ́jú omi mímu sínú ohun èlò tó mọ́ tí a bò, àti mímú kí ilé ìgbọ̀nsẹ̀ mọ́, kí ó sì jìnnà sí orísun omi, ń dáàbò bo gbogbo àdúgbò rẹ sí i."
       ],
       "keyTips": [
         {
-          "text": "Wash hands with soap and clean running water after using the toilet, after changing diapers, before preparing food, and before eating.",
+          "text": "Fọ ọwọ́ pẹ̀lú ọṣẹ àti omi mímọ́ tó ń ṣàn lẹ́yìn lílo ilé ìgbọ̀nsẹ̀, lẹ́yìn pípààrọ̀ ìtẹ́dìí ọmọ, kí o tó se oúnjẹ, àti kí o tó jẹun.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Omi mímu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Scrub all parts of your hands — palms, backs of hands, between fingers, and under fingernails — then rinse and dry with a clean cloth or air dry.",
+          "text": "Fọ gbogbo apá ọwọ́ rẹ — àtẹ́lẹwọ́, ẹ̀yìn ọwọ́, láàárín ìka, àti abẹ́ èékánná — lẹ́yìn náà ṣan án, kí o sì fi aṣọ mímọ́ nù ún tàbí jẹ́ kí atẹ́gùn gbẹ ẹ́.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "WHO: Ìmọ́tótó àyíká",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "text": "If you are unsure whether water is safe to drink, boil it (let it reach a rolling boil) or use an approved water filter or treatment tablets.",
+          "text": "Tí o kò bá dá ọ lójú pé omi láàbò láti mu, sè é (títí yóò fi hó dáadáa) tàbí lo ẹ̀rọ àlẹ̀mọ́ omi tí a fọwọ́ sí tàbí òògùn ìfọmọ́ omi.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Omi mímu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Store drinking water in clean, covered containers with a narrow opening or tap so hands and cups do not dip inside.",
+          "text": "Tọ́jú omi mímu sínú ohun èlò tó mọ́ tí a bò, tí ẹnu rẹ̀ kéré tàbí tí ó ní ẹ̀rọ omi (tap), kí ọwọ́ àti ife má bàa wọ inú rẹ̀.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "WHO: Omi mímu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Keep toilets clean and dispose of child waste safely into a toilet or latrine so flies and rain do not carry germs to food or water.",
+          "text": "Jẹ́ kí ilé ìgbọ̀nsẹ̀ mọ́, kí o sì da ìgbẹ́ ọmọdé sínú ilé ìgbọ̀nsẹ̀ tàbí ṣálángá láìléwu, kí eṣinṣin àti òjò má bàa gbé kòkòrò lọ sí oúnjẹ tàbí omi.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "WHO: Ìmọ́tótó àyíká",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Clear, cool water is always safe to drink.",
-          "fact": "Harmful bacteria, viruses, and parasites are invisible. Even water that looks sparkling clear can carry germs if it has not been treated or protected.",
-          "sourceLabel": "WHO: Drinking-water",
+          "myth": "Omi tó mọ́ kedere, tó tutù, máa ń láàbò láti mu nígbà gbogbo.",
+          "fact": "Bakitéríà, fáírọ́ọ̀sì, àti àwọn kòkòrò àìsàn tó léwu kò ṣeé fi ojú rí. Kódà omi tó ń dán kedere lè ní kòkòrò tí a kò bá tọ́jú rẹ̀ tàbí dáàbò bò ó.",
+          "sourceLabel": "WHO: Omi mímu",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "myth": "Rinsing hands quickly with plain water is enough if they look clean.",
-          "fact": "Plain water leaves oily dirt and many germs behind. Soap lifts germs off your skin so water can wash them away.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Fífi omi lásán ṣan ọwọ́ kíákíá tó tí ọwọ́ bá dà bí ẹni pé ó mọ́.",
+          "fact": "Omi lásán máa ń fi ìdọ̀tí olóróró àti ọ̀pọ̀ kòkòrò sílẹ̀. Ọṣẹ ló ń gbé kòkòrò kúrò lára awọ rẹ kí omi lè fọ̀ wọ́n lọ.",
+          "sourceLabel": "WHO: Ìmọ́tótó àyíká",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "myth": "Scented or very expensive soap kills far more germs than plain bar soap.",
-          "fact": "Ordinary bar or liquid soap works extremely well when you rub your hands thoroughly and rinse with clean water.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Ọṣẹ olóòórùn dídùn tàbí ọṣẹ olówó ńlá ń pa kòkòrò jù ọṣẹ lásán lọ.",
+          "fact": "Ọṣẹ lásán, ti oníkùmọ̀ tàbí olómi, ń ṣiṣẹ́ dáadáa gan-an tí o bá fọ ọwọ́ rẹ dáadáa tí o sì ṣan án pẹ̀lú omi mímọ́.",
+          "sourceLabel": "WHO: Ìmọ́tótó àyíká",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "intro": "Lọ sí ilé ìwòsàn tí ẹnikẹ́ni nínú ilé rẹ bá ní àmì àìsàn tó jẹ mọ́ omi tàbí àìmọ́tótó:",
         "signs": [
-          "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
-          "A fever that keeps rising after drinking unsafe water or eating suspicious food",
-          "Yellowing of the eyes or skin, or very dark urine",
-          "Skin sores, redness, or swelling that feels warm or gets worse"
+          "Ìgbẹ́ gbuuru olómi lemọ́lemọ́, inú rírun, tàbí ẹ̀bi lemọ́lemọ́",
+          "Ibà tó ń ga sí i lẹ́yìn mímu omi tí kò láàbò tàbí jíjẹ oúnjẹ tí a fura sí",
+          "Ojú tàbí awọ ara tó ń pọ́n, tàbí ìtọ̀ tó dúdú gan-an",
+          "Egbò ara, pípọ́n, tàbí wíwú tó gbóná tàbí tó ń burú sí i"
         ]
       },
       "sources": [
         {
           "id": "who-water",
-          "label": "Drinking-water fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa omi mímu",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "id": "who-sanitation",
-          "label": "Sanitation fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ìmọ́tótó àyíká",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ]
     },
     {
       "slug": "safe-food-handling",
-      "title": "Safe Food Handling",
-      "summary": "Five simple kitchen habits from WHO to prevent food poisoning and keep every home meal safe.",
+      "title": "Títọ́jú oúnjẹ láìléwu",
+      "summary": "Ìṣe márùn-ún tó rọrùn ní ibi ìdáná láti ọ̀dọ̀ WHO láti dènà májèlé oúnjẹ, kí gbogbo oúnjẹ ilé lè láàbò.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Unsafe food contaminated by harmful bacteria, viruses, parasites, or chemicals can cause more than 200 different illnesses — from mild stomach upset to serious infections.",
-        "Good news: almost all foodborne illnesses at home can be prevented with five simple habits recommended by the World Health Organization.",
-        "Those five keys are: keep clean, separate raw and cooked food, cook food thoroughly, keep food at safe temperatures, and use safe water and fresh raw ingredients."
+        "Oúnjẹ tí kò láàbò, tí bakitéríà, fáírọ́ọ̀sì, kòkòrò àìsàn, tàbí kẹ́míkà tó léwu ti bàjẹ́, lè fa àìsàn tó ju igba (200) lọ — láti inú ríro díẹ̀ sí àìsàn líle.",
+        "Ìròyìn ayọ̀: a lè dènà fẹ́rẹ̀ẹ́ gbogbo àìsàn tí oúnjẹ ń fà nílé pẹ̀lú ìṣe márùn-ún tó rọrùn tí Àjọ Ìlera Àgbáyé dábàá.",
+        "Àwọn kọ́kọ́rọ́ márààrún náà ni: jẹ́ kí nǹkan mọ́, ya oúnjẹ tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná, se oúnjẹ dáadáa, tọ́jú oúnjẹ ní ìwọ̀n ooru tó láàbò, kí o sì lo omi tó láàbò àti èròjà tútù tó dára."
       ],
       "keyTips": [
         {
-          "text": "Keep clean: wash your hands, knives, cutting boards, and kitchen counters well before and after touching food.",
+          "text": "Jẹ́ kí nǹkan mọ́: fọ ọwọ́ rẹ, ọ̀bẹ, pákó ìgé-nǹkan, àti orí tábìlì ìdáná dáadáa ṣáájú àti lẹ́yìn fífọwọ́ kan oúnjẹ.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Separate raw and cooked food: keep raw meat, poultry, and fish away from ready-to-eat foods like salads, bread, or fruit.",
+          "text": "Ya oúnjẹ tútù sọ́tọ̀ kúrò lára oúnjẹ jíjinná: jẹ́ kí ẹran tútù, adìẹ, àti ẹja jìnnà sí oúnjẹ tí a ti ṣetán láti jẹ bíi sàláàdì, búrẹ́dì, tàbí èso.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Cook thoroughly: make sure meats, eggs, soups, and stews are cooked all the way through and steaming hot before serving.",
+          "text": "Se oúnjẹ dáadáa: rí i dájú pé ẹran, ẹyin, ọbẹ̀, àti ọbẹ̀ ata ti jinná pátápátá, wọ́n sì gbóná tí èéfín ń jáde kí o tó gbé e kalẹ̀.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Keep food at safe temperatures: do not leave cooked food sitting out at room temperature for hours; refrigerate leftovers promptly and reheat thoroughly before eating.",
+          "text": "Tọ́jú oúnjẹ ní ìwọ̀n ooru tó láàbò: má ṣe fi oúnjẹ jíjinná sílẹ̀ síta fún ọ̀pọ̀ wákàtí; tètè fi oúnjẹ tó kù sínú fìríìjì, kí o sì tún un gbé kaná dáadáa kí o tó jẹ ẹ́.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Use safe water and raw materials: wash fruits and vegetables with clean water, choose fresh foods, and check expiry dates on packaged items.",
+          "text": "Lo omi àti èròjà tó láàbò: fi omi mímọ́ fọ èso àti ẹ̀fọ́, yan oúnjẹ tútù tó dára, kí o sì wo ọjọ́ ìparí lára àwọn ohun tí a dì sínú páálí.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If food smells and looks fine, it is always safe to eat.",
-          "fact": "Many dangerous food germs do not change the smell, taste, or look of food at all. Proper cooking and temperature storage keep food safe.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Tí oúnjẹ bá ń rùn dáadáa tí ó sì rí dáadáa, ó máa ń láàbò láti jẹ nígbà gbogbo.",
+          "fact": "Ọ̀pọ̀ kòkòrò oúnjẹ tó léwu kì í yí òórùn, adùn, tàbí ìrísí oúnjẹ padà rárá. Sísè dáadáa àti títọ́jú ní ìwọ̀n ooru tó tọ́ ló ń mú oúnjẹ láàbò.",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Washing raw chicken removes germs safely.",
-          "fact": "Splashing water actually spreads bacteria around the sink and nearby foods. Cooking chicken thoroughly is what kills the germs.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Fífọ adìẹ tútù ń mú kòkòrò kúrò láìléwu.",
+          "fact": "Omi tó ń tàsé máa ń tan bakitéríà ká sí ibi ìfọ-nǹkan àti oúnjẹ tó wà nítòsí. Sísè adìẹ dáadáa ló ń pa kòkòrò.",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Reheating spoiled leftovers kills everything dangerous.",
-          "fact": "Some bacteria leave heat-resistant toxins behind when food sits out too long. Throw out food you are unsure about.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Títún oúnjẹ tó ti bàjẹ́ gbé kaná ń pa gbogbo ohun tó léwu.",
+          "fact": "Àwọn bakitéríà kan máa ń fi májèlé tí ooru kò lè pa sílẹ̀ nígbà tí oúnjẹ bá pẹ́ síta jù. Ju oúnjẹ tí kò dá ọ lójú nù.",
+          "sourceLabel": "WHO: Ààbò oúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "intro": "Wá ìrànlọ́wọ́ ìṣègùn lẹ́yìn tí o bá fura sí májèlé oúnjẹ tí o bá rí:",
         "signs": [
-          "High fever or severe belly cramps",
-          "Bloody stools or diarrhoea that lasts more than a couple of days",
-          "Repeated vomiting so you cannot keep fluids down",
-          "Signs of dehydration (dry mouth, dizziness, very little urine)",
-          "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+          "Ibà gíga tàbí inú rírun tó le",
+          "Ìgbẹ́ ẹlẹ́jẹ̀ tàbí ìgbẹ́ gbuuru tó pẹ́ ju ọjọ́ méjì lọ",
+          "Ẹ̀bi lemọ́lemọ́ tí o kò fi lè dá omi dúró nínú",
+          "Àmì pé omi ń gbẹ nínú ara (ẹnu gbígbẹ, òòyì, ìtọ̀ tó kéré jọjọ)",
+          "Àmì àìsàn lára aboyún, ọmọdé, àgbàlagbà, tàbí ẹni tí agbára ìdènà àìsàn ara rẹ̀ kò lágbára"
         ]
       },
       "sources": [
         {
           "id": "who-food",
-          "label": "Food safety fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ààbò oúnjẹ",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ]

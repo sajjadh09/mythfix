@@ -1,186 +1,185 @@
 {
-  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
   "slug": "mothers-and-children",
-  "title": "Mothers and Children",
-  "description": "Trusted care tips for pregnancy, newborns, and growing children — written simply for parents and caregivers.",
+  "title": "Ìyá àti ọmọ",
+  "description": "Ìmọ̀ràn ìtọ́jú tí a gbẹ́kẹ̀lé fún ìgbà oyún, ọmọ tuntun, àti àwọn ọmọ tó ń dàgbà — tí a kọ lọ́nà tó rọrùn fún òbí àti olùtọ́jú.",
   "icon": "baby",
   "colorTheme": "rose",
   "order": 4,
   "topics": [
     {
       "slug": "safe-pregnancy-care",
-      "title": "Staying Well During Pregnancy",
-      "summary": "Why regular clinic visits, rest, safe birth planning, and knowing warning signs protect both mother and baby.",
+      "title": "Wíwà ní àlàáfíà nígbà oyún",
+      "summary": "Ìdí tí lílọ sí ilé ìwòsàn déédéé, ìsinmi, ètò ìbímọ láìléwu, àti mímọ àwọn àmì ewu fi ń dáàbò bo ìyá àti ọmọ.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Most pregnancies go smoothly, and regular care from a trained midwife, nurse, or doctor helps catch small problems before they become serious.",
-        "During check-ups, health workers check blood pressure, test for anaemia and infections, offer safe vaccines, and help families plan a safe delivery with skilled care.",
-        "Knowing the warning signs during pregnancy and after birth helps mothers and families get fast help when it matters most."
+        "Ọ̀pọ̀ oyún ló máa ń lọ dáadáa, ìtọ́jú déédéé láti ọ̀dọ̀ agbẹ̀bí, nọ́ọ̀sì, tàbí dókítà tó kọ́ṣẹ́ sì ń ràn lọ́wọ́ láti rí ìṣòro kékeré kí ó tó di ńlá.",
+        "Nígbà àyẹ̀wò, àwọn òṣìṣẹ́ ìlera máa ń wọn ẹ̀jẹ̀ ríru, wọ́n ń ṣàyẹ̀wò àìtó ẹ̀jẹ̀ àti àkóràn, wọ́n ń fúnni ní abẹ́rẹ́ àjẹsára tó láàbò, wọ́n sì ń ran ìdílé lọ́wọ́ láti ṣètò ìbímọ láìléwu pẹ̀lú ìtọ́jú akọ́ṣẹ́mọṣẹ́.",
+        "Mímọ àwọn àmì ewu nígbà oyún àti lẹ́yìn ìbímọ ń ran ìyá àti ìdílé lọ́wọ́ láti rí ìrànlọ́wọ́ kíákíá nígbà tó ṣe pàtàkì jù."
       ],
       "keyTips": [
         {
-          "text": "Attend all recommended antenatal check-ups, starting as early in pregnancy as you can.",
+          "text": "Lọ sí gbogbo àyẹ̀wò oyún (antenatal) tí a dábàá, kí o sì bẹ̀rẹ̀ ní kùtùkùtù bí o ti lè ṣe tó nínú oyún.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Have your blood pressure checked at every visit, because high blood pressure during pregnancy (pre-eclampsia) needs early medical care.",
+          "text": "Jẹ́ kí wọ́n wọn ẹ̀jẹ̀ ríru rẹ ní gbogbo ìgbà tí o bá lọ, nítorí ẹ̀jẹ̀ ríru nígbà oyún (pre-eclampsia) nílò ìtọ́jú ìṣègùn ní kùtùkùtù.",
           "sourceId": "who-preeclampsia",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "sourceLabel": "WHO: Pre-eclampsia (ẹ̀jẹ̀ ríru nígbà oyún)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "text": "Take only medicines, vitamins, or iron/folic acid supplements approved by your doctor or midwife.",
+          "text": "Lo oògùn, fítámìn, tàbí èròjà iron/folic acid tí dókítà tàbí agbẹ̀bí rẹ fọwọ́ sí nìkan.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Plan ahead to give birth at a clinic or with a skilled birth attendant, and arrange transport in case labour starts suddenly.",
+          "text": "Ṣètò ṣáájú láti bímọ ní ilé ìwòsàn tàbí pẹ̀lú agbẹ̀bí akọ́ṣẹ́mọṣẹ́, kí o sì ṣètò ọkọ̀ tí ọ̀nà ìbímọ bá bẹ̀rẹ̀ lójijì.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Go for postnatal check-ups after delivery as well — the weeks after birth are just as important for a mother's recovery and wellbeing.",
+          "text": "Lọ fún àyẹ̀wò lẹ́yìn ìbímọ pẹ̀lú — àwọn ọ̀sẹ̀ tó tẹ̀lé ìbímọ ṣe pàtàkì bákan náà fún ara yíyá àti àlàáfíà ìyá.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If a pregnant woman feels fine, she does not need clinic check-ups.",
-          "fact": "Serious conditions like high blood pressure or anaemia can have few early signs. Check-ups spot them early while they are easy to treat.",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "myth": "Tí ara aboyún bá yá, kò nílò àyẹ̀wò ní ilé ìwòsàn.",
+          "fact": "Àwọn àìsàn líle bíi ẹ̀jẹ̀ ríru tàbí àìtó ẹ̀jẹ̀ lè má fi àmì púpọ̀ hàn ní ìbẹ̀rẹ̀. Àyẹ̀wò ń tètè rí wọn nígbà tí ìtọ́jú wọn ṣì rọrùn.",
+          "sourceLabel": "WHO: Pre-eclampsia (ẹ̀jẹ̀ ríru nígbà oyún)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "myth": "Unproven herbal mixtures are always safe during pregnancy because they are natural.",
-          "fact": "Even natural herbs can contain strong chemicals that may harm a mother or baby. Always ask a midwife or doctor before taking anything.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Àdàlù egbòogi tí a kò tíì fi ẹ̀rí hàn máa ń láàbò nígbà oyún nígbà gbogbo nítorí pé ti àdánidá ni.",
+          "fact": "Kódà egbòogi àdánidá lè ní èròjà líle tó lè pa ìyá tàbí ọmọ lára. Máa béèrè lọ́wọ́ agbẹ̀bí tàbí dókítà nígbà gbogbo kí o tó lo ohunkóhun.",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "myth": "Once the baby is born safely, the mother no longer needs medical care.",
-          "fact": "Complications like heavy bleeding, infections, or postnatal depression can happen after delivery. Follow-up visits protect the mother's life and health.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Ní kété tí a bá ti bí ọmọ láìléwu, ìyá kò nílò ìtọ́jú ìṣègùn mọ́.",
+          "fact": "Ìṣòro bíi ẹ̀jẹ̀ dídà púpọ̀, àkóràn, tàbí ìsoríkọ́ lẹ́yìn ìbímọ lè ṣẹlẹ̀ lẹ́yìn ìbímọ. Àyẹ̀wò àtẹ̀lé ń dáàbò bo ẹ̀mí àti ìlera ìyá.",
+          "sourceLabel": "WHO: Ikú ìyá nígbà oyún àti ìbímọ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital immediately during pregnancy or after birth if there is:",
+        "intro": "Lọ sí ilé ìwòsàn lẹ́sẹ̀kẹsẹ̀ nígbà oyún tàbí lẹ́yìn ìbímọ tí:",
         "signs": [
-          "Any vaginal bleeding or leaking fluid",
-          "A severe headache that does not go away, blurred vision, or seeing spots",
-          "Sudden swelling of the face or hands",
-          "Severe belly pain or high fever",
-          "Noticeably less movement from the baby",
-          "Trouble breathing, chest pain, or seizures"
+          "Ẹ̀jẹ̀ èyíkéyìí bá ń jáde láti ojú ara tàbí omi bá ń jò",
+          "Ẹ̀fọ́rí líle tí kò lọ, ìríran tí kò ṣe kedere, tàbí rírí àmì-àmì níwájú ojú",
+          "Ojú tàbí ọwọ́ bá wú lójijì",
+          "Inú ríro líle tàbí ibà gíga",
+          "Ọmọ inú kò bá rìn tó bí ó ti máa ń rìn",
+          "Ìṣòro mímí, àyà ríro, tàbí gìrì"
         ]
       },
       "sources": [
         {
           "id": "who-maternal",
-          "label": "Maternal mortality fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ikú ìyá nígbà oyún àti ìbímọ",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
           "id": "who-preeclampsia",
-          "label": "Pre-eclampsia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa pre-eclampsia",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         }
       ]
     },
     {
       "slug": "feeding-babies-and-young-children",
-      "title": "Feeding Babies and Young Children",
-      "summary": "WHO guidance on breastfeeding in the first 6 months and adding safe, nourishing family foods as babies grow.",
+      "title": "Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
+      "summary": "Ìtọ́sọ́nà WHO nípa fífún ọmọ lọ́mú ní oṣù 6 àkọ́kọ́, àti fífi oúnjẹ ìdílé aṣaralóore tó láàbò kún un bí ọmọ ṣe ń dàgbà.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A baby's first two years are a special time of fast brain and body growth. Breast milk gives newborns all the nourishment and gentle germ protection they need in the early months.",
-        "WHO recommends starting breastfeeding within the first hour after birth and giving only breast milk (no water or other drinks) for the first 6 months of life.",
-        "At 6 months, babies are ready to keep breastfeeding while slowly trying safe, soft, nourishing foods such as mashed fruits, vegetables, beans, eggs, fish, and grains."
+        "Ọdún méjì àkọ́kọ́ ọmọ jẹ́ àkókò pàtàkì tí ọpọlọ àti ara ń dàgbà kíákíá. Wàrà ọmú ń fún ọmọ tuntun ní gbogbo oúnjẹ aṣaralóore àti ààbò jẹ́ẹ́jẹ́ẹ́ lọ́wọ́ kòkòrò tí ó nílò ní oṣù àkọ́kọ́.",
+        "WHO dábàá pé kí a bẹ̀rẹ̀ sí í fún ọmọ lọ́mú láàárín wákàtí àkọ́kọ́ lẹ́yìn ìbímọ, kí a sì fún un ní wàrà ọmú nìkan (láìsí omi tàbí ohun mímu mìíràn) fún oṣù 6 àkọ́kọ́ ayé rẹ̀.",
+        "Ní oṣù 6, ọmọ ti ṣetán láti máa mu ọmú nìṣó, kí ó sì máa tọ́ oúnjẹ rírọ̀, aṣaralóore tó láàbò wò díẹ̀díẹ̀, bíi èso àti ẹ̀fọ́ tí a gún, ẹ̀wà, ẹyin, ẹja, àti ọkà."
       ],
       "keyTips": [
         {
-          "text": "Start breastfeeding within 1 hour of birth when possible — the first thick milk (colostrum) is rich in natural protection against infection.",
+          "text": "Bẹ̀rẹ̀ sí í fún ọmọ lọ́mú láàárín wákàtí 1 lẹ́yìn ìbímọ tí ó bá ṣeé ṣe — wàrà àkọ́kọ́ tó nípọn (colostrum) kún fún ààbò àdánidá lọ́wọ́ àkóràn.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Give only breast milk for the first 6 months. Breast milk already contains all the water a healthy baby needs, even in hot weather.",
+          "text": "Fún ọmọ ní wàrà ọmú nìkan fún oṣù 6 àkọ́kọ́. Wàrà ọmú ti ní gbogbo omi tí ọmọ tí ara rẹ̀ le nílò, kódà nígbà ooru.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "At 6 months, introduce safe, soft, nourishing foods alongside continued breastfeeding.",
+          "text": "Ní oṣù 6, bẹ̀rẹ̀ oúnjẹ rírọ̀, aṣaralóore tó láàbò, pẹ̀lú fífún ọmọ lọ́mú nìṣó.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Keep spoons, bowls, hands, and food clean when preparing baby meals to help prevent diarrhoea and infections.",
+          "text": "Jẹ́ kí ṣíbí, àwo, ọwọ́, àti oúnjẹ mọ́ nígbà tí o bá ń se oúnjẹ ọmọ, láti dènà ìgbẹ́ gbuuru àti àkóràn.",
           "sourceId": "who-child-mortality",
-          "sourceLabel": "WHO: Child mortality (under 5)",
+          "sourceLabel": "WHO: Ikú ọmọdé (tí kò tíì pé ọdún 5)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         },
         {
-          "text": "Support breastfeeding mothers with rest, kindness, help at home, and good care — if breastfeeding hurts or feels hard, ask a nurse or midwife for help.",
+          "text": "Ẹ ran àwọn ìyá tó ń fún ọmọ lọ́mú lọ́wọ́ pẹ̀lú ìsinmi, inú rere, ìrànlọ́wọ́ nínú ilé, àti ìtọ́jú tó dára — tí fífún ọmọ lọ́mú bá ń dunni tàbí tó le, béèrè ìrànlọ́wọ́ lọ́wọ́ nọ́ọ̀sì tàbí agbẹ̀bí.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Newborn babies need plain water or herbal tea in hot weather.",
-          "fact": "Breast milk is mostly water and keeps babies well hydrated. Giving water or tea before 6 months can bring germs and fill a baby's small tummy instead of milk.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Ọmọ tuntun nílò omi lásán tàbí tíì egbòogi nígbà ooru.",
+          "fact": "Omi ló pọ̀ jù nínú wàrà ọmú, ó sì ń jẹ́ kí omi tó ọmọ lára. Fífún ọmọ ní omi tàbí tíì kí ó tó pé oṣù 6 lè kó kòkòrò wá, kí ó sì kún inú kékeré ọmọ dípò wàrà.",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "The yellowish first milk (colostrum) is dirty and should be thrown away.",
-          "fact": "Colostrum is safe and precious — it works like a baby's first natural shield against germs and helps the newborn's gut mature.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Wàrà àkọ́kọ́ aláwọ̀ ìyeyè (colostrum) dọ̀tí, ó sì yẹ kí a dà á nù.",
+          "fact": "Colostrum láàbò, ó sì ṣeyebíye — ó ń ṣiṣẹ́ bí apata àdánidá àkọ́kọ́ ọmọ lọ́wọ́ kòkòrò, ó sì ń ran ìfun ọmọ tuntun lọ́wọ́ láti dàgbà.",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "Babies should stop breastfeeding as soon as they start solid foods at 6 months.",
-          "fact": "WHO recommends continuing breastfeeding alongside safe family foods up to 2 years of age or beyond, if mother and child both want to.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Ọmọ gbọ́dọ̀ dáwọ́ ọmú dúró ní kété tí ó bá bẹ̀rẹ̀ oúnjẹ líle ní oṣù 6.",
+          "fact": "WHO dábàá pé kí a máa fún ọmọ lọ́mú nìṣó pẹ̀lú oúnjẹ ìdílé tó láàbò títí di ọdún 2 tàbí jù bẹ́ẹ̀ lọ, tí ìyá àti ọmọ bá fẹ́.",
+          "sourceLabel": "WHO: Fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Take a baby or young child to a health worker right away if they:",
+        "intro": "Gbé ọmọ ọwọ́ tàbí ọmọdé lọ sọ́dọ̀ òṣìṣẹ́ ìlera lẹ́sẹ̀kẹsẹ̀ tí:",
         "signs": [
-          "Are too sleepy or weak to wake up for feeds, or refuse to drink",
-          "Vomit everything they eat or drink",
-          "Have a fever (especially any fever in a newborn under 3 months old)",
-          "Have fast or difficult breathing, or their chest pulls in when breathing",
-          "Have very few wet diapers or signs of dehydration",
-          "Have a seizure (fit)"
+          "Oorun bá ń kùn ún jù tàbí ó ṣe aláìlágbára jù láti jí fún oúnjẹ, tàbí ó kọ̀ láti mu nǹkan",
+          "Ó bá ń bì gbogbo ohun tí ó jẹ tàbí mu",
+          "Ó bá ní ibà (pàápàá ibà èyíkéyìí lára ọmọ tuntun tí kò tíì pé oṣù 3)",
+          "Ó bá ń mí kíákíá tàbí ó ń mí pẹ̀lú ìṣòro, tàbí àyà rẹ̀ ń wọnú nígbà tí ó bá ń mí",
+          "Ìtẹ́dìí rẹ̀ kò bá fi bẹ́ẹ̀ tutù tàbí ó ní àmì pé omi ń gbẹ nínú ara",
+          "Gìrì bá mú un"
         ]
       },
       "sources": [
         {
           "id": "who-iycf",
-          "label": "Infant and young child feeding fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa fífún ọmọ ọwọ́ àti ọmọdé lóúnjẹ",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
           "id": "who-child-mortality",
-          "label": "Child mortality (under 5 years) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Àlàyé nípa ikú ọmọdé (tí kò tíì pé ọdún 5)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         }
       ]
