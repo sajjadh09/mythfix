@@ -37,6 +37,12 @@ export async function SiteHeader() {
             className="flex items-center gap-2 sm:gap-4"
           >
             <Link
+              href="/check"
+              className="inline-flex items-center min-h-[44px] px-3 text-[15px] font-semibold text-[#0e6359] hover:text-[#0a4a42] transition-colors"
+            >
+              {t("checker.navChecker")}
+            </Link>
+            <Link
               href="/#categories"
               className="hidden md:inline-flex items-center min-h-[44px] px-3 text-[15px] font-medium text-[#4a5954] hover:text-[#0e6359] transition-colors"
             >

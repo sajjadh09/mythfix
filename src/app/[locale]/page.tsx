@@ -4,6 +4,7 @@ import {
   BookOpen,
   ExternalLink,
   Languages,
+  SearchCheck,
   ShieldCheck,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -33,6 +34,7 @@ export default async function HomePage({
   setRequestLocale(locale);
 
   const t = await getTranslations("home");
+  const tc = await getTranslations("checker");
   const categories = getAllCategories(locale);
   const searchIndex = getSearchIndex(locale);
   const featured = getFeaturedTopic(locale);
@@ -61,6 +63,21 @@ export default async function HomePage({
           <p className="text-[18px] sm:text-[20px] text-[#4a5954] leading-relaxed max-w-2xl mx-auto mb-8">
             {t("heroSubtitle")}
           </p>
+
+          <div className="mb-10 flex flex-col items-center gap-3">
+            <Link
+              href="/check"
+              id="rumour-checker-cta"
+              className="inline-flex items-center justify-center gap-3 min-h-[64px] px-9 rounded-full bg-[#0e6359] text-white text-[19px] sm:text-[21px] font-bold shadow-md hover:bg-[#0a4a42] transition-colors"
+            >
+              <SearchCheck className="w-6 h-6" aria-hidden="true" />
+              <span>{tc("homeCta")}</span>
+            </Link>
+            <p className="text-[15px] text-[#4a5954] max-w-md">
+              <span className="font-semibold text-[#152420]">{tc("homeCtaTitle")}</span>{" "}
+              {tc("homeCtaText")}
+            </p>
+          </div>
 
           <SearchSection items={searchIndex} />
         </div>
