@@ -34,7 +34,7 @@ const VERDICT_LOOK: Record<ShareVerdict, { bg: string; Icon: LucideIcon }> = {
 
 export const SHARE_SITE = "mythfix.vercel.app";
 
-function shorten(text: string, max: number): string {
+export function shortenText(text: string, max: number): string {
   const t = text.trim().replace(/\s+/g, " ");
   if (t.length <= max) return t;
   const cut = t.slice(0, max);
@@ -52,7 +52,7 @@ export const ShareCardImage = forwardRef<HTMLDivElement, { data: ShareCardData; 
     const look = VERDICT_LOOK[data.verdict];
     const word = labels.verdict[data.verdict];
     const wordSize = word.length > 14 ? 21 : word.length > 9 ? 25 : 31;
-    const steps = data.whatToDo.filter(Boolean).slice(0, 2).map((s) => shorten(s, 110));
+    const steps = data.whatToDo.filter(Boolean).slice(0, 2).map((s) => shortenText(s, 110));
     const sources = data.sourceNames.filter(Boolean).slice(0, 2);
 
     return (
@@ -113,7 +113,7 @@ export const ShareCardImage = forwardRef<HTMLDivElement, { data: ShareCardData; 
               {labels.claim}
             </div>
             <div style={{ fontSize: 20, lineHeight: 1.3, fontWeight: 600, marginTop: 4, overflowWrap: "anywhere" }}>
-              “{shorten(data.claim, 190)}”
+              “{shortenText(data.claim, 190)}”
             </div>
           </div>
         </div>
@@ -124,7 +124,7 @@ export const ShareCardImage = forwardRef<HTMLDivElement, { data: ShareCardData; 
               {labels.fact}
             </div>
             <div style={{ fontSize: 17, lineHeight: 1.4, marginTop: 4, overflowWrap: "anywhere" }}>
-              {shorten(data.fact, 240)}
+              {shortenText(data.fact, 240)}
             </div>
           </div>
         )}

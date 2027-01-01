@@ -161,14 +161,19 @@
   "share": {
     "button": "Share",
     "preparing": "Making image…",
-    "tapAgain": "Tap again to share",
-    "downloaded": "Image saved. You can send it on WhatsApp.",
     "failed": "Could not make the image. Please try again.",
     "verdict_false": "FALSE",
     "verdict_misleading": "MISLEADING",
     "verdict_true": "TRUE",
     "verdict_unverified": "NOT VERIFIED",
     "source": "Source",
-    "notMedicalAdvice": "Not medical advice"
+    "notMedicalAdvice": "Not medical advice",
+    "previewTitle": "Your share image",
+    "imageAlt": "Share image",
+    "shareImage": "Share image",
+    "download": "Download",
+    "whatsappText": "Share as text on WhatsApp",
+    "saveHint": "If it did not save, press and hold the image, or open this site in Chrome.",
+    "close": "Close"
   }
 }

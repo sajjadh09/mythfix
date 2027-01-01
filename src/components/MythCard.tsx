@@ -119,6 +119,7 @@ export function MythCard({
       {/* Share as an image (WhatsApp etc.) */}
       <ShareButton
         fileName={`mythfix-${card.id}`}
+        anchor={`card-${card.id}`}
         labels={labels.share}
         data={{
           verdict: card.verdict ?? "false",

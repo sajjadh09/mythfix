@@ -234,9 +234,14 @@ function ResultView({
   const shareLabels: ShareButtonLabels = {
     button: ts("button"),
     preparing: ts("preparing"),
-    tapAgain: ts("tapAgain"),
-    downloaded: ts("downloaded"),
     failed: ts("failed"),
+    previewTitle: ts("previewTitle"),
+    imageAlt: ts("imageAlt"),
+    shareImage: ts("shareImage"),
+    download: ts("download"),
+    whatsappText: ts("whatsappText"),
+    saveHint: ts("saveHint"),
+    close: ts("close"),
     verdict: {
       false: ts("verdict_false"),
       misleading: ts("verdict_misleading"),

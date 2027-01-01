@@ -162,14 +162,19 @@
   "share": {
     "button": "Raba",
     "preparing": "Ana shirya hoto…",
-    "tapAgain": "Sake latsawa don rabawa",
-    "downloaded": "An ajiye hoton. Za ka iya tura shi a WhatsApp.",
     "failed": "Ba a iya yin hoton ba. Sake gwadawa.",
     "verdict_false": "ƘARYA NE",
     "verdict_misleading": "YANA ƁATARWA",
     "verdict_true": "GASKIYA NE",
     "verdict_unverified": "BA A TABBATAR BA",
     "source": "Majiya",
-    "notMedicalAdvice": "Ba shawarar likita ba ce"
+    "notMedicalAdvice": "Ba shawarar likita ba ce",
+    "previewTitle": "Hoton da za a raba",
+    "imageAlt": "Hoton da za a raba",
+    "shareImage": "Raba hoton",
+    "download": "Sauke",
+    "whatsappText": "Tura a matsayin rubutu a WhatsApp",
+    "saveHint": "Idan bai adanu ba, danna ka riƙe hoton, ko buɗe wannan shafin a Chrome.",
+    "close": "Rufe"
   }
 }

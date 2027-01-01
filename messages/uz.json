@@ -162,14 +162,19 @@
   "share": {
     "button": "Ulashish",
     "preparing": "Rasm tayyorlanmoqda…",
-    "tapAgain": "Ulashish uchun yana bosing",
-    "downloaded": "Rasm saqlandi. Uni WhatsApp orqali yuborishingiz mumkin.",
     "failed": "Rasmni tayyorlab boʻlmadi. Qaytadan urinib koʻring.",
     "verdict_false": "YOLGʻON",
     "verdict_misleading": "CHALGʻITUVCHI",
     "verdict_true": "TOʻGʻRI",
     "verdict_unverified": "TASDIQLANMAGAN",
     "source": "Manba",
-    "notMedicalAdvice": "Tibbiy maslahat emas"
+    "notMedicalAdvice": "Tibbiy maslahat emas",
+    "previewTitle": "Ulashish uchun rasm",
+    "imageAlt": "Ulashish uchun rasm",
+    "shareImage": "Rasmni ulashish",
+    "download": "Yuklab olish",
+    "whatsappText": "WhatsAppʼda matn sifatida ulashish",
+    "saveHint": "Agar saqlanmagan boʻlsa, rasmni bosib turing yoki bu saytni Chromeʼda oching.",
+    "close": "Yopish"
   }
 }

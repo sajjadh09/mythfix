@@ -162,14 +162,19 @@
   "share": {
     "button": "Pín",
     "preparing": "À ń ṣe àwòrán…",
-    "tapAgain": "Tẹ̀ lẹ́ẹ̀kan sí i láti pín",
-    "downloaded": "A ti fi àwòrán pamọ́. O lè fi ránṣẹ́ lórí WhatsApp.",
     "failed": "A kò lè ṣe àwòrán náà. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
     "verdict_false": "IRỌ́ NI",
     "verdict_misleading": "Ó Ń ṢINI LỌ́NÀ",
     "verdict_true": "ÒÓTỌ́ NI",
     "verdict_unverified": "A KÒ TÍÌ MỌ̀ DÁJÚ",
     "source": "Orísun",
-    "notMedicalAdvice": "Kì í ṣe ìmọ̀ràn dókítà"
+    "notMedicalAdvice": "Kì í ṣe ìmọ̀ràn dókítà",
+    "previewTitle": "Àwòrán láti pín",
+    "imageAlt": "Àwòrán láti pín",
+    "shareImage": "Pín àwòrán",
+    "download": "Gbà á sílẹ̀",
+    "whatsappText": "Pín gẹ́gẹ́ bí ọ̀rọ̀ lórí WhatsApp",
+    "saveHint": "Tí kò bá fi pamọ́, tẹ àwòrán náà mọ́lẹ̀ pẹ́, tàbí ṣí ojú-ìwé yìí nínú Chrome.",
+    "close": "Pa á dé"
   }
 }
