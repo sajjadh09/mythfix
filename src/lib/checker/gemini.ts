@@ -10,8 +10,22 @@ const MODELS = ["gemini-3.8-flash", "gemini-3.6-flash"];
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models";
 
 export class GeminiError extends Error {
-  constructor(public code: "missing_key" | "failed") {
+  /** detail is a safe, short reason such as "http_429:RESOURCE_EXHAUSTED" (never the key or the claim). */
+  constructor(
+    public code: "missing_key" | "failed",
+    public detail = ""
+  ) {
     super(code);
+  }
+}
+
+async function safeReason(res: Response): Promise<string> {
+  try {
+    const data = await res.json();
+    const status = typeof data?.error?.status === "string" ? data.error.status : "";
+    return `http_${res.status}${/^[A-Z_]{1,40}$/.test(status) ? `:${status}` : ""}`;
+  } catch {
+    return `http_${res.status}`;
   }
 }
 
@@ -45,17 +59,18 @@ export async function geminiJson<T>(opts: {
       });
       // Try the next model only if this one is not found.
       if (res.status === 404) continue;
-      if (!res.ok) throw new GeminiError("failed");
+      if (!res.ok) throw new GeminiError("failed", `${model}:${await safeReason(res)}`);
       const data = await res.json();
       const text: string | undefined = data?.candidates?.[0]?.content?.parts
         ?.map((p: { text?: string }) => p.text ?? "")
         .join("");
-      if (!text) throw new GeminiError("failed");
+      if (!text) throw new GeminiError("failed", `${model}:empty_response`);
       return JSON.parse(text) as T;
     } catch (e) {
       if (e instanceof GeminiError) throw e;
-      throw new GeminiError("failed");
+      const name = e instanceof Error ? e.name : "error";
+      throw new GeminiError("failed", `${model}:${/^[A-Za-z]{1,30}$/.test(name) ? name : "error"}`);
     }
   }
-  throw new GeminiError("failed");
+  throw new GeminiError("failed", "no_model_found");
 }

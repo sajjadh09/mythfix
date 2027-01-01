@@ -142,6 +142,7 @@ export async function POST(req: Request) {
   // c) Gemini: detect language, translate to English, flag danger.
   let analysis: Analysis | null = null;
   let aiError: "missing_key" | "failed" | null = null;
+  let aiDetail = "";
   try {
     const cardList = allCardsEn.map((c) => `${c.card.id}: ${c.card.myth}`).join("\n");
     analysis = await geminiJson<Analysis>({
@@ -174,6 +175,7 @@ Task: detect the language of the claim, translate it faithfully into English, wr
     });
   } catch (e) {
     aiError = e instanceof GeminiError ? e.code : "failed";
+    aiDetail = e instanceof GeminiError ? e.detail : "";
   }
 
   if (analysis) {
@@ -225,6 +227,7 @@ Task: detect the language of the claim, translate it faithfully into English, wr
       ok: true,
       mode: "limited",
       aiStatus: aiError ?? "failed",
+      aiDetail,
       verdict: "unverified" as Verdict,
       risk: emergency || selfHarm ? ("Dangerous" as Risk) : null,
       explanation: "",
@@ -318,6 +321,7 @@ ${sourceText}`,
     });
   } catch (e) {
     aiError = e instanceof GeminiError ? e.code : "failed";
+    aiDetail = e instanceof GeminiError ? e.detail : "";
   }
 
   if (!v) {
@@ -328,6 +332,7 @@ ${sourceText}`,
       ok: true,
       mode: "limited",
       aiStatus: aiError ?? "failed",
+      aiDetail,
       verdict: "unverified" as Verdict,
       risk: emergency || selfHarm ? ("Dangerous" as Risk) : null,
       explanation: "",
