@@ -45,6 +45,9 @@ export async function geminiJson<T>(opts: {
       responseMimeType: "application/json",
       responseSchema: opts.schema,
       temperature: 0.2,
+      // Low thinking keeps answers fast enough for a web request
+      // (gemini-3.8-flash supports low, medium, high; see /docs/thinking).
+      thinkingConfig: { thinkingLevel: "low" },
     },
   });
 
