@@ -7,10 +7,14 @@ import { InfoSection, SourceLink } from "@/components/InfoBits";
 // Counted from data/africa_check_nigeria_health_myths.json (182 rows, reports 1–4).
 const AFRICA_CHECK_CLAIMS = 182;
 
+// From data/eval_results/results.json (run 2027-01-01/02 WAT, seed 20270101). Not re-run here.
+const EVAL = { agree: 9, total: 50, percent: 18, unverified: 45, falseTotal: 15, falseToTrue: 0 };
+
 const SOURCES = {
   africaCheck: "https://africacheck.org/what-we-do/fact-checking-research",
   unesco: "https://www.un.org/en/node/214628",
   infodemic: "https://www.who.int/health-topics/infodemic",
+  evalMethod: "https://github.com/sajjadh09/mythfix/blob/main/data/eval_results/METHOD.md",
   review:
     "https://www.who.int/europe/news/item/01-09-2022-infodemics-and-misinformation-negatively-affect-people-s-health-behaviours--new-who-review-finds",
 };
@@ -68,6 +72,12 @@ export default async function WhyPage({
       <InfoSection id="why-social" title={t("socialTitle")}>
         <p className={p}>{t("socialText")}</p>
         <SourceLink href={SOURCES.review} label={t("socialSource")} />
+      </InfoSection>
+
+      <InfoSection id="why-eval" title={t("evalTitle", EVAL)}>
+        <p className={p}>{t("evalText", EVAL)}</p>
+        <p className={p}>{t("evalLimits", EVAL)}</p>
+        <SourceLink href={SOURCES.evalMethod} label={t("evalSource")} />
       </InfoSection>
 
       <InfoSection id="why-reach" title={t("reachTitle")}>
