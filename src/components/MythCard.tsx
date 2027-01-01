@@ -8,6 +8,7 @@ import {
   ShieldAlert,
 } from "lucide-react";
 import type { MythCard as MythCardData } from "@/lib/types";
+import { ShareButton, type ShareButtonLabels } from "@/components/share/ShareButton";
 
 export interface MythCardLabels {
   myth: string;
@@ -18,6 +19,7 @@ export interface MythCardLabels {
   factSources: string;
   reportedIn: string;
   claimId: string;
+  share: ShareButtonLabels;
 }
 
 export function MythCard({
@@ -113,6 +115,19 @@ export function MythCard({
           </ul>
         </div>
       )}
+
+      {/* Share as an image (WhatsApp etc.) */}
+      <ShareButton
+        fileName={`mythfix-${card.id}`}
+        labels={labels.share}
+        data={{
+          verdict: card.verdict ?? "false",
+          claim: card.myth,
+          fact: card.fact,
+          whatToDo: card.whatToDo,
+          sourceNames: card.factSources.map((s) => s.label),
+        }}
+      />
 
       {/* Sources */}
       <div className="mt-auto pt-3 border-t border-[#f0ece3] space-y-2.5">

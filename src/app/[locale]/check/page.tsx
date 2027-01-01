@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { RumourChecker } from "@/components/RumourChecker";
+import { getSavedExamples } from "@/lib/checker/examples";
 
 export async function generateMetadata({
   params,
@@ -32,7 +33,7 @@ export default async function CheckPage({
         </h1>
         <p className="text-[18px] text-[#4a5954] leading-relaxed">{t("subtitle")}</p>
       </header>
-      <RumourChecker />
+      <RumourChecker savedExamples={getSavedExamples(locale)} />
     </div>
   );
 }

@@ -15,6 +15,7 @@ export async function MythCardSection({
   headingLevel?: 2 | 3;
 }) {
   const t = await getTranslations("mythCards");
+  const ts = await getTranslations("share");
   const Heading = headingLevel === 2 ? "h2" : "h3";
   const headingId = `myth-cards-${set.id}-heading`;
 
@@ -27,6 +28,24 @@ export async function MythCardSection({
     factSources: t("factSourcesLabel"),
     reportedIn: t("reportedInLabel"),
     claimId: t("claimIdLabel"),
+    share: {
+      button: ts("button"),
+      preparing: ts("preparing"),
+      tapAgain: ts("tapAgain"),
+      downloaded: ts("downloaded"),
+      failed: ts("failed"),
+      verdict: {
+        false: ts("verdict_false"),
+        misleading: ts("verdict_misleading"),
+        true: ts("verdict_true"),
+        unverified: ts("verdict_unverified"),
+      },
+      claim: t("mythLabel"),
+      fact: t("factLabel"),
+      whatToDo: t("whatToDoLabel"),
+      source: ts("source"),
+      notMedicalAdvice: ts("notMedicalAdvice"),
+    },
   };
 
   return (

@@ -167,6 +167,8 @@ export interface MythCardReport {
 
 export interface MythCard {
   id: string;
+  /** Verdict shown on the share image. Myth cards are FALSE unless a card says otherwise. */
+  verdict?: "false" | "misleading" | "true" | "unverified";
   topic: string;
   myth: string;
   fact: string;

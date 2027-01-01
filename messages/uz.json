@@ -145,6 +145,20 @@
     "homeCtaTitle": "Sogʻliq haqida mish-mish eshitdingizmi?",
     "homeCtaText": "Sogʻliq haqidagi istalgan da'voni qoʻying va ishonchli manbalar bilan oddiy javob oling.",
     "homeCta": "Mish-mishni tekshirish",
-    "navChecker": "Mish-mishlarni tekshirish"
+    "navChecker": "Mish-mishlarni tekshirish",
+    "savedExample": "Saqlangan misol · {date}"
+  },
+  "share": {
+    "button": "Ulashish",
+    "preparing": "Rasm tayyorlanmoqda…",
+    "tapAgain": "Ulashish uchun yana bosing",
+    "downloaded": "Rasm saqlandi. Uni WhatsApp orqali yuborishingiz mumkin.",
+    "failed": "Rasmni tayyorlab boʻlmadi. Qaytadan urinib koʻring.",
+    "verdict_false": "YOLGʻON",
+    "verdict_misleading": "CHALGʻITUVCHI",
+    "verdict_true": "TOʻGʻRI",
+    "verdict_unverified": "TASDIQLANMAGAN",
+    "source": "Manba",
+    "notMedicalAdvice": "Tibbiy maslahat emas"
   }
 }

@@ -144,6 +144,20 @@
     "homeCtaTitle": "Heard a health rumour?",
     "homeCtaText": "Paste any health claim and get a simple answer with trusted sources.",
     "homeCta": "Check a rumour",
-    "navChecker": "Rumour Checker"
+    "navChecker": "Rumour Checker",
+    "savedExample": "Saved example · {date}"
+  },
+  "share": {
+    "button": "Share",
+    "preparing": "Making image…",
+    "tapAgain": "Tap again to share",
+    "downloaded": "Image saved. You can send it on WhatsApp.",
+    "failed": "Could not make the image. Please try again.",
+    "verdict_false": "FALSE",
+    "verdict_misleading": "MISLEADING",
+    "verdict_true": "TRUE",
+    "verdict_unverified": "NOT VERIFIED",
+    "source": "Source",
+    "notMedicalAdvice": "Not medical advice"
   }
 }

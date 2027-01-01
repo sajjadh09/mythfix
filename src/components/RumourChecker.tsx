@@ -10,6 +10,7 @@ import {
   Search,
   ShieldAlert,
 } from "lucide-react";
+import { ShareButton, type ShareButtonLabels } from "@/components/share/ShareButton";
 
 const MAX = 500;
 
@@ -41,6 +42,22 @@ interface CheckResult {
   language: { code: string; name: string } | null;
   cards: { id: string; myth: string; href: string }[];
   factCheckStatus: "ok" | "none" | "unavailable";
+  /** Present when this is a saved answer for an example claim. */
+  saved?: { date: string };
+}
+
+export interface SavedExamplesProp {
+  savedAt: string;
+  examples: { claim: string; result: Record<string, unknown> }[];
+}
+
+/** True when the text has real words (hides headings over empty or "-" text). */
+function hasText(text: string | undefined | null): boolean {
+  return Boolean(text && /\p{L}{2,}/u.test(text));
+}
+
+function normalise(text: string): string {
+  return text.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
 }
 
 const VERDICT_STYLES: Record<CheckResult["verdict"], string> = {
@@ -59,15 +76,25 @@ function isSafeHttpUrl(url: string) {
   return /^https:\/\//.test(url);
 }
 
-export function RumourChecker() {
+export function RumourChecker({ savedExamples }: { savedExamples?: SavedExamplesProp | null }) {
   const t = useTranslations("checker");
   const locale = useLocale();
   const [claim, setClaim] = useState("");
+  /** The exact text the shown result is for (used on the share image). */
+  const [checkedClaim, setCheckedClaim] = useState("");
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const examples = [t("example1"), t("example2"), t("example3")];
+
+  /** The saved live answer for an example claim, if we have one. */
+  function savedFor(text: string): CheckResult | null {
+    if (!savedExamples) return null;
+    const hit = savedExamples.examples.find((e) => normalise(e.claim) === normalise(text));
+    if (!hit || hit.result?.ok !== true) return null;
+    return { ...(hit.result as unknown as CheckResult), saved: { date: savedExamples.savedAt } };
+  }
 
   async function runCheck(text: string) {
     const trimmed = text.trim();
@@ -90,6 +117,7 @@ export function RumourChecker() {
       });
       const data = await res.json().catch(() => null);
       if (data?.ok) {
+        setCheckedClaim(trimmed);
         setResult(data as CheckResult);
       } else if (data?.error === "too_long") {
         setError(t("errorTooLong", { max: MAX }));
@@ -155,8 +183,10 @@ export function RumourChecker() {
                 type="button"
                 onClick={() => {
                   setClaim(ex);
-                  setResult(null);
+                  setCheckedClaim(ex);
                   setError(null);
+                  // Show the saved answer straight away (no waiting for the AI).
+                  setResult(savedFor(ex));
                 }}
                 className="text-left px-4 py-2 rounded-full border border-[#d9d2c4] bg-[#faf8f3] text-[15px] text-[#152420] hover:border-[#0e6359] hover:text-[#0e6359] transition-colors"
               >
@@ -177,14 +207,49 @@ export function RumourChecker() {
             {error}
           </p>
         )}
-        {result && <ResultView result={result} />}
+        {result && <ResultView result={result} claim={checkedClaim} />}
       </div>
     </div>
   );
 }
 
-function ResultView({ result }: { result: CheckResult }) {
+function ResultView({ result, claim }: { result: CheckResult; claim: string }) {
   const t = useTranslations("checker");
+  const ts = useTranslations("share");
+  const tm = useTranslations("mythCards");
+  const locale = useLocale();
+  const shareLabels: ShareButtonLabels = {
+    button: ts("button"),
+    preparing: ts("preparing"),
+    tapAgain: ts("tapAgain"),
+    downloaded: ts("downloaded"),
+    failed: ts("failed"),
+    verdict: {
+      false: ts("verdict_false"),
+      misleading: ts("verdict_misleading"),
+      true: ts("verdict_true"),
+      unverified: ts("verdict_unverified"),
+    },
+    claim: t("factCheckClaim"),
+    fact: tm("factLabel"),
+    whatToDo: tm("whatToDoLabel"),
+    source: ts("source"),
+    notMedicalAdvice: ts("notMedicalAdvice"),
+  };
+  // No share image for answers about someone's own symptoms or self-harm,
+  // or when the AI could not give a full answer.
+  const canShare =
+    result.mode === "full" && hasText(result.explanation) && !result.emergency && !result.selfHarm;
+  let savedDate = "";
+  if (result.saved?.date) {
+    try {
+      savedDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" }).format(
+        new Date(`${result.saved.date}T00:00:00Z`)
+      );
+    } catch {
+      savedDate = result.saved.date;
+    }
+  }
   const sources = result.sources.filter((s) => isSafeHttpUrl(s.url));
   const factChecks = result.factChecks.filter((f) => isSafeHttpUrl(f.url)).slice(0, 3);
 
@@ -237,6 +302,11 @@ function ResultView({ result }: { result: CheckResult }) {
               {t("riskLabel")}: {t(`risk_${result.risk}`)}
             </span>
           )}
+          {result.saved && (
+            <span className="px-3 py-1 rounded-full bg-[#eef0f2] border border-[#d5dbe0] text-[14px] font-semibold text-[#3d4a52]">
+              {t("savedExample", { date: savedDate })}
+            </span>
+          )}
           {result.language?.name && (
             <span className="text-[14px] text-[#4a5954]">
               {t("detectedLanguage", { language: result.language.name })}
@@ -244,12 +314,12 @@ function ResultView({ result }: { result: CheckResult }) {
           )}
         </div>
 
-        {result.explanation && (
+        {hasText(result.explanation) && (
           <Block heading={t("explanationHeading")}>
             <p>{result.explanation}</p>
           </Block>
         )}
-        {result.whyPeopleBelieve && (
+        {hasText(result.whyPeopleBelieve) && (
           <Block heading={t("whyHeading")}>
             <p>{result.whyPeopleBelieve}</p>
           </Block>
@@ -263,7 +333,7 @@ function ResultView({ result }: { result: CheckResult }) {
             </ul>
           </Block>
         )}
-        {result.whenToSeeDoctor && (
+        {hasText(result.whenToSeeDoctor) && (
           <Block heading={t("doctorHeading")}>
             <p>{result.whenToSeeDoctor}</p>
           </Block>
@@ -282,6 +352,20 @@ function ResultView({ result }: { result: CheckResult }) {
               ))}
             </ul>
           </Block>
+        )}
+
+        {canShare && (
+          <ShareButton
+            fileName="mythfix-check"
+            labels={shareLabels}
+            data={{
+              verdict: result.verdict,
+              claim,
+              fact: result.explanation,
+              whatToDo: result.whatToDo,
+              sourceNames: sources.map((s) => s.label),
+            }}
+          />
         )}
 
         {sources.length > 0 && (

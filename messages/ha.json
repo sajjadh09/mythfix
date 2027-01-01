@@ -145,6 +145,20 @@
     "homeCtaTitle": "Ka ji jita-jitar lafiya?",
     "homeCtaText": "Liƙa kowane zance game da lafiya ka sami amsa mai sauƙi tare da majiyoyi amintattu.",
     "homeCta": "Duba jita-jita",
-    "navChecker": "Mai Duba Jita-jita"
+    "navChecker": "Mai Duba Jita-jita",
+    "savedExample": "Misalin da aka ajiye · {date}"
+  },
+  "share": {
+    "button": "Raba",
+    "preparing": "Ana shirya hoto…",
+    "tapAgain": "Sake latsawa don rabawa",
+    "downloaded": "An ajiye hoton. Za ka iya tura shi a WhatsApp.",
+    "failed": "Ba a iya yin hoton ba. Sake gwadawa.",
+    "verdict_false": "ƘARYA NE",
+    "verdict_misleading": "YANA ƁATARWA",
+    "verdict_true": "GASKIYA NE",
+    "verdict_unverified": "BA A TABBATAR BA",
+    "source": "Majiya",
+    "notMedicalAdvice": "Ba shawarar likita ba ce"
   }
 }
