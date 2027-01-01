@@ -65,8 +65,15 @@ export function detectSelfHarm(text: string): boolean {
 const DOSE_PATTERN =
   /(\d+([.,]\d+)?\s*(mg|mcg|µg|g|kg|ml|l|iu|milligrams?|grams?|litres?|liters?|tablets?|capsules?|pills?|drops?|teaspoons?|tablespoons?|spoons?|cups?|glass(es)?|sachets?|times)\b)|(\b(once|twice|three times)\s+(a|per)\s+(day|week)\b)|\bdos(e|es|age|ing)\b|доз[аиуы]|\bdoza\b/i;
 
+/** Sentences that look like diet or weight-loss advice. We never show diet tips. */
+const DIET_PATTERN =
+  /\b(diets?|dieting|balanced diet|eat(ing)? (more|less|healthy|a balanced|plenty)|less (salt|sugar|fat)|low[- ](salt|sugar|fat|carb)|(reduce|cut|limit)( down on)? (salt|sugar|fat)|lose weight|weight[- ]loss|calories?|fasting|skip(ping)? meals?)\b/i;
+
 export function stripDoseSentences(text: string): string {
   if (!text) return "";
   const parts = text.split(/(?<=[.!?።])\s+/u);
-  return parts.filter((p) => !DOSE_PATTERN.test(p)).join(" ").trim();
+  return parts
+    .filter((p) => !DOSE_PATTERN.test(p) && !DIET_PATTERN.test(p))
+    .join(" ")
+    .trim();
 }
