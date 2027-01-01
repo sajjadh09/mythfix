@@ -70,8 +70,13 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to all your antenatal check-ups, starting as early in pregnancy as you can.",
-        "signs": [],
+        "intro": "Go to all your antenatal check-ups, starting as early in pregnancy as you can. Also see a health worker soon if:",
+        "signs": [
+          "You have any worry about your health during pregnancy or after birth",
+          "You feel sick or vomit after the first 3 months of pregnancy",
+          "This is your first pregnancy or you are carrying twins — ask about closer check-ups",
+          "You have high blood pressure, diabetes or kidney disease, or pre-eclampsia runs in your family — ask about closer check-ups"
+        ],
         "urgentHeading": "Go to a clinic or hospital now, during pregnancy or after birth, if there is:",
         "urgentSigns": [
           "Any vaginal bleeding or leaking fluid",

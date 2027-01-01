@@ -70,8 +70,13 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Homiladorlik davridagi barcha tekshiruvlarga boring va iloji boricha erta boshlang.",
-        "signs": [],
+        "intro": "Homiladorlik davridagi barcha tekshiruvlarga boring va iloji boricha erta boshlang. Quyidagi hollarda ham tez orada tibbiyot xodimiga uchrashing:",
+        "signs": [
+          "Homiladorlik paytida yoki tugʻruqdan keyin sogʻligʻingiz haqida biror xavotiringiz boʻlsa",
+          "Homiladorlikning dastlabki 3 oyidan keyin koʻnglingiz aynisa yoki qusayotgan boʻlsangiz",
+          "Bu birinchi homiladorligingiz boʻlsa yoki egizak kutayotgan boʻlsangiz — tez-tez tekshiruv haqida soʻrang",
+          "Sizda yuqori qon bosimi, qandli diabet yoki buyrak kasalligi boʻlsa yoki oilangizda preeklampsiya boʻlgan boʻlsa — tez-tez tekshiruv haqida soʻrang"
+        ],
         "urgentHeading": "Homiladorlik paytida yoki tugʻruqdan keyin quyidagilar boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
         "urgentSigns": [
           "Qindan har qanday qon ketishi yoki suyuqlik oqishi",

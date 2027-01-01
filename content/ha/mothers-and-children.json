@@ -70,8 +70,13 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ki halarci dukkan ziyarar awon ciki, ki fara da wuri gwargwadon iko.",
-        "signs": [],
+        "intro": "Ki halarci dukkan ziyarar awon ciki, ki fara da wuri gwargwadon iko. Haka kuma ki ga ma'aikacin lafiya nan ba da jimawa ba idan:",
+        "signs": [
+          "Kina da wata damuwa game da lafiyarki lokacin ciki ko bayan haihuwa",
+          "Kina jin tashin zuciya ko amai bayan watanni 3 na farko na ciki",
+          "Wannan ne cikinki na farko ko kina ɗauke da tagwaye — ki tambayi game da yawaita awo",
+          "Kina da hawan jini, ciwon suga ko ciwon koda, ko kuma pre-eclampsia ta taba faruwa a danginki — ki tambayi game da yawaita awo"
+        ],
         "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu, lokacin ciki ko bayan haihuwa, idan akwai:",
         "urgentSigns": [
           "Duk wani zubar jini ko ruwa daga gaba",

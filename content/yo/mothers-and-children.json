@@ -70,8 +70,13 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Lọ sí gbogbo àyẹ̀wò oyún (antenatal), kí o sì bẹ̀rẹ̀ ní kùtùkùtù bí o ti lè ṣe tó nínú oyún.",
-        "signs": [],
+        "intro": "Lọ sí gbogbo àyẹ̀wò oyún (antenatal), kí o sì bẹ̀rẹ̀ ní kùtùkùtù bí o ti lè ṣe tó nínú oyún. Tún rí òṣìṣẹ́ ìlera láìpẹ́ bí:",
+        "signs": [
+          "O bá ní àníyàn kankan nípa ìlera rẹ nígbà oyún tàbí lẹ́yìn ìbímọ",
+          "Inú rẹ bá ń rìn tàbí o bá ń bì lẹ́yìn oṣù mẹ́ta àkọ́kọ́ oyún",
+          "Èyí bá jẹ́ oyún àkọ́kọ́ rẹ tàbí o bá lóyún ìbejì — béèrè nípa àyẹ̀wò tí ó pọ̀ sí i",
+          "O bá ní ẹ̀jẹ̀ ríru, àtọ̀gbẹ tàbí àìsàn kíndìnrín, tàbí pre-eclampsia bá wà nínú ìdílé rẹ — béèrè nípa àyẹ̀wò tí ó pọ̀ sí i"
+        ],
         "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí, nígbà oyún tàbí lẹ́yìn ìbímọ, bí:",
         "urgentSigns": [
           "Ẹ̀jẹ̀ èyíkéyìí bá ń jáde láti ojú ara tàbí omi bá ń jò",
