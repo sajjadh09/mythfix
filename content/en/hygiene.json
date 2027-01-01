@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "intro": "Visit a clinic soon if anyone in your home has signs of a water- or hygiene-related illness:",
         "signs": [
           "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
           "A fever that keeps rising after drinking unsafe water or eating suspicious food",
           "Yellowing of the eyes or skin, or very dark urine",
           "Skin sores, redness, or swelling that feels warm or gets worse"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
+          "Very sleepy or hard to wake, sunken eyes, or unable to drink after diarrhoea or vomiting"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Diarrhoeal disease",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+          }
         ]
       },
       "sources": [
@@ -157,13 +167,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "intro": "See a health worker soon after suspected food poisoning if you notice:",
         "signs": [
           "High fever or severe belly cramps",
-          "Bloody stools or diarrhoea that lasts more than a couple of days",
-          "Repeated vomiting so you cannot keep fluids down",
-          "Signs of dehydration (dry mouth, dizziness, very little urine)",
+          "Diarrhoea that lasts more than a couple of days",
           "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
+          "Blood in the stool",
+          "Repeated vomiting so you cannot keep fluids down",
+          "Signs of dehydration (dry mouth, dizziness, very little urine)"
         ]
       },
       "sources": [

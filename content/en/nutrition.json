@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "intro": "Talk with a doctor, nurse, or dietitian if:",
         "signs": [
           "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
           "You feel tired, dizzy, or weak for weeks even when eating regularly",
           "A child seems unusually slow to grow or loses interest in eating",
           "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
+          "Swelling of the throat or tongue, or trouble breathing or swallowing, soon after eating (a severe allergic reaction)"
+        ],
+        "urgentSources": [
+          {
+            "label": "NHS: Anaphylaxis",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
         ]
       },
       "sources": [
@@ -150,8 +160,18 @@
           "Constant tiredness or weakness that does not improve with rest",
           "Dizziness, frequent headaches, or feeling faint when standing up",
           "Shortness of breath during everyday activities",
-          "Very pale skin, lips, gums, or inside of the lower eyelids",
-          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+          "Very pale skin, lips, gums, or inside of the lower eyelids"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
+          "A fast or pounding heartbeat, or chest pain",
+          "Fast breathing even when resting"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Anaemia",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+          }
         ]
       },
       "sources": [
