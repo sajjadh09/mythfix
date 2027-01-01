@@ -18,17 +18,17 @@
       "factSources": [
         {
           "label": "JSST: vabo haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
         },
         {
           "label": "JSST: ichimlik suvi haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "label": "JSST: «Xavfsiz oziq-ovqatning beshta kaliti» qoʻllanmasi (PDF, ingliz tilida)",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],
@@ -54,12 +54,12 @@
       "factSources": [
         {
           "label": "JSST: «Xavfsiz oziq-ovqatning beshta kaliti» qoʻllanmasi (PDF, ingliz tilida)",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         },
         {
           "label": "JSST: oziq-ovqat xavfsizligi haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
@@ -79,12 +79,12 @@
       "factSources": [
         {
           "label": "JSST: COVID-19 va ovqatlanish boʻyicha savol-javoblar",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
         },
         {
           "label": "JSST: #HealthyAtHome – sogʻlom ovqatlanish",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
         }
       ],
@@ -109,7 +109,7 @@
       "factSources": [
         {
           "label": "JSST: saraton haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
         }
       ],
@@ -135,12 +135,12 @@
         {
           "name": "Onugbu",
           "language": "Igbo",
-          "refersTo": "bitter leaf"
+          "refersTo": "achchiq barg (vernoniya)"
         },
         {
           "name": "Ewuro",
           "language": "Yoruba",
-          "refersTo": "bitter leaf"
+          "refersTo": "achchiq barg (vernoniya)"
         },
         {
           "name": "Utazi",
@@ -156,7 +156,7 @@
       "factSources": [
         {
           "label": "JSST: qandli diabet haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
         }
       ],
@@ -181,7 +181,7 @@
       "factSources": [
         {
           "label": "NHS: zaharlanish",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Buyuk Britaniya)",
           "url": "https://www.nhs.uk/conditions/poisoning/"
         }
       ],

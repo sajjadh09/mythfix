@@ -1,193 +1,192 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
   "slug": "common-illnesses",
-  "title": "Common Illnesses",
-  "description": "Simple, trusted guides for everyday illnesses like seasonal flu and malaria — how they spread, how to care for yourself, and when to get help.",
+  "title": "Keng tarqalgan kasalliklar",
+  "description": "Mavsumiy gripp va bezgak kabi kundalik kasalliklar haqida oddiy, ishonchli qoʻllanmalar: ular qanday yuqadi, oʻzingizni qanday parvarish qilish kerak va qachon yordam soʻrash kerak.",
   "icon": "thermometer",
   "colorTheme": "teal",
   "order": 1,
   "topics": [
     {
       "slug": "seasonal-flu",
-      "title": "Seasonal Flu (Influenza)",
-      "summary": "What the flu is, how to recover safely at home, and why antibiotics do not treat viral infections.",
+      "title": "Mavsumiy gripp",
+      "summary": "Gripp nima, uyda qanday xavfsiz tuzalish mumkin va nega antibiotiklar virusli infeksiyalarni davolamaydi.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Seasonal flu is an infection caused by a virus that affects your nose, throat, and sometimes your lungs. It spreads easily through tiny droplets when someone with the flu coughs, sneezes, or talks.",
-        "Common signs include fever, cough, sore throat, runny nose, muscle aches, headache, and feeling very tired. Most healthy people start to feel better within about a week, though a cough or tiredness can last a little longer.",
-        "Because the flu is caused by a virus and not bacteria, antibiotics will not cure it. Rest, fluids, and simple comfort care help your body recover while protecting the people around you."
+        "Mavsumiy gripp — burun, tomoq va baʼzan oʻpkani zararlaydigan virusli infeksiya. Gripp bilan ogʻrigan odam yoʻtalganda, aksirganda yoki gapirganda mayda tomchilar orqali oson yuqadi.",
+        "Keng tarqalgan belgilari: isitma, yoʻtal, tomoq ogʻrigʻi, burun oqishi, mushak ogʻrigʻi, bosh ogʻrigʻi va qattiq charchoq. Koʻpchilik sogʻlom odamlar taxminan bir hafta ichida oʻzini yaxshi his qila boshlaydi, ammo yoʻtal yoki charchoq biroz uzoqroq davom etishi mumkin.",
+        "Grippni bakteriya emas, virus keltirib chiqaradi, shuning uchun antibiotiklar uni davolamaydi. Dam olish, koʻp suyuqlik ichish va oddiy parvarish tanangizga tiklanishga yordam beradi va atrofingizdagilarni himoya qiladi."
       ],
       "keyTips": [
         {
-          "text": "Rest at home when you feel unwell so your body can recover and you do not spread the virus to family, classmates, or coworkers.",
+          "text": "Oʻzingizni yomon his qilganingizda uyda dam oling, shunda tanangiz tiklanadi va virusni oilangiz, sinfdoshlaringiz yoki hamkasblaringizga yuqtirmaysiz.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Cover your mouth and nose with a tissue or the bend of your elbow when you cough or sneeze, then throw used tissues away.",
+          "text": "Yoʻtalganda yoki aksirganda ogʻiz va burningizni roʻmolcha yoki tirsak bukilmasi bilan yoping, ishlatilgan roʻmolchani tashlab yuboring.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Wash your hands often with soap and clean water, especially after coughing, sneezing, or blowing your nose.",
+          "text": "Qoʻllaringizni tez-tez sovun va toza suv bilan yuving, ayniqsa yoʻtalgan, aksirgan yoki burningizni qoqqaningizdan keyin.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Drink plenty of clean fluids like water, broth, or warm tea to stay hydrated while you have a fever.",
+          "text": "Isitmangiz boʻlganda suvsizlanmaslik uchun suv, shoʻrva yoki iliq choy kabi toza suyuqliklarni koʻp iching.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "text": "Do not take antibiotics for the flu unless a doctor prescribes them for a separate bacterial infection. Taking antibiotics when you do not need them makes medicines less effective over time.",
+          "text": "Agar shifokor alohida bakterial infeksiya uchun buyurmagan boʻlsa, grippga qarshi antibiotik ichmang. Keraksiz antibiotik ichish vaqt oʻtishi bilan dorilarning taʼsirini susaytiradi.",
           "sourceId": "who-amr",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "sourceLabel": "JSST: Mikroblarga qarshi dorilarga chidamlilik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "text": "Ask your clinic about the yearly flu vaccine, especially if you are pregnant, older, have a long-term illness, or care for young children.",
+          "text": "Poliklinikangizdan har yilgi gripp emlashi haqida soʻrang, ayniqsa homilador, keksa yoshda boʻlsangiz, surunkali kasalligingiz boʻlsa yoki kichik bolalarga qarasangiz.",
           "sourceId": "who-flu",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Antibiotics help you get over the flu faster.",
-          "fact": "Antibiotics only kill bacteria. The flu is caused by a virus, so antibiotics do not treat it and can cause harmful side effects and drug resistance.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "Antibiotiklar grippdan tezroq tuzalishga yordam beradi.",
+          "fact": "Antibiotiklar faqat bakteriyalarni oʻldiradi. Grippni virus keltirib chiqaradi, shuning uchun antibiotiklar uni davolamaydi, aksincha zararli nojoʻya taʼsirlar va dorilarga chidamlilikka olib kelishi mumkin.",
+          "sourceLabel": "JSST: Mikroblarga qarshi dorilarga chidamlilik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "The flu is just a harmless cold.",
-          "fact": "The flu usually comes on more suddenly and feels stronger than a cold. For older adults, pregnant women, young children, and people with health conditions, it can cause serious illness.",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "myth": "Gripp — bu shunchaki zararsiz shamollash.",
+          "fact": "Gripp odatda shamollashdan koʻra toʻsatdan boshlanadi va ogʻirroq kechadi. Keksalar, homilador ayollar, kichik bolalar va surunkali kasalligi bor odamlarda u ogʻir kasallikka olib kelishi mumkin.",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
-          "myth": "You only catch the flu by going outside in cold or rainy weather.",
-          "fact": "Cold air alone cannot give you the flu. You catch the flu from another person's virus droplets, often indoors where people sit close together.",
-          "sourceLabel": "WHO: Seasonal influenza",
+          "myth": "Grippni faqat sovuq yoki yomgʻirli havoda tashqariga chiqqanda yuqtirish mumkin.",
+          "fact": "Sovuq havoning oʻzi gripp keltirib chiqarmaydi. Gripp boshqa odamning virusli tomchilaridan yuqadi, koʻpincha odamlar bir-biriga yaqin oʻtiradigan yopiq joylarda.",
+          "sourceLabel": "JSST: Mavsumiy gripp",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical care right away if you or someone you care for has any of these signs:",
+        "intro": "Agar sizda yoki siz qaraydigan odamda quyidagi belgilardan biri boʻlsa, darhol tibbiy yordamga murojaat qiling:",
         "signs": [
-          "Trouble breathing, fast breathing, or shortness of breath",
-          "Pain or pressure in the chest",
-          "Dizziness, confusion, or trouble waking up",
-          "A high fever that lasts more than a few days or comes back after improving",
-          "Signs of severe dehydration, such as very little urine or being unable to keep fluids down",
-          "Flu symptoms in a pregnant woman, a baby, an older adult, or someone with asthma, heart disease, or diabetes"
+          "Nafas olish qiyinlashishi, tez nafas olish yoki hansirash",
+          "Koʻkrakda ogʻriq yoki siqilish",
+          "Bosh aylanishi, es-hushning chalkashishi yoki uygʻonish qiyinligi",
+          "Bir necha kundan ortiq davom etadigan yoki yaxshilangandan keyin qaytadigan yuqori isitma",
+          "Kuchli suvsizlanish belgilari: siydik juda kam yoki ichilgan suyuqlik ichda turmaydi",
+          "Homilador ayol, chaqaloq, keksa odam yoki astma, yurak kasalligi yoki qandli diabeti bor odamdagi gripp belgilari"
         ]
       },
       "sources": [
         {
           "id": "who-flu",
-          "label": "Influenza (seasonal) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Mavsumiy gripp haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Mikroblarga qarshi dorilarga chidamlilik haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "malaria-basics",
-      "title": "Malaria",
-      "summary": "How mosquitoes spread malaria, simple ways to protect your family, and why early testing and full treatment matter.",
+      "title": "Bezgak",
+      "summary": "Chivinlar bezgakni qanday tarqatadi, oilangizni himoya qilishning oddiy usullari va nega erta tekshiruv va toʻliq davolash muhim.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Malaria is a serious illness caused by tiny parasites that enter the body through the bite of an infected female Anopheles mosquito. It does not spread directly from one person to another like a cold or flu.",
-        "Symptoms usually appear 10 to 15 days after the mosquito bite. Early signs can include fever, chills, headache, sweating, body aches, nausea, and feeling weak.",
-        "Malaria is preventable and curable when caught early. Quick testing at a clinic and completing the full course of prescribed medicine save lives — especially for young children and pregnant women."
+        "Bezgak — mayda parazitlar keltirib chiqaradigan ogʻir kasallik. Ular yuqtirilgan urgʻochi Anopheles chivini chaqqanda tanaga kiradi. Bezgak shamollash yoki gripp kabi odamdan odamga toʻgʻridan-toʻgʻri yuqmaydi.",
+        "Belgilar odatda chivin chaqqanidan 10–15 kun oʻtib paydo boʻladi. Dastlabki belgilari: isitma, et uvishishi (titroq), bosh ogʻrigʻi, terlash, tana ogʻrigʻi, koʻngil aynishi va holsizlik.",
+        "Bezgakning oldini olish mumkin va erta aniqlansa, u davolanadi. Klinikada tez tekshiruv va buyurilgan dorini toʻliq ichib tugatish hayotni saqlab qoladi — ayniqsa kichik bolalar va homilador ayollarda."
       ],
       "keyTips": [
         {
-          "text": "Sleep under an insecticide-treated mosquito net every night, making sure the edges are tucked safely around the bed.",
+          "text": "Har kecha insektitsid bilan ishlov berilgan chivin toʻri ostida uxlang va uning chetlarini toʻshak atrofiga yaxshilab qistirib qoʻying.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Clear or cover standing water around your home — such as old tires, buckets, and clogged drains — where mosquitoes lay eggs.",
+          "text": "Uyingiz atrofidagi turib qolgan suvni — eski shinalar, chelaklar va tiqilib qolgan ariqlar kabi chivinlar tuxum qoʻyadigan joylarni — tozalang yoki yoping.",
           "sourceId": "who-vectors",
-          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceLabel": "JSST: Vektorli kasalliklar",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         },
         {
-          "text": "If you get a fever, ask for a malaria test (a quick blood test) at a clinic before starting treatment, so you receive the right medicine.",
+          "text": "Isitmangiz chiqsa, toʻgʻri dori olishingiz uchun davolanishni boshlashdan oldin klinikada bezgakka tahlil (tez qon tahlili) topshiring.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Finish every dose of malaria medicine prescribed by your health worker, even if your fever goes away early.",
+          "text": "Isitma erta tushib ketsa ham, tibbiyot xodimi buyurgan bezgak dorisining barcha dozalarini ichib tugating.",
           "sourceId": "who-malaria",
-          "sourceLabel": "WHO: Malaria",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "text": "Use window screens or wear long-sleeved light clothing in the evening when malaria-carrying mosquitoes are most active.",
+          "text": "Bezgak tashuvchi chivinlar eng faol boʻladigan kechqurun derazalarga toʻr tuting yoki uzun yengli yengil kiyim kiying.",
           "sourceId": "who-vectors",
-          "sourceLabel": "WHO: Vector-borne diseases",
+          "sourceLabel": "JSST: Vektorli kasalliklar",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "You can catch malaria from standing in the sun, eating oily food, or drinking cold water.",
-          "fact": "Malaria is only spread by infected mosquitoes (and very rarely through blood transfusions or from mother to baby). Sun, food, and weather do not cause malaria.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Bezgakni quyoshda turib, yogʻli ovqat yeb yoki sovuq suv ichib yuqtirish mumkin.",
+          "fact": "Bezgakni faqat yuqtirilgan chivinlar tarqatadi (juda kamdan-kam hollarda qon quyish orqali yoki onadan bolaga yuqadi). Quyosh, ovqat va ob-havo bezgak keltirib chiqarmaydi.",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "myth": "Every fever means malaria, so you do not need a test.",
-          "fact": "Many illnesses cause fever. A quick blood test confirms whether it is malaria so you get the right care quickly and do not miss another serious illness.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Har qanday isitma bezgak degani, shuning uchun tahlil kerak emas.",
+          "fact": "Koʻp kasalliklar isitma keltirib chiqaradi. Tez qon tahlili bu bezgakmi yoki yoʻqligini aniqlaydi, shunda siz tezda toʻgʻri davolanasiz va boshqa xavfli kasallikni oʻtkazib yubormaysiz.",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
-          "myth": "Once the fever drops, you can stop taking the medicine and save the rest.",
-          "fact": "Stopping early leaves parasites alive in your body, so the illness can return worse than before and medicines can stop working as well.",
-          "sourceLabel": "WHO: Malaria",
+          "myth": "Isitma tushgach, dorini ichishni toʻxtatib, qolganini saqlab qoʻysa boʻladi.",
+          "fact": "Davolanishni erta toʻxtatsangiz, parazitlar tanada tirik qoladi. Kasallik avvalgidan ogʻirroq qaytishi va dorilar yaxshi taʼsir qilmay qolishi mumkin.",
+          "sourceLabel": "JSST: Bezgak",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital urgently if you have a fever in a malaria area and notice any of these danger signs:",
+        "intro": "Bezgak bor hududda isitmangiz boʻlsa va quyidagi xavfli belgilardan birini sezsangiz, zudlik bilan klinika yoki kasalxonaga boring:",
         "signs": [
-          "Extreme tiredness, confusion, or trouble staying awake",
-          "Repeated vomiting or being unable to drink liquids",
-          "Fast or difficult breathing",
-          "Seizures (fits or convulsions)",
-          "Yellow eyes or skin, or very dark urine",
-          "Any fever in a child under 5 years old or in a pregnant woman"
+          "Haddan tashqari charchoq, es-hushning chalkashishi yoki uygʻoq turish qiyinligi",
+          "Takroriy qusish yoki suyuqlik icha olmaslik",
+          "Tez yoki qiyin nafas olish",
+          "Tutqanoq (talvasa)",
+          "Koʻz yoki terining sargʻayishi yoki siydikning juda toʻq rangda boʻlishi",
+          "5 yoshgacha boʻlgan bola yoki homilador ayoldagi har qanday isitma"
         ],
-        "urgentNote": "Severe malaria can get worse very quickly. Seeking care within 24 hours of a fever starting can be life-saving."
+        "urgentNote": "Ogʻir bezgak juda tez yomonlashishi mumkin. Isitma boshlanganidan keyin 24 soat ichida yordam soʻrash hayotni saqlab qolishi mumkin."
       },
       "sources": [
         {
           "id": "who-malaria",
-          "label": "Malaria fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bezgak haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         },
         {
           "id": "who-vectors",
-          "label": "Vector-borne diseases fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Vektorli kasalliklar haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
         }
       ]

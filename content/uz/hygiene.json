@@ -1,177 +1,176 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
   "slug": "hygiene",
-  "title": "Hygiene",
-  "description": "Simple everyday habits with soap, clean water, and safe kitchens that prevent hundreds of infections before they start.",
+  "title": "Gigiyena",
+  "description": "Sovun, toza suv va xavfsiz oshxona bilan bogʻliq oddiy kundalik odatlar yuzlab infeksiyalarning boshlanishidan oldin oldini oladi.",
   "icon": "droplets",
   "colorTheme": "mint",
   "order": 7,
   "topics": [
     {
       "slug": "handwashing-and-clean-water",
-      "title": "Handwashing and Clean Water",
-      "summary": "How clean hands, safe drinking water, and good sanitation protect entire families from stomach and breathing infections.",
+      "title": "Qoʻl yuvish va toza suv",
+      "summary": "Toza qoʻllar, xavfsiz ichimlik suvi va yaxshi sanitariya butun oilani oshqozon-ichak va nafas yoʻli infeksiyalaridan qanday himoya qiladi.",
       "readingTimeMinutes": 3,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Many germs that cause diarrhoea, cholera, typhoid, and respiratory infections are completely invisible to the eye. They travel easily on unwashed hands, unsafe water, and dirty surfaces.",
-        "Washing your hands well with soap and clean running water breaks that chain of germs. It is one of the simplest, lowest-cost, and most effective ways to stay healthy.",
-        "Using clean, covered storage for drinking water and keeping toilets clean and separate from water sources further protects your whole neighbourhood."
+        "Ich ketishi, vabo, ich terlama va nafas yoʻli infeksiyalarini keltirib chiqaradigan koʻp mikroblar koʻzga mutlaqo koʻrinmaydi. Ular yuvilmagan qoʻllar, xavfli suv va iflos yuzalar orqali oson tarqaladi.",
+        "Qoʻllarni sovun bilan toza oqar suvda yaxshilab yuvish bu mikroblar zanjirini uzadi. Bu sogʻlom qolishning eng oddiy, eng arzon va eng samarali usullaridan biri.",
+        "Ichimlik suvini toza, yopiq idishlarda saqlash hamda hojatxonalarni toza va suv manbalaridan uzoqda tutish butun mahallangizni yanada himoya qiladi."
       ],
       "keyTips": [
         {
-          "text": "Wash hands with soap and clean running water after using the toilet, after changing diapers, before preparing food, and before eating.",
+          "text": "Hojatxonadan keyin, taglik almashtirgandan keyin, ovqat tayyorlashdan oldin va ovqatlanishdan oldin qoʻllaringizni sovun bilan toza oqar suvda yuving.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "JSST: Ichimlik suvi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Scrub all parts of your hands — palms, backs of hands, between fingers, and under fingernails — then rinse and dry with a clean cloth or air dry.",
+          "text": "Qoʻlning barcha qismlarini — kaftlar, qoʻl orqasi, barmoqlar orasi va tirnoqlar ostini — ishqalang, soʻng chayib, toza mato bilan arting yoki havoda quriting.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "JSST: Sanitariya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "text": "If you are unsure whether water is safe to drink, boil it (let it reach a rolling boil) or use an approved water filter or treatment tablets.",
+          "text": "Suvni ichish xavfsizligiga ishonchingiz komil boʻlmasa, uni qaynating (yaxshilab qaynab chiqquncha) yoki tasdiqlangan suv filtri yoki zararsizlantiruvchi tabletkalardan foydalaning.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "JSST: Ichimlik suvi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Store drinking water in clean, covered containers with a narrow opening or tap so hands and cups do not dip inside.",
+          "text": "Ichimlik suvini ogʻzi tor yoki jumrakli toza, yopiq idishlarda saqlang, shunda qoʻl va piyolalar ichiga tushmaydi.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "JSST: Ichimlik suvi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Keep toilets clean and dispose of child waste safely into a toilet or latrine so flies and rain do not carry germs to food or water.",
+          "text": "Hojatxonalarni toza tuting va bola najasini hojatxona yoki ayvonchali hojatxonaga xavfsiz tashlang, shunda pashsha va yomgʻir mikroblarni ovqat yoki suvga olib bormaydi.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "JSST: Sanitariya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Clear, cool water is always safe to drink.",
-          "fact": "Harmful bacteria, viruses, and parasites are invisible. Even water that looks sparkling clear can carry germs if it has not been treated or protected.",
-          "sourceLabel": "WHO: Drinking-water",
+          "myth": "Tiniq, salqin suvni ichish har doim xavfsiz.",
+          "fact": "Zararli bakteriyalar, viruslar va parazitlar koʻzga koʻrinmaydi. Hatto billurdek tiniq suv ham zararsizlantirilmagan yoki himoyalanmagan boʻlsa, mikrob tashishi mumkin.",
+          "sourceLabel": "JSST: Ichimlik suvi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "myth": "Rinsing hands quickly with plain water is enough if they look clean.",
-          "fact": "Plain water leaves oily dirt and many germs behind. Soap lifts germs off your skin so water can wash them away.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Qoʻllar toza koʻrinsa, ularni oddiy suv bilan tez chayish kifoya.",
+          "fact": "Oddiy suv yogʻli kir va koʻp mikroblarni qoldiradi. Sovun mikroblarni teridan koʻchiradi, suv esa ularni yuvib ketadi.",
+          "sourceLabel": "JSST: Sanitariya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "myth": "Scented or very expensive soap kills far more germs than plain bar soap.",
-          "fact": "Ordinary bar or liquid soap works extremely well when you rub your hands thoroughly and rinse with clean water.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Xushboʻy yoki juda qimmat sovun oddiy kir sovundan koʻra ancha koʻp mikrob oʻldiradi.",
+          "fact": "Oddiy qattiq yoki suyuq sovun qoʻllarni yaxshilab ishqalab, toza suvda chaysangiz, juda yaxshi ishlaydi.",
+          "sourceLabel": "JSST: Sanitariya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "intro": "Uyingizda kimdadir suv yoki gigiyena bilan bogʻliq kasallik belgilari boʻlsa, klinikaga boring:",
         "signs": [
-          "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
-          "A fever that keeps rising after drinking unsafe water or eating suspicious food",
-          "Yellowing of the eyes or skin, or very dark urine",
-          "Skin sores, redness, or swelling that feels warm or gets worse"
+          "Tez-tez suvli ich ketishi, qorin sanchigʻi yoki takroriy qusish",
+          "Xavfli suv ichgandan yoki shubhali ovqat yegandan keyin koʻtarilib borayotgan isitma",
+          "Koʻz yoki terining sargʻayishi yoki siydikning juda toʻq rangda boʻlishi",
+          "Teridagi yaralar, qizarish yoki issiq boʻlib turgan yoki kuchayib borayotgan shish"
         ]
       },
       "sources": [
         {
           "id": "who-water",
-          "label": "Drinking-water fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Ichimlik suvi haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "id": "who-sanitation",
-          "label": "Sanitation fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Sanitariya haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ]
     },
     {
       "slug": "safe-food-handling",
-      "title": "Safe Food Handling",
-      "summary": "Five simple kitchen habits from WHO to prevent food poisoning and keep every home meal safe.",
+      "title": "Ovqatni xavfsiz tayyorlash",
+      "summary": "Ovqatdan zaharlanishning oldini oladigan va uy taomlarini xavfsiz saqlaydigan JSSTning beshta oddiy oshxona odati.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Unsafe food contaminated by harmful bacteria, viruses, parasites, or chemicals can cause more than 200 different illnesses — from mild stomach upset to serious infections.",
-        "Good news: almost all foodborne illnesses at home can be prevented with five simple habits recommended by the World Health Organization.",
-        "Those five keys are: keep clean, separate raw and cooked food, cook food thoroughly, keep food at safe temperatures, and use safe water and fresh raw ingredients."
+        "Zararli bakteriyalar, viruslar, parazitlar yoki kimyoviy moddalar bilan ifloslangan xavfli ovqat 200 dan ortiq turli kasalliklarga — yengil oshqozon buzilishidan ogʻir infeksiyalargacha — sabab boʻlishi mumkin.",
+        "Yaxshi xabar: uyda ovqat orqali yuqadigan deyarli barcha kasalliklarning oldini Jahon sogʻliqni saqlash tashkiloti tavsiya qilgan beshta oddiy odat bilan olish mumkin.",
+        "Ushbu beshta qoida: tozalikka rioya qiling, xom va pishgan ovqatni alohida saqlang, ovqatni yaxshilab pishiring, ovqatni xavfsiz haroratda saqlang, xavfsiz suv va yangi xom mahsulotlardan foydalaning."
       ],
       "keyTips": [
         {
-          "text": "Keep clean: wash your hands, knives, cutting boards, and kitchen counters well before and after touching food.",
+          "text": "Tozalikka rioya qiling: ovqatga tegishdan oldin va keyin qoʻllaringiz, pichoqlar, kesish taxtalari va oshxona stollarini yaxshilab yuving.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Separate raw and cooked food: keep raw meat, poultry, and fish away from ready-to-eat foods like salads, bread, or fruit.",
+          "text": "Xom va pishgan ovqatni alohida saqlang: xom goʻsht, parranda goʻshti va baliqni salat, non yoki meva kabi tayyor ovqatlardan uzoqda tuting.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Cook thoroughly: make sure meats, eggs, soups, and stews are cooked all the way through and steaming hot before serving.",
+          "text": "Yaxshilab pishiring: goʻsht, tuxum, shoʻrva va qaylalar dasturxonga tortishdan oldin toʻliq pishgan va bugʻ chiqib turadigan darajada issiq boʻlsin.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Keep food at safe temperatures: do not leave cooked food sitting out at room temperature for hours; refrigerate leftovers promptly and reheat thoroughly before eating.",
+          "text": "Ovqatni xavfsiz haroratda saqlang: pishgan ovqatni xona haroratida soatlab qoldirmang; qolgan ovqatni tezda muzlatgichga qoʻying va yeyishdan oldin yaxshilab isiting.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Use safe water and raw materials: wash fruits and vegetables with clean water, choose fresh foods, and check expiry dates on packaged items.",
+          "text": "Xavfsiz suv va mahsulotlardan foydalaning: meva va sabzavotlarni toza suvda yuving, yangi mahsulotlarni tanlang va qadoqlangan mahsulotlarning yaroqlilik muddatini tekshiring.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If food smells and looks fine, it is always safe to eat.",
-          "fact": "Many dangerous food germs do not change the smell, taste, or look of food at all. Proper cooking and temperature storage keep food safe.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Ovqatning hidi va koʻrinishi yaxshi boʻlsa, uni yeyish har doim xavfsiz.",
+          "fact": "Koʻp xavfli mikroblar ovqatning hidi, taʼmi yoki koʻrinishini umuman oʻzgartirmaydi. Ovqatni toʻgʻri pishirish va toʻgʻri haroratda saqlash uni xavfsiz qiladi.",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Washing raw chicken removes germs safely.",
-          "fact": "Splashing water actually spreads bacteria around the sink and nearby foods. Cooking chicken thoroughly is what kills the germs.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Xom tovuqni yuvish mikroblarni xavfsiz ketkazadi.",
+          "fact": "Sachragan suv aslida bakteriyalarni rakovina va yaqin atrofdagi ovqatlarga yoyadi. Mikroblarni faqat tovuqni yaxshilab pishirish oʻldiradi.",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Reheating spoiled leftovers kills everything dangerous.",
-          "fact": "Some bacteria leave heat-resistant toxins behind when food sits out too long. Throw out food you are unsure about.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Aynigan qolgan ovqatni qayta isitish barcha xavfli narsalarni oʻldiradi.",
+          "fact": "Ovqat uzoq vaqt ochiq qolganda baʼzi bakteriyalar issiqqa chidamli zaharlar qoldiradi. Ishonchingiz komil boʻlmagan ovqatni tashlab yuboring.",
+          "sourceLabel": "JSST: Oziq-ovqat xavfsizligi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "intro": "Ovqatdan zaharlanishga shubha qilsangiz va quyidagilarni sezsangiz, tibbiy yordamga murojaat qiling:",
         "signs": [
-          "High fever or severe belly cramps",
-          "Bloody stools or diarrhoea that lasts more than a couple of days",
-          "Repeated vomiting so you cannot keep fluids down",
-          "Signs of dehydration (dry mouth, dizziness, very little urine)",
-          "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+          "Yuqori isitma yoki kuchli qorin sanchigʻi",
+          "Qonli najas yoki bir-ikki kundan ortiq davom etadigan ich ketishi",
+          "Takroriy qusish tufayli suyuqlik ichda turmasligi",
+          "Suvsizlanish belgilari (ogʻiz qurishi, bosh aylanishi, siydik juda kam)",
+          "Homilador ayol, kichik bola, keksa odam yoki immuniteti zaif odamdagi belgilar"
         ]
       },
       "sources": [
         {
           "id": "who-food",
-          "label": "Food safety fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Oziq-ovqat xavfsizligi haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ]

@@ -18,14 +18,14 @@
       "localNames": [
         {
           "name": "Dogonyaro",
-          "language": "popular name in Nigeria (language not stated)",
-          "refersTo": "neem"
+          "language": "Nigeriyada keng tarqalgan nom (tili koʻrsatilmagan)",
+          "refersTo": "nim daraxti"
         }
       ],
       "factSources": [
         {
           "label": "JSST: bezgak haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -63,7 +63,7 @@
       "factSources": [
         {
           "label": "JSST: bezgak haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -88,17 +88,17 @@
       "factSources": [
         {
           "label": "JSST: COVID-19 haqidagi afsonalarni fosh etish",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
         },
         {
           "label": "NHS: qoʻlni toʻgʻri yuvish",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Buyuk Britaniya)",
           "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
         },
         {
           "label": "JSST: diareya kasalliklari haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
@@ -122,12 +122,12 @@
       "factSources": [
         {
           "label": "JSST: emlash nima?",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
         },
         {
           "label": "JSST: vaksinalar xavfsizligi",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
         }
       ],
@@ -151,7 +151,7 @@
       "factSources": [
         {
           "label": "NHS: insult belgilari",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Buyuk Britaniya)",
           "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
         }
       ],
@@ -190,12 +190,12 @@
       "factSources": [
         {
           "label": "JSST: diareya kasalliklari haqida maʼlumotnoma",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "label": "JSST: «Xavfsiz oziq-ovqatning beshta kaliti» qoʻllanmasi (PDF, ingliz tilida)",
-          "organization": "World Health Organization",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],

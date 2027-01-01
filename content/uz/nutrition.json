@@ -1,165 +1,164 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
   "slug": "nutrition",
-  "title": "Nutrition",
-  "description": "Clear, practical facts about nourishing foods, vitamins, and minerals — backed by public health guidance.",
+  "title": "Ovqatlanish",
+  "description": "Toʻyimli ovqatlar, vitaminlar va minerallar haqida tushunarli, amaliy faktlar — sogʻliqni saqlash tavsiyalariga asoslangan.",
   "icon": "apple",
   "colorTheme": "sage",
   "order": 2,
   "topics": [
     {
       "slug": "everyday-balanced-meals",
-      "title": "Everyday Balanced Meals",
-      "summary": "Simple building blocks for everyday meals using fruits, vegetables, beans, whole grains, and safe fats.",
+      "title": "Kundalik muvozanatli taomlar",
+      "summary": "Meva, sabzavot, dukkaklilar, butun donlar va foydali yogʻlar bilan kundalik taomlarning oddiy asoslari.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Good nutrition does not require expensive imported foods or complicated rules. A nourishing way of eating simply means enjoying a variety of everyday foods that give your body energy, strength, and protection against illness.",
-        "Local fruits, leafy greens, vegetables, beans, lentils, nuts, eggs, fish, and whole grains all work together to keep your heart, brain, muscles, and immune system working well.",
-        "Eating fewer heavily packaged foods high in salt and added sugar — and choosing clean water as your main drink — helps protect long-term health at every stage of life."
+        "Yaxshi ovqatlanish qimmat import mahsulotlar yoki murakkab qoidalarni talab qilmaydi. Toʻyimli ovqatlanish — bu tanangizga quvvat, kuch va kasalliklardan himoya beradigan turli kundalik ovqatlarni yeyish demakdir.",
+        "Mahalliy mevalar, bargli koʻkatlar, sabzavotlar, loviya, yasmiq, yongʻoqlar, tuxum, baliq va butun donlar birgalikda yuragingiz, miyangiz, mushaklaringiz va immunitetingizning yaxshi ishlashiga yordam beradi.",
+        "Tuz va qoʻshilgan shakar koʻp boʻlgan qadoqlangan mahsulotlarni kamroq yeyish va asosiy ichimlik sifatida toza suvni tanlash hayotning har bosqichida sogʻliqni uzoq muddat himoya qiladi."
       ],
       "keyTips": [
         {
-          "text": "Include a colourful mix of fruits and vegetables in your meals throughout the week, whether fresh, cooked, or locally grown.",
+          "text": "Hafta davomida taomlaringizga yangi, pishirilgan yoki mahalliy yetishtirilgan rang-barang meva va sabzavotlarni qoʻshing.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Add beans, lentils, peas, nuts, and whole grains like millet, oats, brown rice, or maize for steady energy and fibre.",
+          "text": "Barqaror quvvat va kletchatka uchun loviya, yasmiq, noʻxat, yongʻoqlar hamda tariq, suli, qoʻngʻir guruch yoki makkajoʻxori kabi butun donlarni qoʻshing.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Season meals with herbs, garlic, ginger, or spices so you can enjoy rich flavour while using less added salt and salty seasoning cubes.",
+          "text": "Taomlarga koʻkatlar, sarimsoq, zanjabil yoki ziravorlar qoʻshing, shunda kamroq tuz va shoʻr bulyon kublari bilan ham mazali boʻladi.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Drink safe, clean water more often than sweet fizzy drinks, packaged juices, or sweetened teas.",
+          "text": "Shirin gazli ichimliklar, qadoqlangan sharbatlar yoki shirin choydan koʻra xavfsiz, toza suvni koʻproq iching.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Cook with small amounts of unsaturated plant oils (such as groundnut, sunflower, olive, or soybean oil) rather than hard fats high in trans fats.",
+          "text": "Trans-yogʻlar koʻp boʻlgan qattiq yogʻlar oʻrniga ozgina toʻyinmagan oʻsimlik moyida (yeryongʻoq, kungaboqar, zaytun yoki soya moyi) pishiring.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Healthy food is always expensive and only found in supermarkets.",
-          "fact": "Everyday local staples like beans, leafy greens, seasonal fruits, groundnuts, sweet potatoes, and eggs are often affordable and packed with nutrients.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Sogʻlom ovqat har doim qimmat va faqat supermarketlarda topiladi.",
+          "fact": "Loviya, bargli koʻkatlar, mavsumiy mevalar, yeryongʻoq, batat va tuxum kabi kundalik mahalliy mahsulotlar koʻpincha arzon va oziq moddalarga boy.",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Packaged fruit juices are just as healthy as whole fruit.",
-          "fact": "Whole fruit contains fibre and natural nutrients that help your body use its sugar slowly. Packaged drinks often contain lots of added sugar with little fibre.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Qadoqlangan meva sharbatlari butun meva kabi foydali.",
+          "fact": "Butun mevada tanangizga shakarni sekin oʻzlashtirishga yordam beradigan kletchatka va tabiiy oziq moddalar bor. Qadoqlangan ichimliklarda koʻpincha qoʻshilgan shakar koʻp, kletchatka esa kam.",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Sea salt or pink salt is completely harmless compared to regular salt.",
-          "fact": "All types of salt contain sodium. Eating too much sodium from any type of salt can raise blood pressure over time.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Dengiz tuzi yoki pushti tuz oddiy tuzga nisbatan mutlaqo zararsiz.",
+          "fact": "Tuzning barcha turlarida natriy bor. Har qanday tuzdan haddan tashqari koʻp natriy isteʼmol qilish vaqt oʻtishi bilan qon bosimini oshirishi mumkin.",
+          "sourceLabel": "JSST: Sogʻlom ovqatlanish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "intro": "Quyidagi hollarda shifokor, hamshira yoki dietolog bilan gaplashing:",
         "signs": [
-          "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
-          "You feel tired, dizzy, or weak for weeks even when eating regularly",
-          "A child seems unusually slow to grow or loses interest in eating",
-          "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+          "Qandli diabet, yuqori qon bosimi, buyrak kasalligi yoki oziq-ovqat allergiyasi kabi kasalligingiz boʻlsa va sizga mos ovqatlanish maslahati kerak boʻlsa",
+          "Muntazam ovqatlansangiz ham haftalab charchoq, bosh aylanishi yoki holsizlik his qilsangiz",
+          "Bola gʻayrioddiy sekin oʻsayotgandek tuyulsa yoki ovqatga qiziqishi yoʻqolsa",
+          "Muayyan ovqatlardan keyin qorin ogʻrigʻi, qusish yoki ich ketishi boʻlsa"
         ]
       },
       "sources": [
         {
           "id": "who-diet",
-          "label": "Healthy diet fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Sogʻlom ovqatlanish haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ]
     },
     {
       "slug": "understanding-iron-and-anaemia",
-      "title": "Iron and Anaemia",
-      "summary": "Why your body needs iron to carry oxygen, common signs of low iron, and simple foods that help your body absorb it.",
+      "title": "Temir va kamqonlik",
+      "summary": "Nega tanangizga kislorod tashish uchun temir kerak, temir yetishmasligining keng tarqalgan belgilari va uni oʻzlashtirishga yordam beradigan oddiy ovqatlar.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Iron is a mineral your body uses to make red blood cells. Those blood cells carry oxygen from your lungs to every part of your body, giving you energy to think, learn, work, and play.",
-        "When your body does not have enough healthy red blood cells or haemoglobin, it is called anaemia. Anaemia is very common, especially among young children, teenage girls, and pregnant women.",
-        "People with anaemia may feel unusually tired, weak, dizzy, or short of breath easily. Because many things can cause anaemia — including low iron, infections, or malaria — a simple blood test at a clinic is the best way to know for sure."
+        "Temir — tanangiz qizil qon hujayralarini yasash uchun foydalanadigan mineral. Bu hujayralar kislorodni oʻpkadan tananing har bir qismiga olib boradi va sizga oʻylash, oʻrganish, ishlash va oʻynash uchun quvvat beradi.",
+        "Tanada sogʻlom qizil qon hujayralari yoki gemoglobin yetarli boʻlmasa, bu kamqonlik (anemiya) deyiladi. Kamqonlik juda keng tarqalgan, ayniqsa kichik bolalar, oʻsmir qizlar va homilador ayollar orasida.",
+        "Kamqonligi bor odamlar gʻayrioddiy charchoq, holsizlik, bosh aylanishini his qilishi yoki tez hansirashi mumkin. Kamqonlikka koʻp narsa — temir yetishmasligi, infeksiyalar yoki bezgak — sabab boʻlgani uchun aniq bilishning eng yaxshi yoʻli klinikada oddiy qon tahlili."
       ],
       "keyTips": [
         {
-          "text": "Eat iron-rich foods regularly, such as beans, lentils, dark leafy greens, eggs, fish, liver, or lean meat.",
+          "text": "Loviya, yasmiq, toʻq yashil bargli koʻkatlar, tuxum, baliq, jigar yoki yogʻsiz goʻsht kabi temirga boy ovqatlarni muntazam yeng.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Pair plant-based iron foods (like beans and greens) with vitamin C foods such as oranges, mangoes, tomatoes, or peppers to help your body absorb more iron.",
+          "text": "Tanangiz koʻproq temir oʻzlashtirishi uchun oʻsimlik temir manbalarini (loviya va koʻkatlar kabi) apelsin, mango, pomidor yoki qalampir kabi C vitaminiga boy ovqatlar bilan birga yeng.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "If you are pregnant or have heavy monthly periods, ask your health worker whether iron and folic acid tablets are right for you.",
+          "text": "Homilador boʻlsangiz yoki hayz koʻp kelsa, temir va foliy kislotasi tabletkalari sizga mos-mosligini tibbiyot xodimidan soʻrang.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Prevent infections that can contribute to anaemia, such as malaria and intestinal worms, by using mosquito nets and practising good hygiene.",
+          "text": "Chivin toʻridan foydalanib va gigiyenaga rioya qilib, kamqonlikka olib kelishi mumkin boʻlgan bezgak va ichak gijjalari kabi infeksiyalarning oldini oling.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Feeling exhausted all the time is just laziness or normal life.",
-          "fact": "Ongoing tiredness, dizziness, or pale inner eyelids can be signs of anaemia — a treatable medical condition that a clinic can check quickly.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Doim holdan toyib yurish shunchaki dangasalik yoki oddiy hayot.",
+          "fact": "Doimiy charchoq, bosh aylanishi yoki ichki qovoqlarning oqarishi kamqonlik belgisi boʻlishi mumkin — bu klinikada tez tekshiriladigan va davolanadigan tibbiy holat.",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Only people who eat very little can get anaemia.",
-          "fact": "Anaemia can happen even when you eat full meals if foods are low in iron, if your body has trouble absorbing it, or because of blood loss or infections like malaria.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Kamqonlik faqat juda kam ovqat yeydiganlarda boʻladi.",
+          "fact": "Toʻyib ovqatlansangiz ham kamqonlik boʻlishi mumkin: agar ovqatda temir kam boʻlsa, tanangiz uni yaxshi oʻzlashtirmasa yoki qon yoʻqotish yoki bezgak kabi infeksiyalar sababli.",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Everyone should take strong iron pills without asking a doctor.",
-          "fact": "Too much iron can be harmful, especially for children or people with certain blood conditions. Always check with a health worker before taking supplements.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Hamma shifokordan soʻramasdan kuchli temir tabletkalarini ichishi kerak.",
+          "fact": "Haddan tashqari koʻp temir zararli boʻlishi mumkin, ayniqsa bolalar yoki baʼzi qon kasalliklari bor odamlar uchun. Qoʻshimchalar ichishdan oldin har doim tibbiyot xodimi bilan maslahatlashing.",
+          "sourceLabel": "JSST: Kamqonlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic for a check-up if you notice:",
+        "intro": "Quyidagilarni sezsangiz, koʻrikdan oʻtish uchun klinikaga boring:",
         "signs": [
-          "Constant tiredness or weakness that does not improve with rest",
-          "Dizziness, frequent headaches, or feeling faint when standing up",
-          "Shortness of breath during everyday activities",
-          "Very pale skin, lips, gums, or inside of the lower eyelids",
-          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+          "Dam olgandan keyin ham oʻtmaydigan doimiy charchoq yoki holsizlik",
+          "Bosh aylanishi, tez-tez bosh ogʻrigʻi yoki turganda hushdan ketay deyish",
+          "Kundalik ishlarda hansirash",
+          "Teri, lablar, milklar yoki pastki qovoqlar ichining juda oqarishi",
+          "Yurakning tez yoki qattiq urishi yoki koʻkrak ogʻrigʻi (zudlik bilan yordam soʻrang)"
         ]
       },
       "sources": [
         {
           "id": "who-anaemia",
-          "label": "Anaemia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Kamqonlik haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ]

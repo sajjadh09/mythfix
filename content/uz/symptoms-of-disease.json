@@ -1,181 +1,180 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
   "slug": "symptoms-of-disease",
-  "title": "Symptoms of Disease",
-  "description": "Learn how to recognize important body signals and red-flag warning signs so you know when home care is enough and when to get urgent help.",
+  "title": "Kasallik belgilari",
+  "description": "Tananing muhim signallari va xavfli ogohlantiruvchi belgilarni tanishni oʻrganing, shunda uyda parvarish qachon yetarli va qachon shoshilinch yordam kerakligini bilasiz.",
   "icon": "activity",
   "colorTheme": "coral",
   "order": 6,
   "topics": [
     {
       "slug": "fever-and-warning-signs",
-      "title": "Fever and Serious Warning Signs",
-      "summary": "What a fever really means, safe comfort steps at home, and the warning signs that call for urgent medical care.",
+      "title": "Isitma va jiddiy xavfli belgilar",
+      "summary": "Isitma aslida nimani anglatadi, uyda xavfsiz parvarish qadamlari va shoshilinch tibbiy yordam talab qiladigan xavfli belgilar.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A fever is a temporary rise in body temperature. It is not a disease by itself — it is a signal that your body's immune system is working to fight an infection.",
-        "Many mild fevers come from common viral infections and improve with rest, fluids, and simple care. Other times, a fever can be the first sign of malaria, pneumonia, typhoid, or a serious infection called sepsis.",
-        "Instead of looking only at a thermometer number, always pay close attention to how the person looks, breathes, drinks, and responds."
+        "Isitma — tana haroratining vaqtincha koʻtarilishi. Bu oʻz-oʻzidan kasallik emas — bu tanangizning immun tizimi infeksiyaga qarshi kurashayotganining signali.",
+        "Koʻp yengil isitmalar oddiy virusli infeksiyalardan kelib chiqadi va dam olish, suyuqlik va oddiy parvarish bilan yaxshilanadi. Boshqa hollarda isitma bezgak, zotiljam, ich terlama yoki sepsis deb ataladigan jiddiy infeksiyaning birinchi belgisi boʻlishi mumkin.",
+        "Faqat termometrdagi raqamga qarash oʻrniga, har doim odamning koʻrinishi, nafas olishi, ichishi va javob berishiga diqqat bilan eʼtibor bering."
       ],
       "keyTips": [
         {
-          "text": "Offer plenty of clean fluids often, because fever makes the body lose water faster.",
+          "text": "Tez-tez koʻp toza suyuqlik bering, chunki isitmada tana suvni tezroq yoʻqotadi.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "JSST: Sepsis",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "text": "Keep the person comfortably dressed in light clothing in a cool, airy room — do not wrap someone with a high fever in heavy blankets.",
+          "text": "Odamni salqin, havosi yaxshi xonada yengil, qulay kiyimda saqlang — yuqori isitmasi bor odamni qalin adyollarga oʻramang.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "JSST: Zotiljam",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Check breathing in children with fever and cough — fast breathing or the lower chest pulling in when they breathe in is a warning sign of pneumonia.",
+          "text": "Isitmasi va yoʻtali bor bolalarning nafasini tekshiring — tez nafas olish yoki nafas olganda koʻkrakning pastki qismi ichiga tortilishi zotiljamning xavfli belgisidir.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "JSST: Zotiljam",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Watch for signs of sepsis — a life-threatening emergency where the body reacts dangerously to infection, causing confusion, fast breathing, or clammy skin.",
+          "text": "Sepsis belgilarini kuzating — bu tana infeksiyaga xavfli javob berib, es-hushning chalkashishi, tez nafas olish yoki sovuq, nam teriga olib keladigan hayot uchun xavfli holat.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "JSST: Sepsis",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "A fever should be 'sweated out' under thick blankets.",
-          "fact": "Heavy blankets trap heat and can make someone feel much worse or dehydrated. Light clothes and clean fluids help the body stay safer and more comfortable.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Isitmani qalin adyollar ostida «terlatib chiqarish» kerak.",
+          "fact": "Qalin adyollar issiqlikni ushlab qoladi va odamni ancha yomonlashtirishi yoki suvsizlantirishi mumkin. Yengil kiyim va toza suyuqliklar tanani xavfsizroq va qulayroq saqlashga yordam beradi.",
+          "sourceLabel": "JSST: Sepsis",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "myth": "A fever always means you must start antibiotics right away.",
-          "fact": "Many fevers are caused by viruses or malaria, where antibiotics do not work. A health worker should find the cause first.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "Isitma har doim darhol antibiotik boshlash kerakligini bildiradi.",
+          "fact": "Koʻp isitmalarga antibiotiklar taʼsir qilmaydigan viruslar yoki bezgak sabab boʻladi. Avval tibbiyot xodimi sababni aniqlashi kerak.",
+          "sourceLabel": "JSST: Mikroblarga qarshi dorilarga chidamlilik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "If the temperature drops briefly, the serious illness is gone.",
-          "fact": "Fever medicine can lower temperature temporarily without curing the underlying illness. Always watch breathing, alertness, and drinking.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Harorat qisqa vaqtga tushsa, jiddiy kasallik oʻtib ketgan boʻladi.",
+          "fact": "Isitma tushiruvchi dori asosiy kasallikni davolamasdan haroratni vaqtincha tushirishi mumkin. Har doim nafas olish, hushyorlik va ichishni kuzating.",
+          "sourceLabel": "JSST: Sepsis",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "intro": "Isitma bilan birga quyidagi belgilardan biri boʻlsa, darhol shoshilinch tibbiy yordamga murojaat qiling:",
         "signs": [
-          "Any fever in a newborn baby under 3 months old",
-          "Fast breathing, difficulty breathing, or lower chest pulling in",
-          "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
-          "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
-          "Seizures (fits), repeated vomiting, or inability to drink fluids",
-          "A fever lasting more than 3 days without a clear, mild cause"
+          "3 oylikdan kichik yangi tugʻilgan chaqaloqdagi har qanday isitma",
+          "Tez nafas olish, nafas olish qiyinligi yoki koʻkrakning pastki qismi ichiga tortilishi",
+          "Es-hushning chalkashishi, tilning gʻoʻldirashi, kuchli bosh ogʻrigʻi, boʻyin qotishi yoki uygʻonish qiyinligi",
+          "Oqargan, marmarsimon yoki dogʻ-dogʻ teri yoki bosganda yoʻqolmaydigan toshma",
+          "Tutqanoq, takroriy qusish yoki suyuqlik icha olmaslik",
+          "Aniq, yengil sababsiz 3 kundan ortiq davom etadigan isitma"
         ],
-        "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
+        "urgentNote": "Ichki sezgingizga ishoning — agar odam jiddiy betob koʻrinsa, yordam soʻrashni kechiktirmang."
       },
       "sources": [
         {
           "id": "who-sepsis",
-          "label": "Sepsis fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Sepsis haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
           "id": "who-pneumonia",
-          "label": "Pneumonia in children fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bolalardagi zotiljam haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Mikroblarga qarshi dorilarga chidamlilik haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "diarrhoea-and-dehydration",
-      "title": "Diarrhoea and Dehydration",
-      "summary": "Why replacing lost water and salts saves lives during diarrhoea, and how to spot dehydration early in children and adults.",
+      "title": "Ich ketishi va suvsizlanish",
+      "summary": "Nega ich ketishida yoʻqotilgan suv va tuzlarni qayta tiklash hayotni saqlab qoladi va bolalar va kattalarda suvsizlanishni qanday erta aniqlash mumkin.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Diarrhoea means passing loose or watery stools three or more times in a day. It is usually caused by an infection spread through unsafe drinking water, contaminated food, or poor hand hygiene.",
-        "The biggest danger of diarrhoea is dehydration — losing too much water and essential salts from the body. Young children and older adults can become dehydrated very quickly.",
-        "Most cases can be treated safely and effectively with oral rehydration salts (ORS) mixed in clean water, plus regular feeding and zinc supplements for children when advised by a health worker."
+        "Ich ketishi (diareya) — kuniga uch yoki undan koʻp marta suyuq yoki suvli najas chiqishi. Odatda u xavfli ichimlik suvi, ifloslangan ovqat yoki qoʻl gigiyenasining yomonligi orqali yuqadigan infeksiyadan kelib chiqadi.",
+        "Ich ketishining eng katta xavfi — suvsizlanish, yaʼni tanadan juda koʻp suv va muhim tuzlarning yoʻqolishi. Kichik bolalar va keksalar juda tez suvsizlanishi mumkin.",
+        "Aksariyat holatlarni toza suvda eritilgan ogʻiz orqali regidratatsiya tuzlari (ORT) bilan, shuningdek muntazam ovqatlantirish va tibbiyot xodimi maslahat bersa, bolalarga rux qoʻshimchalari bilan xavfsiz va samarali davolash mumkin."
       ],
       "keyTips": [
         {
-          "text": "Give oral rehydration salts (ORS) mixed with safe, clean water after every loose stool to replace lost water and salts.",
+          "text": "Yoʻqotilgan suv va tuzlarni tiklash uchun har bir suyuq najasdan keyin xavfsiz, toza suvda eritilgan ogʻiz orqali regidratatsiya tuzlarini (ORT) bering.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Keep breastfeeding babies and keep offering regular nourishing food to older children and adults during recovery.",
+          "text": "Tuzalish davrida chaqaloqlarni emizishni davom ettiring, kattaroq bolalar va kattalarga odatdagi toʻyimli ovqatni berishda davom eting.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Ask a clinic about zinc tablets for children with diarrhoea — zinc helps shorten the illness and keeps future episodes milder.",
+          "text": "Ich ketishi boʻlgan bolalar uchun rux tabletkalari haqida klinikadan soʻrang — rux kasallikni qisqartirishga yordam beradi va keyingi holatlarni yengillashtiradi.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Prevent diarrhoea with safe drinking water, handwashing with soap, clean toilets, and rotavirus vaccination for babies.",
+          "text": "Xavfsiz ichimlik suvi, qoʻllarni sovun bilan yuvish, toza hojatxonalar va chaqaloqlarni rotavirusga qarshi emlash orqali ich ketishining oldini oling.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Stop giving water and food so the diarrhoea will dry up.",
-          "fact": "Stopping fluids is dangerous and can cause deadly dehydration. Keep replacing fluids with ORS and continue gentle feeding.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Ich ketishi toʻxtashi uchun suv va ovqat berishni toʻxtating.",
+          "fact": "Suyuqlik berishni toʻxtatish xavfli va oʻlimga olib keladigan suvsizlanishga sabab boʻlishi mumkin. Suyuqlikni ORT bilan tiklashda va yengil ovqatlantirishda davom eting.",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Sweet fizzy drinks or energy drinks are just as good as ORS.",
-          "fact": "Fizzy drinks have too much sugar and the wrong balance of salts, which can actually pull more water into the gut and worsen diarrhoea.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Shirin gazli yoki energetik ichimliklar ORT kabi yaxshi.",
+          "fact": "Gazli ichimliklarda shakar juda koʻp va tuzlar muvozanati notoʻgʻri, bu esa ichakka yana koʻproq suv tortib, ich ketishini kuchaytirishi mumkin.",
+          "sourceLabel": "JSST: Diareya kasalliklari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Typhoid and all stomach bugs look identical and need home leftover pills.",
-          "fact": "A clinic should evaluate persistent fever with stomach illness (like typhoid) so the right tested treatment is used safely.",
-          "sourceLabel": "WHO: Typhoid",
+          "myth": "Ich terlama va barcha oshqozon kasalliklari bir xil boʻladi va uyda qolgan tabletkalar bilan davolanadi.",
+          "fact": "Oshqozon kasalligi bilan kechadigan uzoq davom etadigan isitmani (masalan, ich terlamada) klinika baholashi kerak, shunda toʻgʻri, tekshirilgan davolash xavfsiz qoʻllanadi.",
+          "sourceLabel": "JSST: Ich terlama",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "intro": "Suvsizlanish yoki ogʻir infeksiya belgilari boʻlsa, darhol tibbiyot muassasasiga boring:",
         "signs": [
-          "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
-          "Little or no urine for several hours, or very dark yellow urine",
-          "Unusual sleepiness, irritability, dizziness, or confusion",
-          "Blood in the stool or a high fever alongside diarrhoea",
-          "Constant vomiting that makes it impossible to keep ORS down",
-          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+          "Ogʻizning juda qurishi, koʻzlarning ichga botishi, koʻz yoshisiz yigʻlash yoki haddan tashqari chanqoq",
+          "Bir necha soat davomida siydik kam yoki umuman yoʻq, yoki siydik juda toʻq sariq",
+          "Gʻayrioddiy uyquchanlik, jizzakilik, bosh aylanishi yoki es-hushning chalkashishi",
+          "Najasda qon yoki ich ketishi bilan birga yuqori isitma",
+          "ORT ichda turmaydigan darajada doimiy qusish",
+          "Bir necha kundan ortiq (juda kichik chaqaloqda 1 kundan ortiq) davom etadigan ich ketishi"
         ]
       },
       "sources": [
         {
           "id": "who-diarrhoea",
-          "label": "Diarrhoeal disease fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Diareya kasalliklari haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "id": "who-typhoid",
-          "label": "Typhoid fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Ich terlama haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ]

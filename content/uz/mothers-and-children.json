@@ -1,186 +1,185 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
   "slug": "mothers-and-children",
-  "title": "Mothers and Children",
-  "description": "Trusted care tips for pregnancy, newborns, and growing children — written simply for parents and caregivers.",
+  "title": "Onalar va bolalar",
+  "description": "Homiladorlik, yangi tugʻilgan chaqaloqlar va oʻsayotgan bolalar parvarishi boʻyicha ishonchli maslahatlar — ota-onalar va parvarishlovchilar uchun sodda tilda.",
   "icon": "baby",
   "colorTheme": "rose",
   "order": 4,
   "topics": [
     {
       "slug": "safe-pregnancy-care",
-      "title": "Staying Well During Pregnancy",
-      "summary": "Why regular clinic visits, rest, safe birth planning, and knowing warning signs protect both mother and baby.",
+      "title": "Homiladorlik davrida sogʻlom boʻlish",
+      "summary": "Nega klinikaga muntazam borish, dam olish, xavfsiz tugʻruqni rejalashtirish va xavfli belgilarni bilish ona va bolani himoya qiladi.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Most pregnancies go smoothly, and regular care from a trained midwife, nurse, or doctor helps catch small problems before they become serious.",
-        "During check-ups, health workers check blood pressure, test for anaemia and infections, offer safe vaccines, and help families plan a safe delivery with skilled care.",
-        "Knowing the warning signs during pregnancy and after birth helps mothers and families get fast help when it matters most."
+        "Koʻpchilik homiladorlik muammosiz kechadi, malakali doya, hamshira yoki shifokorning muntazam kuzatuvi esa kichik muammolarni jiddiylashmasdan oldin aniqlashga yordam beradi.",
+        "Koʻriklarda tibbiyot xodimlari qon bosimini oʻlchaydi, kamqonlik va infeksiyalarni tekshiradi, xavfsiz emlashlarni taklif qiladi va oilalarga malakali yordam bilan xavfsiz tugʻruqni rejalashtirishda yordam beradi.",
+        "Homiladorlik paytida va tugʻruqdan keyingi xavfli belgilarni bilish onalar va oilalarga eng kerakli paytda tez yordam olishga yordam beradi."
       ],
       "keyTips": [
         {
-          "text": "Attend all recommended antenatal check-ups, starting as early in pregnancy as you can.",
+          "text": "Tavsiya etilgan barcha homiladorlik koʻriklariga boring va ularni iloji boricha erta boshlang.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Have your blood pressure checked at every visit, because high blood pressure during pregnancy (pre-eclampsia) needs early medical care.",
+          "text": "Har bir koʻrikda qon bosimingizni oʻlchating, chunki homiladorlikdagi yuqori qon bosimi (preeklampsiya) erta tibbiy yordamni talab qiladi.",
           "sourceId": "who-preeclampsia",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "sourceLabel": "JSST: Preeklampsiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "text": "Take only medicines, vitamins, or iron/folic acid supplements approved by your doctor or midwife.",
+          "text": "Faqat shifokor yoki doya tasdiqlagan dorilar, vitaminlar yoki temir/foliy kislotasi qoʻshimchalarini iching.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Plan ahead to give birth at a clinic or with a skilled birth attendant, and arrange transport in case labour starts suddenly.",
+          "text": "Klinikada yoki malakali doya bilan tugʻishni oldindan rejalashtiring va toʻlgʻoq toʻsatdan boshlansa, transportni tayyorlab qoʻying.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Go for postnatal check-ups after delivery as well — the weeks after birth are just as important for a mother's recovery and wellbeing.",
+          "text": "Tugʻruqdan keyin ham koʻriklarga boring — tugʻruqdan keyingi haftalar onaning tiklanishi va farovonligi uchun xuddi shunday muhim.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If a pregnant woman feels fine, she does not need clinic check-ups.",
-          "fact": "Serious conditions like high blood pressure or anaemia can have few early signs. Check-ups spot them early while they are easy to treat.",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "myth": "Homilador ayol oʻzini yaxshi his qilsa, unga klinika koʻriklari kerak emas.",
+          "fact": "Yuqori qon bosimi yoki kamqonlik kabi jiddiy holatlar dastlab deyarli belgi bermasligi mumkin. Koʻriklar ularni davolash oson boʻlgan paytda erta aniqlaydi.",
+          "sourceLabel": "JSST: Preeklampsiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "myth": "Unproven herbal mixtures are always safe during pregnancy because they are natural.",
-          "fact": "Even natural herbs can contain strong chemicals that may harm a mother or baby. Always ask a midwife or doctor before taking anything.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Tekshirilmagan oʻtli aralashmalar tabiiy boʻlgani uchun homiladorlikda har doim xavfsiz.",
+          "fact": "Hatto tabiiy oʻtlarda ham ona yoki bolaga zarar yetkazishi mumkin boʻlgan kuchli moddalar boʻlishi mumkin. Biror narsa ichishdan oldin har doim doya yoki shifokordan soʻrang.",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "myth": "Once the baby is born safely, the mother no longer needs medical care.",
-          "fact": "Complications like heavy bleeding, infections, or postnatal depression can happen after delivery. Follow-up visits protect the mother's life and health.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Chaqaloq sogʻ-salomat tugʻilgach, onaga endi tibbiy yordam kerak emas.",
+          "fact": "Tugʻruqdan keyin kuchli qon ketishi, infeksiyalar yoki tugʻruqdan keyingi depressiya kabi asoratlar boʻlishi mumkin. Keyingi koʻriklar onaning hayoti va sogʻligʻini himoya qiladi.",
+          "sourceLabel": "JSST: Onalar oʻlimi",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital immediately during pregnancy or after birth if there is:",
+        "intro": "Homiladorlik paytida yoki tugʻruqdan keyin quyidagilar boʻlsa, darhol klinika yoki kasalxonaga boring:",
         "signs": [
-          "Any vaginal bleeding or leaking fluid",
-          "A severe headache that does not go away, blurred vision, or seeing spots",
-          "Sudden swelling of the face or hands",
-          "Severe belly pain or high fever",
-          "Noticeably less movement from the baby",
-          "Trouble breathing, chest pain, or seizures"
+          "Qindan har qanday qon ketishi yoki suyuqlik oqishi",
+          "Oʻtib ketmaydigan kuchli bosh ogʻrigʻi, koʻrishning xiralashishi yoki koʻz oldida dogʻlar",
+          "Yuz yoki qoʻllarning toʻsatdan shishishi",
+          "Kuchli qorin ogʻrigʻi yoki yuqori isitma",
+          "Chaqaloq sezilarli darajada kam qimirlashi",
+          "Nafas olish qiyinligi, koʻkrak ogʻrigʻi yoki tutqanoq"
         ]
       },
       "sources": [
         {
           "id": "who-maternal",
-          "label": "Maternal mortality fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Onalar oʻlimi haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
           "id": "who-preeclampsia",
-          "label": "Pre-eclampsia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Preeklampsiya haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         }
       ]
     },
     {
       "slug": "feeding-babies-and-young-children",
-      "title": "Feeding Babies and Young Children",
-      "summary": "WHO guidance on breastfeeding in the first 6 months and adding safe, nourishing family foods as babies grow.",
+      "title": "Chaqaloqlar va kichik bolalarni ovqatlantirish",
+      "summary": "Dastlabki 6 oyda ona suti bilan boqish va chaqaloq oʻsgan sari xavfsiz, toʻyimli oilaviy taomlarni qoʻshish boʻyicha JSST tavsiyalari.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A baby's first two years are a special time of fast brain and body growth. Breast milk gives newborns all the nourishment and gentle germ protection they need in the early months.",
-        "WHO recommends starting breastfeeding within the first hour after birth and giving only breast milk (no water or other drinks) for the first 6 months of life.",
-        "At 6 months, babies are ready to keep breastfeeding while slowly trying safe, soft, nourishing foods such as mashed fruits, vegetables, beans, eggs, fish, and grains."
+        "Chaqaloqning dastlabki ikki yili miya va tananing tez oʻsadigan alohida davri. Ona suti yangi tugʻilgan chaqaloqqa dastlabki oylarda kerak boʻlgan barcha oziq va mikroblardan yumshoq himoyani beradi.",
+        "JSST emizishni tugʻruqdan keyingi birinchi soat ichida boshlashni va hayotning dastlabki 6 oyida faqat ona suti (suv yoki boshqa ichimliklarsiz) berishni tavsiya qiladi.",
+        "6 oyligida chaqaloqlar emishni davom ettirib, asta-sekin pyure qilingan meva, sabzavot, dukkaklilar, tuxum, baliq va don kabi xavfsiz, yumshoq, toʻyimli ovqatlarni tatib koʻrishga tayyor boʻladi."
       ],
       "keyTips": [
         {
-          "text": "Start breastfeeding within 1 hour of birth when possible — the first thick milk (colostrum) is rich in natural protection against infection.",
+          "text": "Iloji boʻlsa, tugʻilgandan keyin 1 soat ichida emizishni boshlang — birinchi quyuq sut (ogʻiz suti) infeksiyalardan tabiiy himoyaga boy.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Give only breast milk for the first 6 months. Breast milk already contains all the water a healthy baby needs, even in hot weather.",
+          "text": "Dastlabki 6 oyda faqat ona suti bering. Ona sutida issiq havoda ham sogʻlom chaqaloqqa kerak boʻlgan barcha suv bor.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "At 6 months, introduce safe, soft, nourishing foods alongside continued breastfeeding.",
+          "text": "6 oyligida emizishni davom ettirgan holda xavfsiz, yumshoq, toʻyimli ovqatlarni kiriting.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Keep spoons, bowls, hands, and food clean when preparing baby meals to help prevent diarrhoea and infections.",
+          "text": "Ich ketishi va infeksiyalarning oldini olish uchun chaqaloq ovqatini tayyorlashda qoshiq, kosa, qoʻl va ovqatni toza tuting.",
           "sourceId": "who-child-mortality",
-          "sourceLabel": "WHO: Child mortality (under 5)",
+          "sourceLabel": "JSST: Bolalar oʻlimi (5 yoshgacha)",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         },
         {
-          "text": "Support breastfeeding mothers with rest, kindness, help at home, and good care — if breastfeeding hurts or feels hard, ask a nurse or midwife for help.",
+          "text": "Emizikli onalarni dam olish, mehribonlik, uy ishlarida yordam va yaxshi parvarish bilan qoʻllab-quvvatlang — emizish ogʻriqli yoki qiyin boʻlsa, hamshira yoki doyadan yordam soʻrang.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Newborn babies need plain water or herbal tea in hot weather.",
-          "fact": "Breast milk is mostly water and keeps babies well hydrated. Giving water or tea before 6 months can bring germs and fill a baby's small tummy instead of milk.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Issiq havoda yangi tugʻilgan chaqaloqlarga oddiy suv yoki oʻt choyi kerak.",
+          "fact": "Ona sutining asosiy qismi suvdan iborat va chaqaloqning suvsizlanishiga yoʻl qoʻymaydi. 6 oygacha suv yoki choy berish mikrob olib kirishi va chaqaloqning kichik qornini sut oʻrniga toʻldirishi mumkin.",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "The yellowish first milk (colostrum) is dirty and should be thrown away.",
-          "fact": "Colostrum is safe and precious — it works like a baby's first natural shield against germs and helps the newborn's gut mature.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Sargʻish birinchi sut (ogʻiz suti) iflos va uni sogʻib tashlash kerak.",
+          "fact": "Ogʻiz suti xavfsiz va juda qimmatli — u chaqaloqning mikroblarga qarshi birinchi tabiiy qalqoni boʻlib, yangi tugʻilgan chaqaloq ichaklarining yetilishiga yordam beradi.",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "Babies should stop breastfeeding as soon as they start solid foods at 6 months.",
-          "fact": "WHO recommends continuing breastfeeding alongside safe family foods up to 2 years of age or beyond, if mother and child both want to.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Chaqaloq 6 oyligida qattiq ovqat yeya boshlashi bilan emishni toʻxtatishi kerak.",
+          "fact": "JSST ona va bola xohlasa, xavfsiz oilaviy taomlar bilan birga emizishni 2 yoshgacha yoki undan ham uzoqroq davom ettirishni tavsiya qiladi.",
+          "sourceLabel": "JSST: Chaqaloqlar va kichik bolalarni ovqatlantirish",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Take a baby or young child to a health worker right away if they:",
+        "intro": "Chaqaloq yoki kichik bolada quyidagilar boʻlsa, darhol tibbiyot xodimiga olib boring:",
         "signs": [
-          "Are too sleepy or weak to wake up for feeds, or refuse to drink",
-          "Vomit everything they eat or drink",
-          "Have a fever (especially any fever in a newborn under 3 months old)",
-          "Have fast or difficult breathing, or their chest pulls in when breathing",
-          "Have very few wet diapers or signs of dehydration",
-          "Have a seizure (fit)"
+          "Emish uchun uygʻona olmaydigan darajada uyquchan yoki holsiz boʻlsa yoki ichishdan bosh tortsa",
+          "Yegan yoki ichgan hamma narsasini qusib tashlasa",
+          "Isitmasi boʻlsa (ayniqsa 3 oylikdan kichik chaqaloqdagi har qanday isitma)",
+          "Tez yoki qiyin nafas olsa yoki nafas olganda koʻkragi ichiga tortilsa",
+          "Taglik juda kam hoʻllansa yoki suvsizlanish belgilari boʻlsa",
+          "Tutqanoq boʻlsa"
         ]
       },
       "sources": [
         {
           "id": "who-iycf",
-          "label": "Infant and young child feeding fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Chaqaloqlar va kichik bolalarni ovqatlantirish haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
           "id": "who-child-mortality",
-          "label": "Child mortality (under 5 years) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Bolalar oʻlimi (5 yoshgacha) haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         }
       ]

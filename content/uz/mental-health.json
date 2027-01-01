@@ -1,8 +1,7 @@
 {
-  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Uzbek (uz) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
-  "title": "Mental Health",
-  "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
+  "title": "Ruhiy salomatlik",
+  "description": "Hissiyotlar, stress va miyani tushunish uchun mehribon, ilmga asoslangan qoʻllanmalar — hech qanday uyatsiz va yordamga aniq yoʻllar bilan.",
   "icon": "brain",
   "colorTheme": "amber",
   "order": 3,
@@ -250,95 +249,95 @@
     },
     {
       "slug": "handling-stress-and-worry",
-      "title": "Stress, Worry and Low Mood",
-      "summary": "Plain-language guide to everyday stress, anxiety, and depression — simple daily steps that help and when to talk to a professional.",
+      "title": "Stress, xavotir va tushkun kayfiyat",
+      "summary": "Kundalik stress, xavotir va depressiya haqida sodda qoʻllanma: yordam beradigan oddiy kundalik qadamlar va qachon mutaxassis bilan gaplashish kerak.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Feeling stressed, worried, or sad sometimes is a normal part of life. Your mind and body react to pressure, loss, money worries, illness, or big changes.",
-        "When heavy worry lasts for weeks and interrupts your daily life, it may be an anxiety disorder. When deep sadness, emptiness, or loss of interest in things you once loved lasts for most of the day for at least two weeks, it may be depression.",
-        "Both anxiety and depression are common, real health conditions — not signs of weakness. Talking with someone you trust and getting care from a health worker can make a real difference."
+        "Baʼzan stress, xavotir yoki qaygʻu his qilish hayotning odatiy qismi. Ongingiz va tanangiz bosim, yoʻqotish, pul tashvishlari, kasallik yoki katta oʻzgarishlarga javob beradi.",
+        "Kuchli xavotir haftalab davom etib, kundalik hayotingizga xalaqit bersa, bu xavotir buzilishi boʻlishi mumkin. Chuqur qaygʻu, boʻshliq yoki avval yoqqan narsalarga qiziqishning yoʻqolishi kamida ikki hafta davomida kunning koʻp qismida davom etsa, bu depressiya boʻlishi mumkin.",
+        "Xavotir ham, depressiya ham keng tarqalgan, haqiqiy sogʻliq muammolari — zaiflik belgisi emas. Ishongan odamingiz bilan gaplashish va tibbiyot xodimidan yordam olish katta oʻzgarish yasashi mumkin."
       ],
       "keyTips": [
         {
-          "text": "Keep talking to people you trust — staying connected with friends, family, or community members protects your mental wellbeing.",
+          "text": "Ishongan odamlaringiz bilan gaplashishda davom eting — doʻstlar, oila yoki mahalla bilan aloqada boʻlish ruhiy farovonligingizni himoya qiladi.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "JSST: Depressiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Try gentle daily movement like walking, stretching, or dancing to release built-up tension and lift your mood.",
+          "text": "Toʻplangan zoʻriqishni chiqarish va kayfiyatni koʻtarish uchun yurish, choʻzilish mashqlari yoki raqs kabi yengil kundalik harakatlarni sinab koʻring.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "JSST: Xavotir buzilishlari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
-          "text": "Stick to regular sleep and rest routines as much as you can, because tired brains find worry harder to manage.",
+          "text": "Iloji boricha muntazam uyqu va dam olish tartibiga rioya qiling, chunki charchagan miya xavotirni boshqarishga qiynaladi.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "JSST: Depressiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Limit alcohol and avoid using unprescribed substances to cope with stress, as they can deepen low mood and anxiety over time.",
+          "text": "Stressni yengish uchun spirtli ichimliklarni cheklang va shifokor buyurmagan moddalardan foydalanmang, chunki ular vaqt oʻtishi bilan tushkunlik va xavotirni chuqurlashtirishi mumkin.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "JSST: Depressiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Take slow, steady breaths when worry spikes — breathing out slowly helps tell your nervous system that you are safe right now.",
+          "text": "Xavotir kuchayganda sekin va bir maromda nafas oling — sekin nafas chiqarish asab tizimingizga hozir xavfsiz ekaningizni bildirishga yordam beradi.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "JSST: Xavotir buzilishlari",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Depression just means being lazy or ungrateful.",
-          "fact": "Depression is a recognized medical condition affecting mood, energy, sleep, and thinking. People cannot simply 'snap out of it' by trying harder.",
-          "sourceLabel": "WHO: Depression",
+          "myth": "Depressiya — bu shunchaki dangasalik yoki noshukurlik.",
+          "fact": "Depressiya — kayfiyat, quvvat, uyqu va fikrlashga taʼsir qiladigan tan olingan tibbiy holat. Odamlar koʻproq harakat qilib, undan shunchaki «chiqib keta olmaydi».",
+          "sourceLabel": "JSST: Depressiya",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "myth": "Talking about mental health makes feelings worse.",
-          "fact": "Speaking safely with a trusted person or trained professional reduces isolation and is often the first step toward feeling better.",
-          "sourceLabel": "WHO: Mental disorders",
+          "myth": "Ruhiy salomatlik haqida gapirish his-tuygʻularni yomonlashtiradi.",
+          "fact": "Ishonchli odam yoki malakali mutaxassis bilan xavfsiz suhbat yolgʻizlikni kamaytiradi va koʻpincha oʻzini yaxshi his qilish sari birinchi qadam boʻladi.",
+          "sourceLabel": "JSST: Ruhiy buzilishlar",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         },
         {
-          "myth": "Only adults face anxiety or depression.",
-          "fact": "Children, teenagers, and adults can all experience mental health struggles, and early care helps young people thrive.",
-          "sourceLabel": "WHO: Mental health",
+          "myth": "Xavotir yoki depressiyaga faqat kattalar duch keladi.",
+          "fact": "Bolalar, oʻsmirlar va kattalar — hammada ruhiy salomatlik bilan bogʻliq qiyinchiliklar boʻlishi mumkin, erta yordam esa yoshlarning yaxshi rivojlanishiga yordam beradi.",
+          "sourceLabel": "JSST: Ruhiy salomatlik",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Reach out to a doctor, clinic, or counsellor if:",
+        "intro": "Quyidagi hollarda shifokor, klinika yoki psixologga murojaat qiling:",
         "signs": [
-          "Low mood, hopelessness, or heavy worry lasts more than two weeks",
-          "You lose interest in daily routines, school, work, or activities you used to enjoy",
-          "You have frequent racing heartbeat, panic feelings, or constant restlessness",
-          "Sleep is badly disrupted or you feel exhausted almost every day",
-          "You have any thoughts of self-harm or feel you cannot keep yourself safe"
+          "Tushkun kayfiyat, umidsizlik yoki kuchli xavotir ikki haftadan ortiq davom etsa",
+          "Kundalik ishlar, oʻqish, ish yoki avval yoqqan mashgʻulotlarga qiziqishingiz yoʻqolsa",
+          "Tez-tez yurak tez urishi, vahima hissi yoki doimiy bezovtalik boʻlsa",
+          "Uyqu qattiq buzilgan boʻlsa yoki deyarli har kuni oʻzingizni holdan toygan his qilsangiz",
+          "Oʻzingizga zarar yetkazish haqida har qanday fikr boʻlsa yoki oʻzingizni xavfsiz saqlay olmasligingizni his qilsangiz"
         ],
-        "urgentNote": "If you are in immediate danger or thinking about hurting yourself, tell someone near you and contact local emergency services right away."
+        "urgentNote": "Agar sizga bevosita xavf tahdid solayotgan boʻlsa yoki oʻzingizga zarar yetkazish haqida oʻylayotgan boʻlsangiz, yoningizdagi odamga ayting va darhol mahalliy tez yordam xizmatiga murojaat qiling."
       },
       "sources": [
         {
           "id": "who-depression",
-          "label": "Depressive disorder (depression) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Depressiv buzilish (depressiya) haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
           "id": "who-anxiety",
-          "label": "Anxiety disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Xavotir buzilishlari haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
           "id": "who-mental-disorders",
-          "label": "Mental disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Ruhiy buzilishlar haqida maʼlumotnoma",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         }
       ]
