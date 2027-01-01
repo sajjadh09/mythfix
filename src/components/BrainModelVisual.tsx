@@ -47,7 +47,7 @@ export function BrainModelVisual({
   return (
     <section
       aria-labelledby="brain-model-heading"
-      className="surface-card p-6 sm:p-8 space-y-6"
+      className="surface-card p-4 sm:p-8 space-y-6"
     >
       <div className="space-y-2.5">
         <h2
@@ -65,7 +65,7 @@ export function BrainModelVisual({
       <div
         role="tablist"
         aria-label={model.title}
-        className="inline-flex p-1.5 rounded-full bg-[#f2efe7] border border-[#e6e0d5]"
+        className="flex flex-wrap w-fit max-w-full gap-1 p-1.5 rounded-3xl bg-[#f2efe7] border border-[#e6e0d5]"
       >
         <button
           type="button"
@@ -96,7 +96,7 @@ export function BrainModelVisual({
       </div>
 
       {/* Signal Balance SVG Meter */}
-      <div className="rounded-2xl bg-[#faf8f3] border border-[#ece6da] p-5 sm:p-6">
+      <div className="rounded-2xl bg-[#faf8f3] border border-[#ece6da] p-4 sm:p-6">
         <div className="grid gap-6 md:grid-cols-3">
           {model.parts.map((part) => {
             const style = PART_STYLES[part.id];
