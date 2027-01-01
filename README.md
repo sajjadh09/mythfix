@@ -53,9 +53,10 @@ What the server route does, in order:
 2. **Saved examples:** the 3 example claims on the page have saved answers (see below), returned at once with no AI call.
 3. **Cache:** a repeated claim gets the stored answer (see [Cache](#cache)).
 4. **Our myth cards first:** the claim is compared with every MythFix myth card in all languages (used if the AI is down).
-5. **Fact checks (not AI):** Google Fact Check Tools `claims:search` with the claim exactly as typed, in any language (up to 5 results).
-6. **One Gemini call** (main model `gemini-3.5-flash-lite`, fallback `gemini-3.8-flash`; we switched because `gemini-3.8-flash` kept returning HTTP 429; see https://ai.google.dev/gemini-api/docs/models and https://ai.google.dev/gemini-api/docs/pricing) does everything in one answer: detects the language, translates the claim to English, picks matching myth cards, says which fact-check results are about the same claim (by number; it cannot add any), gives the verdict (true / false / misleading / unverified) and risk (Safe / Careful / Dangerous) written in the claim's language, and flags danger signs or self-harm. If it is unsure, or nothing backs the answer, the verdict is "unverified".
-7. **Second fact-check search (not AI), only if needed:** when the claim was not in English and step 5 found nothing about it, Fact Check Tools is searched again with Gemini's English search words. These results are shown only if their words closely match the English claim.
+5. **Fact checks (not AI):** Google Fact Check Tools `claims:search` with the first sentence of the claim (quotes and bracketed notes removed, at most 150 characters), in any language (up to 5 results). Long text gets no hits from this API.
+6. **One Gemini call** (main model `gemini-3.5-flash-lite`, fallback `gemini-3.8-flash`; we switched because `gemini-3.8-flash` kept returning HTTP 429; see https://ai.google.dev/gemini-api/docs/models and https://ai.google.dev/gemini-api/docs/pricing) does everything in one answer: detects the language, translates the claim to English, picks matching myth cards, says which fact-check results are about the same claim (by number; it cannot add any), gives the verdict (true / false / misleading / unverified) and risk (Safe / Careful / Dangerous) written in the claim's language, and flags danger signs or self-harm. It also rates its evidence (strong / some / none).
+   - **Evidence rule:** a verdict other than "unverified" needs a same-claim fact check, one of our myth cards, or trusted WHO/NHS pages the AI rated as strong, direct support. **"true" needs more:** strong WHO/NHS pages, no matching myth card, and no same-claim fact check rated false or partly false. Anything weaker becomes "unverified". `meta.aiVerdict` and `meta.verdictRule` show when the rule changed the AI's answer.
+7. **Second fact-check search (not AI), only if needed:** when step 5 found nothing about the claim (any language), Fact Check Tools is searched again with Gemini's 2–4 English key words. These results are shown only if their words closely match Gemini's one-sentence core claim, and they never change the verdict.
 
 **Gemini calls per check:** before this change, 2 calls (language/translation, then verdict). Now 1 call. If Google says the model is busy (HTTP 429 or 503) or it times out, it is tried once more after a short wait (0.8 s), then the fallback model `gemini-3.8-flash` is tried once. So a check makes 1 call normally and at most 3 when Google is busy. Every check stays inside a time budget so it finishes before the 60 s limit. The response's `meta` field shows how many calls were made and, if any failed, a short safe reason (model, HTTP status, Google error code; never the key or the claim).
 
@@ -72,9 +73,24 @@ The 3 example claims in each language have real answers saved from the live chec
 
 ### How often it agrees with TrueSeeker (evaluation)
 
-On 2027-01-01/02 (WAT) we sent a fixed sample of **50** health claims from the TrueSeeker test set (seed `20270101`: 15 accurate, 15 misleading, 15 false, 5 unverified) to the live checker, one run, no cache and no saved answers. The checker **agreed with the TrueSeeker label on 9 of 50 (18%)**. It said "not verified" for 45 of 50, and it never called a false-labelled claim true (0 of 15). 0 failed calls; 49 answers came from `gemini-3.5-flash-lite`, 0 from the `gemini-3.8-flash` fallback, 1 from myth cards/Fact Check only; 3 myth-card matches, 0 Fact Check matches, 0 cache hits.
+Two runs on the live checker, each on its own seeded sample of 50 TrueSeeker claims, one time each, no cache:
 
-This is **agreement, not accuracy**: TrueSeeker's labels are written by an AI with no human review. Limits: only 50 claims, one run, Gemini answers vary, Google Fact Check found nothing for these long Instagram captions, and the checker says "unverified" when unsure. The worker that ran the checks crashed after finishing; scores were computed from its saved log and no check was redone. Full method, per-label table and every row: [`data/eval_results/METHOD.md`](data/eval_results/METHOD.md), `results.json`, `results.csv`. Scripts: `scripts/eval_sample.py`, `scripts/eval_run.py`, `scripts/eval_score.py` (scoring only, no API calls).
+| | Run 1, 2027-01-02 00:00 WAT (before the fix) | Run 2, 2027-01-02 00:40 WAT (after commit `f426264`) |
+|---|---|---|
+| Sample (accurate / misleading / false / unverified) | 15 / 15 / 15 / 5, seed `20270101` | 22 / 23 / 5 / 0, seed `20270102`, no run-1 ids |
+| **Agreement with TrueSeeker labels** | **9/50 (18%)** | **7/50 (14%)** |
+| Leaving out unverified-labelled claims | 4/45 (9%) | 7/50 (14%) |
+| Per label (accurate / misleading / false / unverified) | 1/15, 2/15, 1/15, 5/5 | 6/22, 0/23, 1/5, – |
+| Verdicts true / misleading / false / unverified | 1 / 3 / 1 / 45 | 8 / 1 / 2 / 39 |
+| False-labelled claims called true | 0 of 15 | 0 of 5 |
+| Failed calls / cache hits | 0 / 0 | 0 / 0 |
+| Myth card / Fact Check matches | 3 / 0 | 0 / 0 |
+
+What changed: the old rule turned every verdict into "unverified" unless a fact check, myth card or trusted page backed it, and the trusted list had only 15 pages, so the AI's own true/false/misleading answers were thrown away. The fix added 33 checked WHO/NHS pages, lets a verdict stand when those pages strongly support it, makes "true" stricter, and sends Fact Check short queries. Run 2 still said "unverified" for 39 of 50 (25 of them held back by the evidence rule). The samples differ (run 1 used 15 of the 20 false and all 5 unverified claims in the set), so this is not a like-for-like before/after.
+
+Run 1 detail: on 2027-01-01/02 (WAT) we sent a fixed sample of **50** health claims from the TrueSeeker test set (seed `20270101`: 15 accurate, 15 misleading, 15 false, 5 unverified) to the live checker, one run, no cache and no saved answers. The checker **agreed with the TrueSeeker label on 9 of 50 (18%)**. It said "not verified" for 45 of 50, and it never called a false-labelled claim true (0 of 15). 0 failed calls; 49 answers came from `gemini-3.5-flash-lite`, 0 from the `gemini-3.8-flash` fallback, 1 from myth cards/Fact Check only; 3 myth-card matches, 0 Fact Check matches, 0 cache hits.
+
+This is **agreement, not accuracy**: TrueSeeker's labels are written by an AI with no human review. Limits: only 50 claims, one run, Gemini answers vary, Google Fact Check found nothing for these long Instagram captions, and the checker says "unverified" when unsure. The worker that ran the checks crashed after finishing; scores were computed from its saved log and no check was redone. Full method, causes, per-label tables and every row: [`data/eval_results/METHOD.md`](data/eval_results/METHOD.md), `results.json`, `results.csv` (run 1) and `run2/` (run 2). Scripts: `scripts/eval_sample.py`, `scripts/eval_run.py`, `scripts/eval_score.py` (scoring only, no API calls).
 
 ### Share cards
 

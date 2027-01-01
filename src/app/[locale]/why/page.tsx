@@ -7,8 +7,13 @@ import { InfoSection, SourceLink } from "@/components/InfoBits";
 // Counted from data/africa_check_nigeria_health_myths.json (182 rows, reports 1–4).
 const AFRICA_CHECK_CLAIMS = 182;
 
-// From data/eval_results/results.json (run 2027-01-01/02 WAT, seed 20270101). Not re-run here.
-const EVAL = { agree: 9, total: 50, percent: 18, unverified: 45, falseTotal: 15, falseToTrue: 0 };
+// Run 1: data/eval_results/results.json (2027-01-01/02 WAT, seed 20270101, before the fix).
+// Run 2: data/eval_results/run2/results.json (2027-01-02 WAT, seed 20270102, after commit f426264).
+// Not re-run here.
+const EVAL = {
+  r1Agree: 9, r1Total: 50, r1Percent: 18, r1Unverified: 45, r1FalseTotal: 15, r1FalseToTrue: 0,
+  r2Agree: 7, r2Total: 50, r2Percent: 14, r2Unverified: 39, r2FalseTotal: 5, r2FalseToTrue: 0,
+};
 
 const SOURCES = {
   africaCheck: "https://africacheck.org/what-we-do/fact-checking-research",
@@ -74,8 +79,10 @@ export default async function WhyPage({
         <SourceLink href={SOURCES.review} label={t("socialSource")} />
       </InfoSection>
 
-      <InfoSection id="why-eval" title={t("evalTitle", EVAL)}>
-        <p className={p}>{t("evalText", EVAL)}</p>
+      <InfoSection id="why-eval" title={t("evalTitle")}>
+        <p className={p}>{t("evalRun1", EVAL)}</p>
+        <p className={p}>{t("evalChanged")}</p>
+        <p className={p}>{t("evalRun2", EVAL)}</p>
         <p className={p}>{t("evalLimits", EVAL)}</p>
         <SourceLink href={SOURCES.evalMethod} label={t("evalSource")} />
       </InfoSection>
