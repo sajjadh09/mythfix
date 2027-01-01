@@ -1,0 +1,83 @@
+import { getTranslations } from "next-intl/server";
+import { ExternalLink } from "lucide-react";
+import type { MythCardSet } from "@/lib/types";
+import { MythCard } from "@/components/MythCard";
+
+const AFRICA_CHECK_REPORTS_URL =
+  "https://africacheck.org/what-we-do/fact-checking-research";
+const CC_BY_SA_URL = "https://creativecommons.org/licenses/by-sa/4.0/";
+
+export async function MythCardSection({
+  set,
+  headingLevel = 2,
+}: {
+  set: MythCardSet;
+  headingLevel?: 2 | 3;
+}) {
+  const t = await getTranslations("mythCards");
+  const Heading = headingLevel === 2 ? "h2" : "h3";
+  const headingId = `myth-cards-${set.id}-heading`;
+
+  const labels = {
+    myth: t("mythLabel"),
+    fact: t("factLabel"),
+    harm: t("harmLabel"),
+    whatToDo: t("whatToDoLabel"),
+    localNames: t("localNamesLabel"),
+    factSources: t("factSourcesLabel"),
+    reportedIn: t("reportedInLabel"),
+    claimId: t("claimIdLabel"),
+  };
+
+  return (
+    <section
+      id={`myth-cards-${set.id}`}
+      aria-labelledby={headingId}
+      className="min-w-0"
+    >
+      <div className="mb-6 sm:mb-8 max-w-2xl">
+        <Heading
+          id={headingId}
+          className="text-[26px] sm:text-[32px] font-bold leading-tight text-[#152420]"
+        >
+          {set.title}
+        </Heading>
+        <p className="text-[17px] text-[#4a5954] mt-2 leading-relaxed">
+          {set.intro}
+        </p>
+      </div>
+
+      {/* One column on phones, two from md up */}
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        {set.cards.map((card) => (
+          <MythCard key={card.id} card={card} labels={labels} />
+        ))}
+      </div>
+
+      <div className="mt-6 rounded-2xl border border-[#e6e0d5] bg-[#f8f5ee] p-4 sm:p-5 text-[14px] leading-relaxed text-[#4a5954] space-y-2">
+        <p>{t("creditText")}</p>
+        <p className="flex flex-wrap gap-2">
+          <a
+            href={AFRICA_CHECK_REPORTS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="source-pill"
+          >
+            <span>{t("creditReportsLink")}</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+          </a>
+          <a
+            href={CC_BY_SA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="source-pill"
+          >
+            <span>CC BY-SA 4.0</span>
+            <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+          </a>
+        </p>
+        <p className="text-[13px] text-[#667570]">{t("disclaimer")}</p>
+      </div>
+    </section>
+  );
+}

@@ -108,3 +108,49 @@ export interface SearchableTopic {
   icon: CategoryContent["icon"];
   colorTheme: CategoryContent["colorTheme"];
 }
+
+/* ---------- Myth cards ---------- */
+
+export interface MythCardSource {
+  label: string;
+  organization: string;
+  url: string;
+}
+
+export interface MythCardLocalName {
+  name: string;
+  /** Language label exactly as printed in the original report. */
+  language: string;
+  refersTo?: string;
+}
+
+/** Where a rumour was reported (e.g. an Africa Check quarterly report PDF). */
+export interface MythCardReport {
+  label: string;
+  url: string;
+  /** Row id in /data/africa_check_nigeria_health_myths.json, e.g. AC-NG-R1-005. */
+  claimId: string;
+}
+
+export interface MythCard {
+  id: string;
+  topic: string;
+  myth: string;
+  fact: string;
+  harm: string;
+  whatToDo: string[];
+  localNames?: MythCardLocalName[];
+  /** Trusted pages (WHO, NHS…) that support the fact. At least one is required. */
+  factSources: MythCardSource[];
+  /** Where the myth was reported. Omitted for common beliefs not taken from a report. */
+  reportedIn?: MythCardReport;
+  /** Shown instead of reportedIn when the myth is a common belief not taken from a report. */
+  mythOriginNote?: string;
+}
+
+export interface MythCardSet {
+  id: string;
+  title: string;
+  intro: string;
+  cards: MythCard[];
+}

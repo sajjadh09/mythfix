@@ -3,6 +3,7 @@ import path from "node:path";
 import type {
   CategoryContent,
   Locale,
+  MythCardSet,
   SearchableTopic,
   Topic,
 } from "./types";
@@ -139,4 +140,31 @@ export function getSearchIndex(locale: string): SearchableTopic[] {
   }
 
   return results;
+}
+
+/**
+ * Myth card sets live in /content/<locale>/cards/<setId>.json.
+ * "prevention" is shown on the home page; a set named after a category slug
+ * (e.g. "nutrition") is shown on that category page. Falls back to English.
+ */
+export function getMythCardSet(
+  locale: string,
+  setId: string
+): MythCardSet | null {
+  if (!SAFE_SEGMENT.test(setId)) return null;
+  const safeLocale = isValidLocale(locale) ? locale : "en";
+
+  const localized = readJsonFile<MythCardSet>(
+    path.join(CONTENT_ROOT, safeLocale, "cards", `${setId}.json`)
+  );
+  if (localized && localized.cards?.length) return localized;
+
+  if (safeLocale !== "en") {
+    const fallback = readJsonFile<MythCardSet>(
+      path.join(CONTENT_ROOT, "en", "cards", `${setId}.json`)
+    );
+    if (fallback && fallback.cards?.length) return fallback;
+  }
+
+  return null;
 }

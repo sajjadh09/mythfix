@@ -4,9 +4,14 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft, ArrowRight, Clock, ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { getCategoryContent, getCategorySlugs } from "@/lib/content";
+import {
+  getCategoryContent,
+  getCategorySlugs,
+  getMythCardSet,
+} from "@/lib/content";
 import { CATEGORY_THEMES } from "@/lib/theme";
 import { CategoryIcon } from "@/components/CategoryIcon";
+import { MythCardSection } from "@/components/MythCardSection";
 
 export const dynamicParams = true;
 
@@ -49,6 +54,7 @@ export default async function CategoryPage({
 
   const t = await getTranslations("category");
   const theme = CATEGORY_THEMES[category.colorTheme];
+  const mythCards = getMythCardSet(locale, category.slug);
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-12">
@@ -133,6 +139,13 @@ export default async function CategoryPage({
           </ul>
         )}
       </section>
+
+      {/* Myth cards for this category (e.g. Food myths under Nutrition) */}
+      {mythCards && (
+        <div className="pt-12 sm:pt-14">
+          <MythCardSection set={mythCards} />
+        </div>
+      )}
     </div>
   );
 }

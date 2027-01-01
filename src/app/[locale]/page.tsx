@@ -10,11 +10,13 @@ import { Link } from "@/i18n/navigation";
 import {
   getAllCategories,
   getFeaturedTopic,
+  getMythCardSet,
   getSearchIndex,
 } from "@/lib/content";
 import { CATEGORY_THEMES } from "@/lib/theme";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { SearchSection } from "@/components/SearchSection";
+import { MythCardSection } from "@/components/MythCardSection";
 
 export default async function HomePage({
   params,
@@ -28,6 +30,7 @@ export default async function HomePage({
   const categories = getAllCategories(locale);
   const searchIndex = getSearchIndex(locale);
   const featured = getFeaturedTopic(locale);
+  const prevention = getMythCardSet(locale, "prevention");
 
   return (
     <div className="pb-8">
@@ -56,6 +59,13 @@ export default async function HomePage({
           <SearchSection items={searchIndex} />
         </div>
       </section>
+
+      {/* Prevention myth cards */}
+      {prevention && (
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16">
+          <MythCardSection set={prevention} />
+        </div>
+      )}
 
       {/* Categories Grid */}
       <section
