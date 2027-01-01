@@ -148,7 +148,6 @@ export async function POST(req: Request) {
     analysis = await geminiJson<Analysis>({
       system: `${SAFETY_RULES}
 Task: detect the language of the claim, translate it faithfully into English, write a short English search query (3 to 8 key words) for a fact-check database, and say whether it describes dangerous symptoms happening now (e.g. chest pain, fainting, trouble breathing, seizures, heavy bleeding, poisoning) or thoughts of self-harm or suicide. From the list of MythFix myth cards, pick only cards about the same claim or whose facts directly answer it; return an empty list if none fit.`,
-      timeoutMs: 20000,
       prompt: `MythFix myth cards (id: myth):\n${cardList}\n\n<<<CLAIM>>>\n${claim}\n<<<END CLAIM>>>`,
       schema: {
         type: "OBJECT",
@@ -277,7 +276,6 @@ Task: judge the English version of the claim.
 4. Write explanation, whyPeopleBelieve, whatToDo (2 to 4 short steps) and whenToSeeDoctor in ${LANGUAGE_NAMES[outLocale]}, in simple words. No doses, amounts or diet tips. No links.
 5. sourceIds: choose only ids from the trusted source list that support your explanation. Never invent ids.
 6. emergency: true if the claim describes dangerous symptoms happening now. selfHarm: true if it mentions self-harm or suicide. In those cases whatToDo must start with going to a clinic or hospital now.`,
-      timeoutMs: 28000,
       prompt: `English claim: ${analysis.englishClaim}
 
 Original claim (${analysis.languageName}):
