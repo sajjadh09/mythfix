@@ -25,6 +25,10 @@ Team: **Myth Busters**
   - Myths vs Facts
   - When to see a doctor
   - Full list of trusted source links
+- **Myth cards** (reusable component): each card shows the myth, the fact, the possible harm, what to do, local names (when the source report gives them) and source links.
+  - **Home page → "Prevention"**: 6 cards (malaria and fever, mosquito nets, handwashing, vaccines, when to see a health worker/stroke, diarrhoea and ORS).
+  - **Nutrition page → "Food myths"**: 6 cards (safe drinking water, safe food, garlic and COVID-19, lemon water and cancer, bitter leaf and diabetes, coconut water and poisoning).
+  - Every fact links to a WHO or NHS page that supports it. Myths taken from the Africa Check reports link to the report PDF where the claim was reported.
 - **Multilingual support** via `next-intl` with a language switcher for:
   - English (`en`) — populated with 2 sample topics per category
   - Uzbek (`uz`) — English fallback marked `TODO`
@@ -89,9 +93,22 @@ content/
   yo/   (TODO translations)
 ```
 
+Myth cards live in `content/<language>/cards/<set>.json`. `prevention.json` is shown on the home page; a set named after a category slug (for example `nutrition.json`) is shown on that category page. If a language has no cards file, the English one is shown. Card fields are defined in `src/lib/types.ts` (`MythCard`, `MythCardSet`).
+
 To add a new topic, append an object to the `topics` array in the relevant category JSON file. It will automatically appear on the home page search, its category page, and at `/<locale>/category/<category>/<slug>`.
 
 UI strings live in `messages/<locale>.json`.
+
+> **Translations need human review.** The Uzbek, Russian, Hausa and Yoruba myth cards (`content/{uz,ru,ha,yo}/cards/`) and the `mythCards` UI strings were drafted with AI help and have **not** yet been checked by native speakers or health workers. Please have them reviewed before relying on them. All links, claim ids and local names are kept the same as in English.
+
+---
+
+## Credits and licence
+
+- Myths marked with a report link come from **"Monitoring health misinformation in Nigeria: A collection of potentially harmful claims"**, quarterly reports by researchers from the **Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi**, published by **Africa Check** (funded by the Bill & Melinda Gates Foundation) under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Reports: https://africacheck.org/what-we-do/fact-checking-research. The structured dataset is in `/data` (see `data/README_africacheck.md`).
+- **Changes we made:** we shortened the claims, rewrote them in plain language, paired each with guidance from WHO or NHS, and translated them.
+- **Our adapted myth card content (`content/*/cards/`) is shared under the same licence, CC BY-SA 4.0.**
+- Facts and advice come from public WHO and NHS pages linked on each card.
 
 ---
 
