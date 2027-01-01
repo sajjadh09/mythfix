@@ -50,18 +50,37 @@ Page: `/<language>/check` (all 5 languages). API: `POST /api/check` with `{ "cla
 What the server route does, in order:
 
 1. **Limits:** claims over 500 characters are refused, and there is a simple per-IP rate limit (8 checks a minute). The rate limit is kept in memory, so on Vercel (serverless) it is **best-effort only**: each server instance counts on its own. The claim is always treated as data: it is placed between clear markers in the prompt and the AI is told to ignore any instructions inside it.
-2. **Our myth cards first:** the claim is compared with every MythFix myth card in all languages.
-3. **Language and translation:** Google Gemini (`gemini-3.8-flash`, a stable Flash model with a free tier, see https://ai.google.dev/gemini-api/docs/models and https://ai.google.dev/gemini-api/docs/pricing) detects the language, translates the claim to English and picks matching cards.
-4. **Fact checks:** Google Fact Check Tools `claims:search` (English, up to 5 results). Only results about the same claim are kept (Gemini judges each by number; it cannot add any).
-5. **Verdict:** Gemini gives a verdict (true / false / misleading / unverified) and risk (Safe / Careful / Dangerous), written in the user's language, using only those matches and trusted health guidance. If it is unsure, or nothing backs the answer, the verdict is "unverified".
+2. **Saved examples:** the 3 example claims on the page have saved answers (see below), returned at once with no AI call.
+3. **Cache:** a repeated claim gets the stored answer (see [Cache](#cache)).
+4. **Our myth cards first:** the claim is compared with every MythFix myth card in all languages (used if the AI is down).
+5. **Fact checks (not AI):** Google Fact Check Tools `claims:search` with the claim exactly as typed, in any language (up to 5 results).
+6. **One Gemini call** (`gemini-3.8-flash`, see https://ai.google.dev/gemini-api/docs/models and https://ai.google.dev/gemini-api/docs/pricing) does everything in one answer: detects the language, translates the claim to English, picks matching myth cards, says which fact-check results are about the same claim (by number; it cannot add any), gives the verdict (true / false / misleading / unverified) and risk (Safe / Careful / Dangerous) written in the claim's language, and flags danger signs or self-harm. If it is unsure, or nothing backs the answer, the verdict is "unverified".
+7. **Second fact-check search (not AI), only if needed:** when the claim was not in English and step 5 found nothing about it, Fact Check Tools is searched again with Gemini's English search words. These results are shown only if their words closely match the English claim.
+
+**Gemini calls per check:** before this change, 2 calls (language/translation, then verdict). Now 1 call. If Google says the model is busy (HTTP 429 or 503) or it times out, it is tried once more after a short wait (0.8 s), then the fallback model `gemini-3.5-flash-lite` is tried once. So a check makes 1 call normally and at most 3 when Google is busy. Every check stays inside a time budget so it finishes before the 60 s limit. The response's `meta` field shows how many calls were made and, if any failed, a short safe reason (model, HTTP status, Google error code; never the key or the claim).
+
+### Cache
+
+- Finished answers are kept in server memory for **24 hours**, at most **300** answers (least recently used dropped first). `src/lib/checker/cache.ts`.
+- The key is a SHA-256 hash of the claim (lower case, no punctuation, single spaces) plus the page language, so the typed text itself is not kept.
+- Only complete answers are cached (AI verdict with an explanation and steps). Errors, "AI not available" answers, and any answer that shows the clinic-now or self-harm box are **never** cached.
+- **Limit:** on Vercel each server instance has its own memory and instances start and stop on their own, so this is best-effort: a repeated claim is fast only when it reaches the same warm instance. No database or paid cache service is used. The response header `x-mythfix-cache` says `hit`, `miss` or `saved`.
+
+### Saved examples
+
+The 3 example claims in each language have real answers saved from the live checker on **2027-01-01** in `content/<language>/checker/examples.json`. Tapping an example shows the saved answer at once, labelled "Saved example · <date>". The AI text was not edited; only the response `meta` field was removed. To refresh them, run the examples on the live checker again and replace the files.
+
+### Share cards
+
+A **Share** button on every checker answer and every myth card makes a picture for WhatsApp with [html-to-image](https://github.com/bubkoo/html-to-image): a big verdict label (FALSE, MISLEADING, TRUE or NOT VERIFIED, in the page language, with an icon) right beside the claim, a short fact, what to do, the source name, mythfix.vercel.app and "Not medical advice". It opens the phone's share menu (Web Share API with a file); if the browser cannot share files, the picture is downloaded instead. Myth cards are FALSE unless a card sets `verdict`. There is no Share button on answers that show the clinic-now or self-harm box, or when the AI could not give a full answer. Fonts: Inter with the latin-ext (Hausa ɓ ɗ ƙ ƴ), cyrillic and vietnamese (Yoruba ẹ ọ and tone marks) subsets, embedded into the picture. The share-label translations (uz, ru, ha, yo) are AI drafts that need native-speaker review.
 
 Safety rules:
 
 - **Links:** the AI never writes links. Sources shown are only: Fact Check result links, our myth card sources, or a fixed list of WHO and NHS pages checked by hand (`src/lib/checker/allowlist.ts`). The AI can only pick ids from that list.
-- **Danger signs and self-harm:** a multi-language keyword check plus an AI flag. If either fires, a "go to a clinic now" box is shown first, with NHS emergency links.
+- **Danger signs and self-harm:** a multi-language keyword check for symptoms or situations (chest pain, fainting, not breathing, fits, heavy bleeding, swallowed poison and more, in all 5 languages), plus an AI flag. The AI flag counts only when the text says a dangerous symptom or situation is happening to a person, and it must quote those words from the claim. Naming a disease (for example "lemon water cures cholera") is not enough. Self-harm or suicide always shows the help box. If either fires, a "go to a clinic now" box is shown first, with NHS emergency links.
 - **No doses or diet tips:** the AI is told never to give them, and any sentence that looks like a dose or amount is removed before it is shown.
 - **Failures:** if Fact Check fails, the answer uses Gemini with trusted sources. If Gemini fails or a key is missing, the page shows a friendly message (and any card or safety links it can still find) instead of crashing.
-- **Privacy:** nothing the user types is saved or logged.
+- **Privacy:** nothing the user types is logged or saved to disk. Finished answers (not the typed text) may stay in server memory for up to 24 hours (see Cache); answers about someone's own symptoms or self-harm are never kept.
 - The page shows: "AI can make mistakes. This is not medical advice."
 
 Keys are set only as server environment variables on Vercel: `GEMINI_API_KEY` and `FACTCHECK_API_KEY`. They are read in the route handler only, never sent to the browser and never in the code. For local testing, put them in `.env.local` (ignored by git).
