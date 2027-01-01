@@ -1,5 +1,5 @@
 {
-  "todo": "TODO: Translate this file from English into Russian (ru). Keep all sourceUrl links intact.",
+  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Russian (ru) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
   "title": "Mental Health",
   "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
@@ -9,146 +9,232 @@
   "topics": [
     {
       "slug": "eating-and-the-mind",
-      "title": "Eating and the Mind",
-      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
-      "readingTimeMinutes": 5,
+      "title": "Питание и психика",
+      "summary": "Анорексия, булимия и компульсивное переедание простыми словами: что это такое, частые мифы и когда обращаться за помощью.",
+      "readingTimeMinutes": 6,
       "featured": true,
-      "lastReviewed": "2026-12-30",
+      "lastReviewed": "2027-01-01",
       "simpleExplanation": [
-        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
-        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
-        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+        "Расстройства пищевого поведения — это серьёзные болезни, которые меняют то, как человек ест и как он относится к еде, весу и своему телу. Это не выбор. Они вредят и телу, и психике, но при лечении люди выздоравливают.",
+        "Анорексия (нервная анорексия): человек ест слишком мало из-за сильного страха набрать вес или искажённого представления о своём теле. Он может считать себя полным, даже когда опасно худ. Анорексия может угрожать жизни.",
+        "Булимия (нервная булимия): человек часто съедает очень много еды, чувствуя, что не может себя контролировать, а потом пытается избавиться от съеденного вредными способами. Со временем это разрушает здоровье.",
+        "Компульсивное переедание: человек часто съедает очень много еды за короткое время и чувствует, что не может остановиться, даже когда хочет. Потом ему часто стыдно или он чувствует вину, и многие едят тайком.",
+        "Расстройство пищевого поведения может быть у любого человека — в любом возрасте, любого пола и происхождения. Не существует одного лечения, которое подходит всем, но помощь есть: психотерапия, медицинская помощь, поддержка в питании, а некоторым — лекарства. Ранняя помощь важна для выздоровления."
       ],
       "brainModel": {
-        "title": "Three parts of the brain involved in eating",
-        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
-        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "title": "Три части питания: Заметить, Насладиться, Контроль",
+        "intro": "Питание можно представить как три части, которые работают вместе. Это учебная схема, которая помогает понять исследования выше, а не медицинский тест. Переключайтесь между обычной жизнью и перееданием, чтобы сравнить.",
+        "takeaway": "Исследования связывают компульсивное переедание с более сильной тягой к награде и более слабым «тормозом». Дело в сигналах мозга и здоровье, а не в слабой силе воли, и помощь есть.",
         "parts": [
           {
             "id": "notice",
-            "title": "Notice",
-            "subtitle": "Food feels important",
-            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
-            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
-            "levelLabel": "Turned up"
+            "title": "Заметить",
+            "subtitle": "Еда привлекает внимание",
+            "everydayRole": "Помогает замечать еду вокруг и помнить, что она нужна телу.",
+            "inBingeEating": "Еда и всё, что напоминает о ней, может сильнее привлекать внимание, и это труднее игнорировать.",
+            "levelLabel": "Усилено"
           },
           {
             "id": "enjoy",
-            "title": "Enjoy",
-            "subtitle": "The reward",
-            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
-            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
-            "levelLabel": "Stronger pull"
+            "title": "Насладиться",
+            "subtitle": "Награда",
+            "everydayRole": "Даёт приятное чувство, когда вы едите то, что любите, и поэтому потом снова хочется есть.",
+            "inBingeEating": "Тяга к еде может быть сильнее, особенно перед едой, даже если сама еда приносит меньше удовольствия, чем ожидалось.",
+            "levelLabel": "Сильнее тяга"
           },
           {
             "id": "stop",
-            "title": "Stop",
-            "subtitle": "The brake",
-            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
-            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
-            "levelLabel": "Weaker brake"
+            "title": "Контроль",
+            "subtitle": "Тормоз",
+            "everydayRole": "Работает как тормоз: помогает сделать паузу и остановиться, когда вы наелись.",
+            "inBingeEating": "Тормоз может быть слабее, поэтому остановиться бывает очень трудно, даже когда хочется.",
+            "levelLabel": "Слабее тормоз"
           }
         ]
       },
+      "goDeeper": {
+        "title": "Подробнее: мозг и питание",
+        "credit": "Руководитель исследования: Jenna Boshra",
+        "intro": "Учёные ещё изучают, как мозг участвует в расстройствах пищевого поведения. Здесь — часть этих исследований простыми словами. Они помогают понять эти болезни, но это не тест и не замена медицинскому работнику.",
+        "points": [
+          {
+            "heading": "Дофамин и система вознаграждения",
+            "text": "Дофамин — это химический посредник в мозге. Он входит в систему вознаграждения мозга, которая помогает нам хотеть повторять то, что приятно, например еду.",
+            "sourceLabel": "NIH (NIDA): Наркотики и мозг (англ.)",
+            "sourceUrl": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+          },
+          {
+            "heading": "Три части питания: Заметить, Насладиться, Контроль",
+            "text": "Простой способ думать о питании: Заметить (еда привлекает внимание), Насладиться (награда) и Контроль (тормоз, который помогает остановиться). Схема ниже показывает, как они могут меняться при компульсивном переедании."
+          },
+          {
+            "heading": "Исследование мозга при анорексии (доктор Гвидо Франк и коллеги, 2018)",
+            "text": "Команда сканировала мозг 56 девушек и молодых женщин в возрасте от 11 до 21 года с анорексией, которые проходили лечение, и 52 здоровых девушек и молодых женщин того же возраста. Во время задания, где они учились ожидать сладкий вкус, у группы с анорексией сигнал в зонах вознаграждения мозга (хвостатое ядро, прилежащее ядро и островковая доля) был сильнее, чем у здоровой группы. Это сигнал обучения, связанный с дофамином. Более сильный сигнал сочетался с тем, что сладкий вкус казался менее приятным, поэтому это не значит, что еда нравилась им больше. Исследование рассматривало только один момент времени, поэтому оно не может показать, что это различие в мозге вызывает анорексию.",
+            "sourceLabel": "Frank и соавт., JAMA Psychiatry, 2018 (англ.)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+          },
+          {
+            "heading": "Компульсивное переедание: сильнее награда, слабее контроль",
+            "text": "Обзор исследований 2024 года показал, что у людей с компульсивным перееданием обычно сильнее реакция на пищевую награду и слабее тормозной контроль («тормоз» мозга), чем у похожих людей без этого расстройства. Методы лечения, направленные на награду и контроль, выглядят многообещающе, но большинство исследований пока небольшие, и нужны новые.",
+            "sourceLabel": "Pasquale, Boyar и Boutelle, Current Psychiatry Reports, 2024 (англ.)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+          }
+        ],
+        "note": "Эти исследования сравнивают группы людей. Они не могут сказать, есть ли расстройство пищевого поведения у вас или у вашего знакомого. Это может сделать только медицинский работник."
+      },
       "keyTips": [
         {
-          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Расстройства пищевого поведения — это не выбор. Будьте добры к себе или к человеку, за которого переживаете. Обвинения и стыд не помогают.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Если вас беспокоит ваше питание, поговорите с медицинским работником или врачом. Он может направить вас к специалисту по психическому здоровью, который поможет решить, что делать дальше.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
-          "sourceId": "nimh-ed",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "text": "Семья может очень помочь. Близкие могут уговорить человека обратиться за помощью и поддерживать его во время лечения, особенно подростков.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
-          "sourceId": "who-mental-health",
-          "sourceLabel": "WHO: Mental health",
-          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-        },
-        {
-          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "text": "При компульсивном переедании основное лечение — управляемая самопомощь и психотерапия, которая называется КПТ (когнитивно-поведенческая терапия). Если одного вида помощи недостаточно, медицинский работник может предложить другой.",
           "sourceId": "nhs-bed-treatment",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceLabel": "NHS: Лечение компульсивного переедания (англ.)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "text": "Не ждите. Расстройства пищевого поведения можно успешно лечить, и раннее лечение важно для выздоровления.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Binge eating is just a lack of willpower.",
-          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "myth": "Это просто сила воли. Люди с расстройствами пищевого поведения могли бы остановиться, если бы больше старались.",
+          "fact": "Это неправда. Расстройства пищевого поведения — серьёзные болезни, а не выбор. Исследования указывают на сочетание генов, биологии, поведения, чувств и социальных факторов.",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "myth": "People who binge eat just enjoy food too much.",
-          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
+          "myth": "Расстройства пищевого поведения бывают только у девочек.",
+          "fact": "Это неправда. Расстройства пищевого поведения бывают у людей любого возраста, происхождения и пола, в том числе у мальчиков и мужчин. Даже человек, который выглядит здоровым, может быть тяжело болен.",
+          "sourceLabel": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "myth": "Пропускать приёмы пищи — здоровый способ похудеть.",
+          "fact": "Это неправда. Пропуск приёмов пищи или очень малое количество еды могут быть признаком анорексии — серьёзной болезни. Если вы часто пропускаете еду или переживаете из-за питания, поговорите с медицинским работником.",
+          "sourceLabel": "NHS: Нервная анорексия — обзор (англ.)",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "myth": "Люди с компульсивным перееданием могли бы просто перестать есть, если бы захотели.",
+          "fact": "Это неправда. Компульсивное переедание — серьёзное психическое расстройство. Человек ест, не чувствуя контроля, и ему бывает трудно остановиться, даже когда он хочет.",
+          "sourceLabel": "NHS: Компульсивное переедание — обзор (англ.)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
-          "myth": "Only young women experience binge eating disorder.",
-          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
-        },
-        {
-          "myth": "Being harsher on yourself will make it stop.",
-          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
-        },
-        {
-          "myth": "Nothing can really help — you just have to live with it.",
-          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "myth": "Ничего не поможет, с этим просто надо жить.",
+          "fact": "Это неправда. Не существует одного лечения, которое подходит всем, но помощь есть. Большинство людей выздоравливают от компульсивного переедания при правильной поддержке и лечении: управляемой самопомощи, КПТ, а некоторым помогают лекарства.",
+          "sourceLabel": "NHS: Лечение компульсивного переедания (англ.)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "heading": "Когда обращаться за помощью",
+        "intro": "Поговорите с медицинским работником, врачом или консультантом в ближайшее время, если вы или ваш знакомый:",
         "signs": [
-          "You often feel unable to stop eating or feel out of control while eating",
-          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
-          "You feel deep guilt, sadness, or disgust with yourself after eating",
-          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
-          "You are worried about a family member or friend who shows these signs"
+          "Часто ест очень мало, пропускает приёмы пищи или очень боится набрать вес",
+          "Часто съедает очень много еды и чувствует, что не может остановиться",
+          "Пытается избавиться от еды после того, как поел",
+          "Ест в одиночку или тайком, стыдится еды или чувствует вину после неё",
+          "Почти всё время думает о еде, весе или фигуре",
+          "Всё время чувствует усталость или выглядит подавленным, тревожным или замкнутым"
         ],
-        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+        "urgentHeading": "Срочно обратитесь в клинику или больницу, если человек:",
+        "urgentSigns": [
+          "Падает в обморок или теряет сознание",
+          "Чувствует боль в груди",
+          "Думает о том, чтобы навредить себе, или о самоубийстве"
+        ],
+        "urgentNote": "Если у вас есть мысли навредить себе, вы не одни. Расскажите тому, кому доверяете, и сразу обратитесь за помощью.",
+        "helpLinks": [
+          {
+            "label": "ВОЗ: Расстройства пищевого поведения (информационный бюллетень «Психические расстройства»)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+          },
+          {
+            "label": "NIMH: Расстройства пищевого поведения — что нужно знать (англ.)",
+            "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+          }
+        ]
       },
       "sources": [
         {
+          "id": "who-mental-disorders",
+          "label": "Психические расстройства (раздел «Расстройства пищевого поведения»)",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        },
+        {
+          "id": "who-adolescent-mental-health",
+          "label": "Психическое здоровье подростков (раздел «Расстройства пищевого поведения»)",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+        },
+        {
+          "id": "nimh-ed-pub",
+          "label": "Расстройства пищевого поведения: что нужно знать (англ.)",
+          "organization": "Национальный институт психического здоровья США (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "id": "nimh-ed",
+          "label": "Расстройства пищевого поведения: тема о здоровье (англ.)",
+          "organization": "Национальный институт психического здоровья США (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "id": "nhs-anorexia",
+          "label": "Нервная анорексия — обзор (англ.)",
+          "organization": "NHS (Национальная служба здравоохранения Великобритании)",
+          "url": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
           "id": "nhs-bed-overview",
-          "label": "Binge eating disorder — Overview",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Компульсивное переедание — обзор (англ.)",
+          "organization": "NHS (Национальная служба здравоохранения Великобритании)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
           "id": "nhs-bed-treatment",
-          "label": "Binge eating disorder — Treatment",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Компульсивное переедание — лечение (англ.)",
+          "organization": "NHS (Национальная служба здравоохранения Великобритании)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         },
         {
-          "id": "nimh-ed",
-          "label": "Eating Disorders health topic",
-          "organization": "National Institute of Mental Health (NIMH)",
-          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "id": "nida-drugs-brain",
+          "label": "Наркотики, мозг и поведение: наркотики и мозг (система вознаграждения и дофамин) (англ.)",
+          "organization": "Национальный институт по борьбе со злоупотреблением наркотиками (NIDA), NIH",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
         },
         {
-          "id": "who-mental-health",
-          "label": "Mental health: strengthening our response",
-          "organization": "World Health Organization (WHO)",
-          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+          "id": "frank-2018",
+          "label": "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
+          "organization": "Рецензируемое исследование (открытый доступ в PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+        },
+        {
+          "id": "pasquale-2024",
+          "label": "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",
+          "organization": "Рецензируемый обзор (открытый доступ в PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
         }
       ]
     },

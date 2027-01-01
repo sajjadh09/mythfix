@@ -53,7 +53,7 @@
     "explanationHeading": "In simple words",
     "tipsHeading": "Key tips",
     "tipsSubtitle": "Every tip links directly to its trusted public health source.",
-    "sourcePrefix": "Source",
+    "sourcePrefix": "Источник",
     "mythsHeading": "Myths vs Facts",
     "mythsSubtitle": "Common rumours checked against reliable medical evidence.",
     "mythLabel": "Myth",
@@ -62,8 +62,8 @@
     "sourcesHeading": "Trusted sources",
     "sourcesSubtitle": "Read the full official guidance behind this page.",
     "moreInCategory": "More in {category}",
-    "brainEveryday": "In everyday life",
-    "brainInBinge": "In binge eating"
+    "brainEveryday": "В обычной жизни",
+    "brainInBinge": "При переедании"
   },
   "footer": {
     "mission": "Reliable health information in simple words, built for Hack The Cure (Health Education and Misinformation track).",

@@ -1,5 +1,5 @@
 {
-  "todo": "TODO: Translate this file from English into Hausa (ha). Keep all sourceUrl links intact.",
+  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Hausa (ha) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
   "title": "Mental Health",
   "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
@@ -9,146 +9,232 @@
   "topics": [
     {
       "slug": "eating-and-the-mind",
-      "title": "Eating and the Mind",
-      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
-      "readingTimeMinutes": 5,
+      "title": "Cin Abinci da Tunani",
+      "summary": "Anorexia, bulimia da cutar cin abinci fiye da kima (binge eating disorder) a sauƙaƙan kalmomi: menene su, tatsuniyoyin da aka saba ji, da lokacin neman taimako.",
+      "readingTimeMinutes": 6,
       "featured": true,
-      "lastReviewed": "2026-12-30",
+      "lastReviewed": "2027-01-01",
       "simpleExplanation": [
-        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
-        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
-        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+        "Matsalolin cin abinci (eating disorders) cututtuka ne masu tsanani da ke canza yadda mutum yake cin abinci da yadda yake ji game da abinci, nauyin jiki da jikinsa. Ba zaɓi ba ne. Suna cutar da jiki da tunani, amma da magani mutane na iya warkewa.",
+        "Anorexia (anorexia nervosa): mutum yana cin abinci kaɗan matuƙa saboda tsananin tsoron ƙara nauyi ko kuskuren hoton jikinsa. Yana iya ganin kansa mai ƙiba ko da yake ya rame har ya zama haɗari. Anorexia na iya yin barazana ga rai.",
+        "Bulimia (bulimia nervosa): mutum yakan ci abinci mai yawa sosai yana jin ba zai iya kame kansa ba, sannan ya yi ƙoƙarin fitar da abincin ta hanyoyi masu cutarwa. Da lokaci wannan yana lalata jiki.",
+        "Cutar cin abinci fiye da kima (binge eating disorder): mutum yakan ci abinci mai yawa sosai cikin ɗan lokaci kaɗan kuma yana jin ba zai iya tsayawa ba, ko da yana so ya tsaya. Bayan haka yakan ji kunya ko laifi, kuma da yawa suna ci a ɓoye.",
+        "Kowa na iya kamuwa da matsalar cin abinci, ko da wane shekaru, jinsi ko asali. Babu magani ɗaya da ke aiki ga kowa, amma akwai taimako: maganin magana (psychotherapy), kulawar likita, tallafi game da cin abinci, kuma ga wasu mutane, magani. Neman taimako da wuri yana da muhimmanci don warkewa."
       ],
       "brainModel": {
-        "title": "Three parts of the brain involved in eating",
-        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
-        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "title": "Sassa uku na cin abinci: Lura, Jin Daɗi, Kamewa",
+        "intro": "Za a iya ɗaukar cin abinci a matsayin sassa uku da ke aiki tare. Wannan hoto ne na koyarwa don bayyana binciken da ke sama, ba gwajin likita ba. Canja tsakanin rayuwar yau da kullum da cin abinci fiye da kima don kwatantawa.",
+        "takeaway": "Bincike yana danganta cin abinci fiye da kima da ƙarfin jan hankalin lada da raunin birki. Batun siginonin ƙwaƙwalwa da lafiya ne, ba raunin ƙarfin zuciya ba, kuma akwai taimako.",
         "parts": [
           {
             "id": "notice",
-            "title": "Notice",
-            "subtitle": "Food feels important",
-            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
-            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
-            "levelLabel": "Turned up"
+            "title": "Lura",
+            "subtitle": "Abinci yana jan hankali",
+            "everydayRole": "Yana taimaka maka ka lura da abinci a kusa da kai kuma ka tuna cewa jikinka yana buƙatarsa.",
+            "inBingeEating": "Abinci da abubuwan da ke tuna maka abinci na iya ƙara jan hankali kuma su yi wuyar ƙyalewa.",
+            "levelLabel": "An ƙara ƙarfi"
           },
           {
             "id": "enjoy",
-            "title": "Enjoy",
-            "subtitle": "The reward",
-            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
-            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
-            "levelLabel": "Stronger pull"
+            "title": "Jin Daɗi",
+            "subtitle": "Lada",
+            "everydayRole": "Yana ba da jin daɗi idan ka ɗanɗana abincin da kake so, wanda ke sa ka so sake ci daga baya.",
+            "inBingeEating": "Sha'awar abinci na iya ƙara ƙarfi, musamman kafin a ci, ko da abincin bai yi daɗi kamar yadda aka zata ba.",
+            "levelLabel": "Ƙarfin sha'awa"
           },
           {
             "id": "stop",
-            "title": "Stop",
-            "subtitle": "The brake",
-            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
-            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
-            "levelLabel": "Weaker brake"
+            "title": "Kamewa",
+            "subtitle": "Birki",
+            "everydayRole": "Yana aiki kamar birki da ke taimaka maka ka dakata ka tsaya idan ka ƙoshi.",
+            "inBingeEating": "Birkin na iya yin rauni, don haka tsayawa na iya yin wuya sosai ko da kana so ka tsaya.",
+            "levelLabel": "Raunin birki"
           }
         ]
       },
+      "goDeeper": {
+        "title": "Zurfafa bayani: ƙwaƙwalwa da cin abinci",
+        "credit": "Jagorar bincike: Jenna Boshra",
+        "intro": "Masana kimiyya har yanzu suna nazarin yadda ƙwaƙwalwa ke shiga cikin matsalolin cin abinci. Ga wani ɓangare na wannan bincike a sauƙaƙan kalmomi. Yana taimakawa wajen fahimtar waɗannan cututtuka, amma ba gwaji ba ne kuma ba ya maye gurbin ma'aikacin lafiya.",
+        "points": [
+          {
+            "heading": "Dopamine da tsarin lada",
+            "text": "Dopamine wani sinadari ne mai isar da saƙo a cikin ƙwaƙwalwa. Yana cikin tsarin lada na ƙwaƙwalwa, wanda ke taimaka mana mu so maimaita abubuwan da ke sa mu ji daɗi, kamar cin abinci.",
+            "sourceLabel": "NIH (NIDA): Ƙwayoyi da ƙwaƙwalwa (da Turanci)",
+            "sourceUrl": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+          },
+          {
+            "heading": "Sassa uku na cin abinci: Lura, Jin Daɗi, Kamewa",
+            "text": "Hanya mai sauƙi ta tunani game da cin abinci: Lura (abinci yana jan hankali), Jin Daɗi (lada), da Kamewa (birkin da ke taimaka maka ka tsaya). Hoton da ke ƙasa yana nuna yadda waɗannan za su iya canzawa a cin abinci fiye da kima."
+          },
+          {
+            "heading": "Binciken hoton ƙwaƙwalwa a kan anorexia (Dr Guido Frank da tawagarsa, 2018)",
+            "text": "Tawagar ta ɗauki hoton ƙwaƙwalwar 'yan mata da matasan mata 56 masu shekaru 11 zuwa 21 da ke da anorexia, waɗanda suke cikin shirin magani, da 'yan mata da matasan mata 52 masu lafiya masu shekaru kamarsu. A lokacin wani aiki inda suke koyon tsammanin ɗanɗano mai zaƙi, rukunin masu anorexia sun nuna sigina mafi ƙarfi a sassan lada na ƙwaƙwalwa (caudate, nucleus accumbens da insula) fiye da rukunin masu lafiya. Wannan siginar koyo ce da ke da alaƙa da dopamine. Sigina mafi ƙarfi ta tafi tare da ganin ɗanɗano mai zaƙi bai yi daɗi sosai ba, don haka ba yana nufin sun fi jin daɗin abinci ba. Binciken ya duba lokaci ɗaya kawai, don haka ba zai iya nuna cewa wannan bambancin ƙwaƙwalwa ne ke haddasa anorexia ba.",
+            "sourceLabel": "Frank da wasu, JAMA Psychiatry, 2018 (da Turanci)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+          },
+          {
+            "heading": "Cin abinci fiye da kima: lada mai ƙarfi, kamewa mai rauni",
+            "text": "Wani bita na bincike na shekarar 2024 ya gano cewa mutanen da ke da cutar cin abinci fiye da kima sukan nuna martani mafi ƙarfi ga ladan abinci da raunin ikon kamewa (birkin ƙwaƙwalwa) fiye da mutane makamantansu da ba su da cutar. Magungunan da ke mai da hankali kan lada da kamewa suna nuna alamar nasara, amma yawancin binciken har yanzu ƙanana ne kuma ana buƙatar ƙarin bincike.",
+            "sourceLabel": "Pasquale, Boyar da Boutelle, Current Psychiatry Reports, 2024 (da Turanci)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+          }
+        ],
+        "note": "Waɗannan binciken suna kwatanta rukunonin mutane. Ba za su iya gaya maka ko kai ko wani da ka sani yana da matsalar cin abinci ba. Ma'aikacin lafiya ne kaɗai zai iya faɗin haka."
+      },
       "keyTips": [
         {
-          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Matsalolin cin abinci ba zaɓi ba ne. Ka kyautata wa kanka, ko wanda kake damuwa da shi. Zargi da kunya ba sa taimakawa.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Idan kana damuwa game da cin abincinka, yi magana da ma'aikacin lafiya ko likita. Za su iya tura ka wurin ƙwararren lafiyar tunani wanda zai taimaka maka ka yanke shawarar mataki na gaba.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
-          "sourceId": "nimh-ed",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "text": "Iyali na iya taimakawa sosai. 'Yan uwa za su iya ƙarfafa wanda suke ƙauna ya nemi taimako kuma su tallafa masa a lokacin magani, musamman matasa.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
-          "sourceId": "who-mental-health",
-          "sourceLabel": "WHO: Mental health",
-          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-        },
-        {
-          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "text": "Ga cutar cin abinci fiye da kima, manyan hanyoyin magani su ne taimakon kai mai jagora da maganin magana da ake kira CBT. Idan wani nau'in taimako bai isa ba, ma'aikacin lafiya zai iya ba da wani.",
           "sourceId": "nhs-bed-treatment",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceLabel": "NHS: Maganin cutar cin abinci fiye da kima (da Turanci)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "text": "Kada ka jira. Ana iya magance matsalolin cin abinci cikin nasara, kuma magani da wuri yana da muhimmanci don warkewa.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Matsalolin cin abinci (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Binge eating is just a lack of willpower.",
-          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "myth": "Batun ƙarfin zuciya ne kawai. Masu matsalar cin abinci za su iya tsayawa idan sun ƙara ƙoƙari.",
+          "fact": "Wannan ba gaskiya ba ne. Matsalolin cin abinci cututtuka ne masu tsanani, ba zaɓi ba. Bincike yana nuna haɗuwar kwayoyin halitta (genes), yanayin jiki, ɗabi'a, ji da abubuwan zamantakewa.",
+          "sourceLabel": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "myth": "People who binge eat just enjoy food too much.",
-          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
+          "myth": "'Yan mata kaɗai ke samun matsalar cin abinci.",
+          "fact": "Wannan ba gaskiya ba ne. Matsalolin cin abinci na iya shafar mutane na kowane shekaru, asali da jinsi, har da yara maza da maza. Ko wanda yake kama da mai lafiya na iya zama yana da tsananin rashin lafiya.",
+          "sourceLabel": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "myth": "Tsallake abinci hanya ce mai lafiya ta rage nauyi.",
+          "fact": "Wannan ba gaskiya ba ne. Tsallake abinci ko cin abinci kaɗan sosai na iya zama alamar anorexia, cuta mai tsanani. Idan kana yawan tsallake abinci ko kana damuwa game da cin abinci, yi magana da ma'aikacin lafiya.",
+          "sourceLabel": "NHS: Bayani game da anorexia nervosa (da Turanci)",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "myth": "Masu cutar cin abinci fiye da kima za su iya daina ci kawai idan sun so.",
+          "fact": "Wannan ba gaskiya ba ne. Cutar cin abinci fiye da kima matsala ce mai tsanani ta lafiyar tunani. Mutane suna ci ba tare da jin suna da iko ba, kuma yana iya yi musu wuya su tsaya ko da suna so.",
+          "sourceLabel": "NHS: Bayani game da cutar cin abinci fiye da kima (da Turanci)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
-          "myth": "Only young women experience binge eating disorder.",
-          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
-        },
-        {
-          "myth": "Being harsher on yourself will make it stop.",
-          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
-        },
-        {
-          "myth": "Nothing can really help — you just have to live with it.",
-          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "myth": "Babu abin da zai taimaka, sai dai a zauna da ita.",
+          "fact": "Wannan ba gaskiya ba ne. Babu magani ɗaya da ke aiki ga kowa, amma akwai taimako. Yawancin mutane suna warkewa daga cutar cin abinci fiye da kima da ingantaccen tallafi da magani, kamar taimakon kai mai jagora, CBT ko, ga wasu, magani.",
+          "sourceLabel": "NHS: Maganin cutar cin abinci fiye da kima (da Turanci)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "heading": "Lokacin neman taimako",
+        "intro": "Yi magana da ma'aikacin lafiya, likita ko mai ba da shawara nan ba da daɗewa ba idan kai, ko wani da ka sani:",
         "signs": [
-          "You often feel unable to stop eating or feel out of control while eating",
-          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
-          "You feel deep guilt, sadness, or disgust with yourself after eating",
-          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
-          "You are worried about a family member or friend who shows these signs"
+          "Yana yawan cin abinci kaɗan sosai, yana tsallake abinci, ko yana tsananin tsoron ƙara nauyi",
+          "Yana yawan cin abinci mai yawa sosai kuma yana jin ba zai iya tsayawa ba",
+          "Yana ƙoƙarin fitar da abinci bayan ya ci",
+          "Yana ci shi kaɗai ko a ɓoye, ko yana jin kunya ko laifi game da cin abinci",
+          "Yana tunanin abinci, nauyi ko siffar jiki kusan koyaushe",
+          "Yana jin gajiya koyaushe, ko yana kama da mai baƙin ciki, damuwa ko kaɗaici"
         ],
-        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan mutum:",
+        "urgentSigns": [
+          "Ya suma ko ya fāɗi a sume",
+          "Yana jin ciwon ƙirji",
+          "Yana tunanin cutar da kansa ko kashe kansa"
+        ],
+        "urgentNote": "Idan kana tunanin cutar da kanka, ba kai kaɗai ba ne. Faɗa wa wanda ka amince da shi kuma ka nemi taimako nan take.",
+        "helpLinks": [
+          {
+            "label": "WHO: Matsalolin cin abinci (takardar bayani kan matsalolin tunani, da Turanci)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+          },
+          {
+            "label": "NIMH: Matsalolin cin abinci – abin da ya kamata ka sani (da Turanci)",
+            "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+          }
+        ]
       },
       "sources": [
         {
+          "id": "who-mental-disorders",
+          "label": "Matsalolin tunani (sashe: Matsalolin cin abinci, da Turanci)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        },
+        {
+          "id": "who-adolescent-mental-health",
+          "label": "Lafiyar tunanin matasa (sashe: Matsalolin cin abinci, da Turanci)",
+          "organization": "Hukumar Lafiya ta Duniya (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+        },
+        {
+          "id": "nimh-ed-pub",
+          "label": "Matsalolin cin abinci: abin da ya kamata ka sani (da Turanci)",
+          "organization": "Cibiyar Lafiyar Tunani ta Ƙasar Amurka (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "id": "nimh-ed",
+          "label": "Batun lafiya: Matsalolin cin abinci (da Turanci)",
+          "organization": "Cibiyar Lafiyar Tunani ta Ƙasar Amurka (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "id": "nhs-anorexia",
+          "label": "Anorexia nervosa – Bayani (da Turanci)",
+          "organization": "NHS (Hukumar Lafiya ta Ƙasar Birtaniya)",
+          "url": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
           "id": "nhs-bed-overview",
-          "label": "Binge eating disorder — Overview",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Cutar cin abinci fiye da kima – Bayani (da Turanci)",
+          "organization": "NHS (Hukumar Lafiya ta Ƙasar Birtaniya)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
           "id": "nhs-bed-treatment",
-          "label": "Binge eating disorder — Treatment",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Cutar cin abinci fiye da kima – Magani (da Turanci)",
+          "organization": "NHS (Hukumar Lafiya ta Ƙasar Birtaniya)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         },
         {
-          "id": "nimh-ed",
-          "label": "Eating Disorders health topic",
-          "organization": "National Institute of Mental Health (NIMH)",
-          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "id": "nida-drugs-brain",
+          "label": "Ƙwayoyi, ƙwaƙwalwa da ɗabi'a: ƙwayoyi da ƙwaƙwalwa (tsarin lada da dopamine) (da Turanci)",
+          "organization": "Cibiyar Ƙasa Kan Shan Miyagun Ƙwayoyi ta Amurka (NIDA), NIH",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
         },
         {
-          "id": "who-mental-health",
-          "label": "Mental health: strengthening our response",
-          "organization": "World Health Organization (WHO)",
-          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+          "id": "frank-2018",
+          "label": "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
+          "organization": "Binciken da masana suka tantance (kyauta a PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+        },
+        {
+          "id": "pasquale-2024",
+          "label": "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",
+          "organization": "Bitar da masana suka tantance (kyauta a PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
         }
       ]
     },

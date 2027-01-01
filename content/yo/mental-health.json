@@ -1,5 +1,5 @@
 {
-  "todo": "TODO: Translate this file from English into Yoruba (yo). Keep all sourceUrl links intact.",
+  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Yoruba (yo) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
   "title": "Mental Health",
   "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
@@ -9,146 +9,232 @@
   "topics": [
     {
       "slug": "eating-and-the-mind",
-      "title": "Eating and the Mind",
-      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
-      "readingTimeMinutes": 5,
+      "title": "Jíjẹun àti Ọkàn",
+      "summary": "Anorexia, bulimia àti àìsàn àjẹjù (binge eating disorder) ní èdè tó rọrùn: ohun tí wọ́n jẹ́, àwọn ìtàn àròsọ tí a sábà máa ń gbọ́, àti ìgbà tí ó yẹ kí o wá ìrànlọ́wọ́.",
+      "readingTimeMinutes": 6,
       "featured": true,
-      "lastReviewed": "2026-12-30",
+      "lastReviewed": "2027-01-01",
       "simpleExplanation": [
-        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
-        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
-        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+        "Àwọn àìsàn ìjẹun (eating disorders) jẹ́ àìsàn líle tó ń yí bí ènìyàn ṣe ń jẹun padà, àti bí ó ṣe ń rò nípa oúnjẹ, ìwọ̀n ara àti ara rẹ̀. Kì í ṣe ohun tí ènìyàn yàn. Wọ́n máa ń pa ara àti ọkàn lára, ṣùgbọ́n pẹ̀lú ìtọ́jú, ènìyàn lè gbádùn.",
+        "Anorexia (anorexia nervosa): ènìyàn náà máa ń jẹun díẹ̀ jù nítorí ẹ̀rù ńlá pé ara òun yóò wúwo sí i, tàbí nítorí pé ó ń rí ara rẹ̀ lọ́nà tí kò tọ́. Ó lè máa rí ara rẹ̀ bí ẹni tó sanra, bí ó tilẹ̀ ti rù débi pé ó léwu. Anorexia lè gba ẹ̀mí.",
+        "Bulimia (bulimia nervosa): ènìyàn náà sábà máa ń jẹ oúnjẹ tó pọ̀ gan-an, ó sì máa ń ní ìmọ̀lára pé òun kò lè kó ara òun níjàánu, lẹ́yìn náà ó máa ń gbìyànjú láti mú oúnjẹ náà kúrò ní ara lọ́nà tó léwu. Bí àkókò ti ń lọ, èyí máa ń ba ara jẹ́.",
+        "Àìsàn àjẹjù (binge eating disorder): ènìyàn náà sábà máa ń jẹ oúnjẹ tó pọ̀ gan-an láàárín àkókò kúkúrú, ó sì máa ń ní ìmọ̀lára pé òun kò lè dúró, bí ó tilẹ̀ fẹ́ dúró. Lẹ́yìn náà, ó sábà máa ń tì í lójú tàbí kí ó máa dá ara rẹ̀ lẹ́bi, ọ̀pọ̀ sì máa ń jẹun ní ìkọ̀kọ̀.",
+        "Ẹnikẹ́ni lè ní àìsàn ìjẹun, láìka ọjọ́ orí, akọ tàbí abo, tàbí ibi tí ó ti wá sí. Kò sí ìtọ́jú kan ṣoṣo tó ń ṣiṣẹ́ fún gbogbo ènìyàn, ṣùgbọ́n ìrànlọ́wọ́ wà: ìtọ́jú nípa ọ̀rọ̀ sísọ (psychotherapy), ìtọ́jú dókítà, ìrànlọ́wọ́ nípa jíjẹun, àti fún àwọn kan, oògùn. Wíwá ìrànlọ́wọ́ ní kùtùkùtù ṣe pàtàkì fún ìmúláradá."
       ],
       "brainModel": {
-        "title": "Three parts of the brain involved in eating",
-        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
-        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "title": "Apá mẹ́ta jíjẹun: Kíyèsí, Gbádùn, Ìkóra-ẹni-níjàánu",
+        "intro": "A lè ro jíjẹun bí apá mẹ́ta tó ń ṣiṣẹ́ pọ̀. Àwòrán ìkọ́ni ni èyí láti ṣàlàyé ìwádìí tó wà lókè, kì í ṣe àyẹ̀wò ìṣègùn. Yí padà láàárín ìgbésí ayé ojoojúmọ́ àti àjẹjù láti fi wé ara wọn.",
+        "takeaway": "Ìwádìí so àjẹjù mọ́ ìfà èrè tó lágbára jù àti bíréèkì tó rọ̀ jù. Ọ̀rọ̀ àmì ọpọlọ àti ìlera ni, kì í ṣe àìní agbára ìfẹ́-inú, ìrànlọ́wọ́ sì wà.",
         "parts": [
           {
             "id": "notice",
-            "title": "Notice",
-            "subtitle": "Food feels important",
-            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
-            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
-            "levelLabel": "Turned up"
+            "title": "Kíyèsí",
+            "subtitle": "Oúnjẹ ń fa àkíyèsí",
+            "everydayRole": "Ó ń ràn ọ́ lọ́wọ́ láti kíyèsí oúnjẹ tó wà ní àyíká rẹ, kí o sì rántí pé ara rẹ nílò rẹ̀.",
+            "inBingeEating": "Oúnjẹ àti àwọn nǹkan tó ń rán ọ létí oúnjẹ lè túbọ̀ fa àkíyèsí, ó sì lè ṣòro láti fojú fò wọ́n.",
+            "levelLabel": "Ó ti ga sí i"
           },
           {
             "id": "enjoy",
-            "title": "Enjoy",
-            "subtitle": "The reward",
-            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
-            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
-            "levelLabel": "Stronger pull"
+            "title": "Gbádùn",
+            "subtitle": "Èrè",
+            "everydayRole": "Ó ń fúnni ní ìmọ̀lára dídùn nígbà tí o bá tọ́ oúnjẹ tí o fẹ́ràn wò, èyí sì ń mú kí o fẹ́ jẹun lẹ́ẹ̀kan sí i.",
+            "inBingeEating": "Ìfà sí oúnjẹ lè lágbára sí i, pàápàá kí a tó jẹun, bí oúnjẹ náà kò tilẹ̀ dùn tó bí a ṣe rò.",
+            "levelLabel": "Ìfà tó lágbára jù"
           },
           {
             "id": "stop",
-            "title": "Stop",
-            "subtitle": "The brake",
-            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
-            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
-            "levelLabel": "Weaker brake"
+            "title": "Ìkóra-ẹni-níjàánu",
+            "subtitle": "Bíréèkì",
+            "everydayRole": "Ó ń ṣiṣẹ́ bí bíréèkì tó ń ràn ọ́ lọ́wọ́ láti dánu dúró nígbà tí o bá ti yó.",
+            "inBingeEating": "Bíréèkì náà lè rọ̀, nítorí náà dídúró lè ṣòro gan-an bí o tilẹ̀ fẹ́ dúró.",
+            "levelLabel": "Bíréèkì tó rọ̀ jù"
           }
         ]
       },
+      "goDeeper": {
+        "title": "Jinlẹ̀ sí i: ọpọlọ àti jíjẹun",
+        "credit": "Olùdarí ìwádìí: Jenna Boshra",
+        "intro": "Àwọn onímọ̀ sáyẹ́ǹsì ṣì ń kọ́ bí ọpọlọ ṣe kópa nínú àwọn àìsàn ìjẹun. Èyí ni díẹ̀ lára ìwádìí náà ní èdè tó rọrùn. Ó ń ràn wá lọ́wọ́ láti lóye àwọn àìsàn wọ̀nyí, ṣùgbọ́n kì í ṣe àyẹ̀wò, kò sì lè rọ́pò òṣìṣẹ́ ìlera.",
+        "points": [
+          {
+            "heading": "Dopamine àti ètò èrè",
+            "text": "Dopamine jẹ́ kẹ́míkà tó ń gbé iṣẹ́ jíṣẹ́ nínú ọpọlọ. Ó jẹ́ apá kan ètò èrè ọpọlọ, èyí tó ń mú kí a fẹ́ tún àwọn nǹkan tó dùn mọ́ wa ṣe, bí jíjẹun.",
+            "sourceLabel": "NIH (NIDA): Oògùn olóró àti ọpọlọ (ní èdè Gẹ̀ẹ́sì)",
+            "sourceUrl": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+          },
+          {
+            "heading": "Apá mẹ́ta jíjẹun: Kíyèsí, Gbádùn, Ìkóra-ẹni-níjàánu",
+            "text": "Ọ̀nà tó rọrùn láti ronú nípa jíjẹun: Kíyèsí (oúnjẹ ń fa àkíyèsí), Gbádùn (èrè), àti Ìkóra-ẹni-níjàánu (bíréèkì tó ń ràn ọ́ lọ́wọ́ láti dúró). Àwòrán tó wà nísàlẹ̀ fi bí ìwọ̀nyí ṣe lè yí padà nínú àjẹjù hàn."
+          },
+          {
+            "heading": "Ìwádìí àwòrán ọpọlọ nínú anorexia (Dókítà Guido Frank àti ẹgbẹ́ rẹ̀, 2018)",
+            "text": "Ẹgbẹ́ náà ya àwòrán ọpọlọ àwọn ọmọbìnrin àti ọ̀dọ́bìnrin 56, tí ọjọ́ orí wọn wà láàárín ọdún 11 sí 21, tí wọ́n ní anorexia, tí wọ́n sì ń gba ìtọ́jú, àti àwọn ọmọbìnrin àti ọ̀dọ́bìnrin 52 tí ara wọn le, tí ọjọ́ orí wọn jọra. Nígbà iṣẹ́ kan tí wọ́n ti ń kọ́ láti retí adùn dídùn, àwọn tó ní anorexia fi àmì tó lágbára jù hàn ní àwọn apá èrè nínú ọpọlọ (caudate, nucleus accumbens àti insula) ju àwọn tí ara wọn le lọ. Àmì ẹ̀kọ́ tó ní í ṣe pẹ̀lú dopamine ni èyí. Àmì tó lágbára jù bá a lọ pẹ̀lú pé adùn dídùn náà kò dùn mọ́ wọn tó, nítorí náà kò túmọ̀ sí pé wọ́n gbádùn oúnjẹ jù. Ìwádìí náà wo àkókò kan ṣoṣo, nítorí náà kò lè fi hàn pé ìyàtọ̀ ọpọlọ yìí ló ń fa anorexia.",
+            "sourceLabel": "Frank àti àwọn mìíràn, JAMA Psychiatry, 2018 (ní èdè Gẹ̀ẹ́sì)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+          },
+          {
+            "heading": "Àjẹjù: èrè tó lágbára jù, ìkóra-ẹni-níjàánu tó rọ̀ jù",
+            "text": "Àtúnyẹ̀wò ìwádìí kan ní ọdún 2024 rí i pé àwọn tó ní àìsàn àjẹjù sábà máa ń fèsì sí èrè oúnjẹ lọ́nà tó lágbára jù, agbára ìkóra-ẹni-níjàánu wọn (bíréèkì ọpọlọ) sì máa ń rọ̀ jù ti àwọn ènìyàn tó jọ wọ́n tí kò ní àìsàn náà. Àwọn ìtọ́jú tó dojú kọ èrè àti ìkóra-ẹni-níjàánu dà bí ẹni pé wọ́n lè ṣiṣẹ́, ṣùgbọ́n ọ̀pọ̀ ìwádìí títí di ìsinsìnyí kéré, a sì nílò ìwádìí sí i.",
+            "sourceLabel": "Pasquale, Boyar àti Boutelle, Current Psychiatry Reports, 2024 (ní èdè Gẹ̀ẹ́sì)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+          }
+        ],
+        "note": "Àwọn ìwádìí wọ̀nyí ń fi àwọn ẹgbẹ́ ènìyàn wé ara wọn. Wọn kò lè sọ fún ọ bóyá ìwọ tàbí ẹnìkan tí o mọ̀ ní àìsàn ìjẹun. Òṣìṣẹ́ ìlera nìkan ló lè sọ bẹ́ẹ̀."
+      },
       "keyTips": [
         {
-          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Àìsàn ìjẹun kì í ṣe ohun tí ènìyàn yàn. Ṣe ara rẹ jẹ́jẹ́, tàbí ẹni tí ọ̀rọ̀ rẹ̀ ń dà ọ́ láàmú. Ẹ̀bi àti ìtìjú kò ràn wá lọ́wọ́.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Bí ọ̀rọ̀ jíjẹun rẹ bá ń dà ọ́ láàmú, bá òṣìṣẹ́ ìlera tàbí dókítà sọ̀rọ̀. Wọ́n lè rán ọ sí ọ̀jọ̀gbọ́n ìlera ọpọlọ tó lè ràn ọ́ lọ́wọ́ láti pinnu ìgbésẹ̀ tó kàn.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
-          "sourceId": "nimh-ed",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "text": "Ẹbí lè ṣèrànwọ́ gan-an. Àwọn ará ilé lè rọ ẹni tí wọ́n fẹ́ràn láti wá ìrànlọ́wọ́, kí wọ́n sì tì í lẹ́yìn nígbà ìtọ́jú, pàápàá àwọn ọ̀dọ́.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
-          "sourceId": "who-mental-health",
-          "sourceLabel": "WHO: Mental health",
-          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-        },
-        {
-          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "text": "Fún àìsàn àjẹjù, àwọn ìtọ́jú pàtàkì ni ìrànlọ́wọ́-ara-ẹni pẹ̀lú ìtọ́sọ́nà àti ìtọ́jú nípa ọ̀rọ̀ sísọ tí a ń pè ní CBT. Bí irú ìrànlọ́wọ́ kan kò bá tó, òṣìṣẹ́ ìlera lè fúnni ní òmíràn.",
           "sourceId": "nhs-bed-treatment",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceLabel": "NHS: Ìtọ́jú àìsàn àjẹjù (ní èdè Gẹ̀ẹ́sì)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "text": "Má ṣe dúró. A lè tọ́jú àwọn àìsàn ìjẹun ní àṣeyọrí, ìtọ́jú ní kùtùkùtù sì ṣe pàtàkì fún ìmúláradá.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Binge eating is just a lack of willpower.",
-          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "myth": "Ọ̀rọ̀ agbára ìfẹ́-inú lásán ni. Àwọn tó ní àìsàn ìjẹun lè dúró bí wọ́n bá gbìyànjú sí i.",
+          "fact": "Èyí kì í ṣe òótọ́. Àwọn àìsàn ìjẹun jẹ́ àìsàn líle, kì í ṣe ohun tí ènìyàn yàn. Ìwádìí tọ́ka sí àpapọ̀ ohun-ìdílé (genes), ìṣẹ̀dá ara, ìwà, ìmọ̀lára àti àwọn ohun àwùjọ.",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "myth": "People who binge eat just enjoy food too much.",
-          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
+          "myth": "Àwọn ọmọbìnrin nìkan ló ń ní àìsàn ìjẹun.",
+          "fact": "Èyí kì í ṣe òótọ́. Àìsàn ìjẹun lè kan ènìyàn ní ọjọ́ orí èyíkéyìí, láti ibikíbi, akọ tàbí abo, títí kan àwọn ọmọkùnrin àti ọkùnrin. Kódà ẹni tí ó dà bí ẹni pé ara rẹ̀ le lè ṣàìsàn gidigidi.",
+          "sourceLabel": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "myth": "Fífo oúnjẹ jẹ́ ọ̀nà tó dára fún ìlera láti dín ara kù.",
+          "fact": "Èyí kì í ṣe òótọ́. Fífo oúnjẹ tàbí jíjẹ oúnjẹ díẹ̀ gan-an lè jẹ́ àmì anorexia, àìsàn líle kan. Bí o bá ń fo oúnjẹ nígbà gbogbo tàbí tí ọ̀rọ̀ jíjẹun bá ń dà ọ́ láàmú, bá òṣìṣẹ́ ìlera sọ̀rọ̀.",
+          "sourceLabel": "NHS: Àkópọ̀ nípa anorexia nervosa (ní èdè Gẹ̀ẹ́sì)",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "myth": "Àwọn tó ní àìsàn àjẹjù lè kàn dẹ́kun jíjẹ bí wọ́n bá fẹ́.",
+          "fact": "Èyí kì í ṣe òótọ́. Àìsàn àjẹjù jẹ́ àìsàn ọpọlọ líle. Àwọn ènìyàn máa ń jẹun láìní ìmọ̀lára pé àwọn ló ń darí ara wọn, ó sì lè ṣòro fún wọn láti dúró bí wọ́n tilẹ̀ fẹ́.",
+          "sourceLabel": "NHS: Àkópọ̀ nípa àìsàn àjẹjù (ní èdè Gẹ̀ẹ́sì)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
-          "myth": "Only young women experience binge eating disorder.",
-          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
-        },
-        {
-          "myth": "Being harsher on yourself will make it stop.",
-          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
-        },
-        {
-          "myth": "Nothing can really help — you just have to live with it.",
-          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "myth": "Kò sí ohun tó lè ṣèrànwọ́, o kàn ní láti máa gbé pẹ̀lú rẹ̀ ni.",
+          "fact": "Èyí kì í ṣe òótọ́. Kò sí ìtọ́jú kan ṣoṣo tó ń ṣiṣẹ́ fún gbogbo ènìyàn, ṣùgbọ́n ìrànlọ́wọ́ wà. Ọ̀pọ̀ ènìyàn máa ń gbádùn láti inú àìsàn àjẹjù pẹ̀lú ìtìlẹ́yìn àti ìtọ́jú tó yẹ, bí ìrànlọ́wọ́-ara-ẹni pẹ̀lú ìtọ́sọ́nà, CBT tàbí, fún àwọn kan, oògùn.",
+          "sourceLabel": "NHS: Ìtọ́jú àìsàn àjẹjù (ní èdè Gẹ̀ẹ́sì)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "heading": "Ìgbà tí ó yẹ kí o wá ìrànlọ́wọ́",
+        "intro": "Bá òṣìṣẹ́ ìlera, dókítà tàbí olùdámọ̀ràn sọ̀rọ̀ láìpẹ́ bí ìwọ, tàbí ẹnìkan tí o mọ̀:",
         "signs": [
-          "You often feel unable to stop eating or feel out of control while eating",
-          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
-          "You feel deep guilt, sadness, or disgust with yourself after eating",
-          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
-          "You are worried about a family member or friend who shows these signs"
+          "Bá ń jẹun díẹ̀ gan-an nígbà gbogbo, ń fo oúnjẹ, tàbí ń bẹ̀rù gan-an pé ara òun yóò wúwo sí i",
+          "Bá ń jẹ oúnjẹ tó pọ̀ gan-an nígbà gbogbo, tí ó sì ń ní ìmọ̀lára pé òun kò lè dúró",
+          "Bá ń gbìyànjú láti mú oúnjẹ kúrò ní ara lẹ́yìn tí ó jẹun tán",
+          "Bá ń jẹun ní òun nìkan tàbí ní ìkọ̀kọ̀, tàbí tí jíjẹun ń tì í lójú tàbí tí ó ń dá ara rẹ̀ lẹ́bi",
+          "Bá ń ronú nípa oúnjẹ, ìwọ̀n ara tàbí ìrísí ara fẹ́rẹ̀ẹ́ ní gbogbo ìgbà",
+          "Bá ń rẹ̀ ẹ́ nígbà gbogbo, tàbí tí ó dà bí ẹni tí ìbànújẹ́ bá, tí ọkàn rẹ̀ kò balẹ̀, tàbí tí ó ń yẹra fún àwọn ènìyàn"
         ],
-        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+        "urgentHeading": "Lọ sí ilé ìwòsàn tàbí kíníìkì báyìí bí ẹnìkan bá:",
+        "urgentSigns": [
+          "Dákú tàbí ṣubú lulẹ̀ láìmọ nǹkan kan",
+          "Ní ìrora àyà",
+          "Ní èrò láti ṣe ara rẹ̀ léṣe tàbí láti pa ara rẹ̀"
+        ],
+        "urgentNote": "Bí o bá ní èrò láti ṣe ara rẹ léṣe, ìwọ nìkan kọ́. Sọ fún ẹni tí o fọkàn tán, kí o sì wá ìrànlọ́wọ́ lójú ẹsẹ̀.",
+        "helpLinks": [
+          {
+            "label": "WHO: Àwọn àìsàn ìjẹun (ìwé-ìsọfúnni nípa àìsàn ọpọlọ, ní èdè Gẹ̀ẹ́sì)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+          },
+          {
+            "label": "NIMH: Àwọn àìsàn ìjẹun – ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+            "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+          }
+        ]
       },
       "sources": [
         {
+          "id": "who-mental-disorders",
+          "label": "Àwọn àìsàn ọpọlọ (apá: Àwọn àìsàn ìjẹun, ní èdè Gẹ̀ẹ́sì)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        },
+        {
+          "id": "who-adolescent-mental-health",
+          "label": "Ìlera ọpọlọ àwọn ọ̀dọ́ (apá: Àwọn àìsàn ìjẹun, ní èdè Gẹ̀ẹ́sì)",
+          "organization": "Àjọ Ìlera Àgbáyé (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+        },
+        {
+          "id": "nimh-ed-pub",
+          "label": "Àwọn àìsàn ìjẹun: ohun tí o nílò láti mọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "Ilé-ẹ̀kọ́ Ìlera Ọpọlọ ti Orílẹ̀-èdè Amẹ́ríkà (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "id": "nimh-ed",
+          "label": "Kókó ìlera: Àwọn àìsàn ìjẹun (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "Ilé-ẹ̀kọ́ Ìlera Ọpọlọ ti Orílẹ̀-èdè Amẹ́ríkà (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "id": "nhs-anorexia",
+          "label": "Anorexia nervosa – Àkópọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "NHS (Iṣẹ́ Ìlera Orílẹ̀-èdè UK)",
+          "url": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
           "id": "nhs-bed-overview",
-          "label": "Binge eating disorder — Overview",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Àìsàn àjẹjù – Àkópọ̀ (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "NHS (Iṣẹ́ Ìlera Orílẹ̀-èdè UK)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
           "id": "nhs-bed-treatment",
-          "label": "Binge eating disorder — Treatment",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Àìsàn àjẹjù – Ìtọ́jú (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "NHS (Iṣẹ́ Ìlera Orílẹ̀-èdè UK)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         },
         {
-          "id": "nimh-ed",
-          "label": "Eating Disorders health topic",
-          "organization": "National Institute of Mental Health (NIMH)",
-          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "id": "nida-drugs-brain",
+          "label": "Oògùn olóró, ọpọlọ àti ìwà: oògùn olóró àti ọpọlọ (ètò èrè àti dopamine) (ní èdè Gẹ̀ẹ́sì)",
+          "organization": "Ilé-ẹ̀kọ́ Orílẹ̀-èdè Amẹ́ríkà lórí Ìlòkulò Oògùn Olóró (NIDA), NIH",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
         },
         {
-          "id": "who-mental-health",
-          "label": "Mental health: strengthening our response",
-          "organization": "World Health Organization (WHO)",
-          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+          "id": "frank-2018",
+          "label": "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
+          "organization": "Ìwádìí tí àwọn onímọ̀ ti yẹ̀wò (ọ̀fẹ́ lórí PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+        },
+        {
+          "id": "pasquale-2024",
+          "label": "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",
+          "organization": "Àtúnyẹ̀wò tí àwọn onímọ̀ ti yẹ̀wò (ọ̀fẹ́ lórí PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
         }
       ]
     },

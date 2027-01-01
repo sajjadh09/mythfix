@@ -1,5 +1,5 @@
 {
-  "todo": "TODO: Translate this file from English into Uzbek (uz). Keep all sourceUrl links intact.",
+  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Uzbek (uz) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
   "title": "Mental Health",
   "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
@@ -9,146 +9,232 @@
   "topics": [
     {
       "slug": "eating-and-the-mind",
-      "title": "Eating and the Mind",
-      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
-      "readingTimeMinutes": 5,
+      "title": "Ovqatlanish va ruhiyat",
+      "summary": "Anoreksiya, bulimiya va kompulsiv ortiqcha ovqatlanish oddiy soʻzlar bilan: ular nima, keng tarqalgan afsonalar va qachon yordam soʻrash kerak.",
+      "readingTimeMinutes": 6,
       "featured": true,
-      "lastReviewed": "2026-12-30",
+      "lastReviewed": "2027-01-01",
       "simpleExplanation": [
-        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
-        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
-        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+        "Ovqatlanish buzilishlari — bu insonning qanday ovqatlanishini hamda ovqat, vazn va oʻz tanasiga munosabatini oʻzgartiradigan jiddiy kasalliklar. Bu tanlov emas. Ular tanaga ham, ruhiyatga ham zarar yetkazadi, lekin davolanish bilan odamlar sogʻayib ketadi.",
+        "Anoreksiya (nerv anoreksiyasi): odam vazn olishdan qattiq qoʻrqqani yoki oʻz tanasini notoʻgʻri koʻrgani uchun juda kam ovqat yeydi. U xavfli darajada ozgʻin boʻlsa ham, oʻzini semiz deb hisoblashi mumkin. Anoreksiya hayot uchun xavfli boʻlishi mumkin.",
+        "Bulimiya (nerv bulimiyasi): odam tez-tez juda koʻp ovqat yeydi va oʻzini nazorat qila olmayotganini his qiladi, soʻngra yegan ovqatidan zararli yoʻllar bilan qutulishga urinadi. Vaqt oʻtishi bilan bu tanaga zarar yetkazadi.",
+        "Kompulsiv ortiqcha ovqatlanish: odam tez-tez qisqa vaqt ichida juda koʻp ovqat yeydi va toʻxtamoqchi boʻlsa ham toʻxtay olmasligini his qiladi. Keyin u koʻpincha uyat yoki aybdorlik his qiladi, koʻpchilik esa yashirincha ovqatlanadi.",
+        "Ovqatlanish buzilishi yoshi, jinsi va kelib chiqishidan qatʼi nazar har kimda boʻlishi mumkin. Hammaga mos keladigan bitta davo yoʻq, lekin yordam bor: psixoterapiya, tibbiy yordam, ovqatlanishda koʻmak va baʼzi odamlar uchun dori. Erta yordam sogʻayish uchun muhim."
       ],
       "brainModel": {
-        "title": "Three parts of the brain involved in eating",
-        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
-        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "title": "Ovqatlanishning uch qismi: Payqash, Zavqlanish, Nazorat",
+        "intro": "Ovqatlanishni birga ishlaydigan uch qism sifatida tasavvur qilish mumkin. Bu yuqoridagi tadqiqotlarni tushuntirish uchun oʻquv sxemasi, tibbiy test emas. Solishtirish uchun kundalik hayot va ortiqcha ovqatlanish oʻrtasida almashtiring.",
+        "takeaway": "Tadqiqotlar kompulsiv ortiqcha ovqatlanishni kuchliroq mukofot istagi va kuchsizroq «tormoz» bilan bogʻlaydi. Gap iroda kuchsizligida emas, miya signallari va salomatlikda, va yordam bor.",
         "parts": [
           {
             "id": "notice",
-            "title": "Notice",
-            "subtitle": "Food feels important",
-            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
-            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
-            "levelLabel": "Turned up"
+            "title": "Payqash",
+            "subtitle": "Ovqat eʼtiborni tortadi",
+            "everydayRole": "Atrofdagi ovqatni payqashga va tanaga ovqat kerakligini eslashga yordam beradi.",
+            "inBingeEating": "Ovqat va uni eslatadigan narsalar koʻproq eʼtiborni tortishi va ularni eʼtiborsiz qoldirish qiyinroq boʻlishi mumkin.",
+            "levelLabel": "Kuchaygan"
           },
           {
             "id": "enjoy",
-            "title": "Enjoy",
-            "subtitle": "The reward",
-            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
-            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
-            "levelLabel": "Stronger pull"
+            "title": "Zavqlanish",
+            "subtitle": "Mukofot",
+            "everydayRole": "Yoqtirgan ovqatingizni yeganingizda yoqimli his beradi, shuning uchun keyin yana yegingiz keladi.",
+            "inBingeEating": "Ovqatga intilish kuchliroq boʻlishi mumkin, ayniqsa ovqatdan oldin, hatto ovqat kutilgandek yoqimli boʻlmasa ham.",
+            "levelLabel": "Kuchliroq intilish"
           },
           {
             "id": "stop",
-            "title": "Stop",
-            "subtitle": "The brake",
-            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
-            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
-            "levelLabel": "Weaker brake"
+            "title": "Nazorat",
+            "subtitle": "Tormoz",
+            "everydayRole": "Tormoz kabi ishlaydi: toʻyganingizda toʻxtab, pauza qilishga yordam beradi.",
+            "inBingeEating": "Tormoz kuchsizroq boʻlishi mumkin, shuning uchun toʻxtamoqchi boʻlsangiz ham toʻxtash juda qiyin boʻlishi mumkin.",
+            "levelLabel": "Kuchsizroq tormoz"
           }
         ]
       },
+      "goDeeper": {
+        "title": "Chuqurroq: miya va ovqatlanish",
+        "credit": "Tadqiqot rahbari: Jenna Boshra",
+        "intro": "Olimlar miyaning ovqatlanish buzilishlaridagi rolini hali oʻrganmoqda. Bu yerda ushbu tadqiqotlarning bir qismi oddiy soʻzlar bilan berilgan. Ular bu kasalliklarni tushunishga yordam beradi, lekin bu test emas va tibbiyot xodimining oʻrnini bosmaydi.",
+        "points": [
+          {
+            "heading": "Dofamin va mukofot tizimi",
+            "text": "Dofamin — miyadagi kimyoviy xabarchi. U miyaning mukofot tizimining bir qismi boʻlib, bizni ovqatlanish kabi yoqimli narsalarni takrorlashga undaydi.",
+            "sourceLabel": "NIH (NIDA): Giyohvand moddalar va miya (ingliz tilida)",
+            "sourceUrl": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+          },
+          {
+            "heading": "Ovqatlanishning uch qismi: Payqash, Zavqlanish, Nazorat",
+            "text": "Ovqatlanish haqida oddiy fikrlash usuli: Payqash (ovqat eʼtiborni tortadi), Zavqlanish (mukofot) va Nazorat (toʻxtashga yordam beradigan tormoz). Quyidagi sxema ular kompulsiv ortiqcha ovqatlanishda qanday oʻzgarishi mumkinligini koʻrsatadi."
+          },
+          {
+            "heading": "Anoreksiyada miya skaneri bilan oʻtkazilgan tadqiqot (doktor Gvido Frank va jamoasi, 2018)",
+            "text": "Jamoa anoreksiyasi bor, davolanish dasturida boʻlgan 11 yoshdan 21 yoshgacha boʻlgan 56 nafar qiz va yosh ayolning hamda shu yoshdagi 52 nafar sogʻlom qiz va yosh ayolning miyasini skanerladi. Ular shirin taʼmni kutishni oʻrganadigan topshiriq paytida anoreksiyasi bor guruhda miyaning mukofot sohalarida (dumli yadro, yondosh yadro va orolcha) signal sogʻlom guruhga qaraganda kuchliroq boʻldi. Bu dofamin bilan bogʻliq oʻrganish signalidir. Kuchliroq signal shirin taʼmni kamroq yoqimli deb baholash bilan birga kuzatildi, demak bu ular ovqatdan koʻproq zavqlanganini anglatmaydi. Tadqiqot faqat bir vaqt nuqtasini oʻrgangan, shuning uchun u miyadagi bu farq anoreksiyaga sabab boʻlishini koʻrsata olmaydi.",
+            "sourceLabel": "Frank va boshqalar, JAMA Psychiatry, 2018 (ingliz tilida)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+          },
+          {
+            "heading": "Kompulsiv ortiqcha ovqatlanish: kuchliroq mukofot, kuchsizroq nazorat",
+            "text": "2024-yilgi tadqiqotlar sharhi shuni koʻrsatdiki, kompulsiv ortiqcha ovqatlanishi bor odamlarda bu buzilishi yoʻq oʻxshash odamlarga qaraganda ovqat mukofotiga javob odatda kuchliroq, toʻxtatuvchi nazorat (miyaning «tormozi») esa kuchsizroq boʻladi. Mukofot va nazoratga qaratilgan davolash usullari istiqbolli koʻrinadi, lekin hozircha koʻpchilik tadqiqotlar kichik va koʻproq tadqiqot kerak.",
+            "sourceLabel": "Pasquale, Boyar va Boutelle, Current Psychiatry Reports, 2024 (ingliz tilida)",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+          }
+        ],
+        "note": "Bu tadqiqotlar odamlar guruhlarini solishtiradi. Ular sizda yoki tanishingizda ovqatlanish buzilishi bor-yoʻqligini ayta olmaydi. Buni faqat tibbiyot xodimi aniqlay oladi."
+      },
       "keyTips": [
         {
-          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Ovqatlanish buzilishlari tanlov emas. Oʻzingizga yoki xavotir olayotgan odamingizga mehribon boʻling. Ayblash va uyaltirish yordam bermaydi.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Ovqatlanishingiz sizni xavotirga solsa, tibbiyot xodimi yoki shifokor bilan gaplashing. U sizni keyingi qadamlarni hal qilishga yordam beradigan ruhiy salomatlik mutaxassisiga yoʻllashi mumkin.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
-          "sourceId": "nimh-ed",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "text": "Oila katta yordam berishi mumkin. Oila aʼzolari yaqin odamini yordam soʻrashga undashi va davolanish paytida, ayniqsa oʻsmirlarni, qoʻllab-quvvatlashi mumkin.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
-          "sourceId": "who-mental-health",
-          "sourceLabel": "WHO: Mental health",
-          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-        },
-        {
-          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "text": "Kompulsiv ortiqcha ovqatlanishda asosiy davo — yoʻnaltirilgan oʻz-oʻziga yordam va KXT (kognitiv-xulq-atvor terapiyasi) deb ataladigan psixoterapiya. Agar bir turdagi yordam yetarli boʻlmasa, tibbiyot xodimi boshqasini taklif qilishi mumkin.",
           "sourceId": "nhs-bed-treatment",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "sourceLabel": "NHS: Kompulsiv ortiqcha ovqatlanishni davolash (ingliz tilida)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "text": "Kutmang. Ovqatlanish buzilishlarini muvaffaqiyatli davolash mumkin va erta davolash sogʻayish uchun muhim.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Binge eating is just a lack of willpower.",
-          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "myth": "Bu shunchaki iroda kuchi masalasi. Ovqatlanish buzilishi bor odamlar koʻproq harakat qilsa, toʻxtay olardi.",
+          "fact": "Bu toʻgʻri emas. Ovqatlanish buzilishlari jiddiy kasalliklar, tanlov emas. Tadqiqotlar genlar, biologiya, xulq-atvor, his-tuygʻular va ijtimoiy omillarning birikmasini koʻrsatadi.",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "myth": "People who binge eat just enjoy food too much.",
-          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
+          "myth": "Ovqatlanish buzilishlari faqat qizlarda boʻladi.",
+          "fact": "Bu toʻgʻri emas. Ovqatlanish buzilishlari har qanday yosh, kelib chiqish va jinsdagi odamlarda, jumladan oʻgʻil bolalar va erkaklarda ham boʻlishi mumkin. Sogʻlom koʻrinadigan odam ham ogʻir kasal boʻlishi mumkin.",
+          "sourceLabel": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "myth": "Ovqatni tashlab ketish — ozishning sogʻlom usuli.",
+          "fact": "Bu toʻgʻri emas. Ovqatni tashlab ketish yoki juda kam ovqatlanish jiddiy kasallik boʻlgan anoreksiya belgisi boʻlishi mumkin. Agar siz tez-tez ovqatni tashlab ketsangiz yoki ovqatlanish haqida xavotirlansangiz, tibbiyot xodimi bilan gaplashing.",
+          "sourceLabel": "NHS: Nerv anoreksiyasi — umumiy maʼlumot (ingliz tilida)",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "myth": "Kompulsiv ortiqcha ovqatlanishi bor odamlar xohlasa, shunchaki yeyishni toʻxtata olardi.",
+          "fact": "Bu toʻgʻri emas. Kompulsiv ortiqcha ovqatlanish jiddiy ruhiy salomatlik holati. Odamlar oʻzini nazorat qila olmay ovqatlanadi va toʻxtamoqchi boʻlsa ham toʻxtash qiyin boʻlishi mumkin.",
+          "sourceLabel": "NHS: Kompulsiv ortiqcha ovqatlanish — umumiy maʼlumot (ingliz tilida)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
-          "myth": "Only young women experience binge eating disorder.",
-          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
-        },
-        {
-          "myth": "Being harsher on yourself will make it stop.",
-          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
-        },
-        {
-          "myth": "Nothing can really help — you just have to live with it.",
-          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
+          "myth": "Hech narsa yordam bermaydi, bu bilan shunchaki yashash kerak.",
+          "fact": "Bu toʻgʻri emas. Hammaga mos keladigan bitta davo yoʻq, lekin yordam bor. Koʻpchilik odamlar toʻgʻri qoʻllab-quvvatlash va davolash — yoʻnaltirilgan oʻz-oʻziga yordam, KXT yoki baʼzilar uchun dori — bilan kompulsiv ortiqcha ovqatlanishdan sogʻayib ketadi.",
+          "sourceLabel": "NHS: Kompulsiv ortiqcha ovqatlanishni davolash (ingliz tilida)",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "heading": "Qachon yordam soʻrash kerak",
+        "intro": "Agar siz yoki tanishingiz quyidagilarga duch kelsa, tez orada tibbiyot xodimi, shifokor yoki maslahatchi bilan gaplashing:",
         "signs": [
-          "You often feel unable to stop eating or feel out of control while eating",
-          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
-          "You feel deep guilt, sadness, or disgust with yourself after eating",
-          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
-          "You are worried about a family member or friend who shows these signs"
+          "Tez-tez juda kam ovqatlanadi, ovqatni tashlab ketadi yoki vazn olishdan juda qoʻrqadi",
+          "Tez-tez juda koʻp ovqat yeydi va toʻxtay olmasligini his qiladi",
+          "Ovqatlangandan keyin ovqatdan qutulishga urinadi",
+          "Yolgʻiz yoki yashirincha ovqatlanadi, ovqatlanishdan uyaladi yoki oʻzini aybdor his qiladi",
+          "Deyarli doim ovqat, vazn yoki tana shakli haqida oʻylaydi",
+          "Doim charchoqni his qiladi yoki tushkun, xavotirli yoki odamovi koʻrinadi"
         ],
-        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+        "urgentHeading": "Agar odam quyidagi holatda boʻlsa, hoziroq klinika yoki kasalxonaga boring:",
+        "urgentSigns": [
+          "Hushidan ketsa",
+          "Koʻkragida ogʻriq boʻlsa",
+          "Oʻziga zarar yetkazish yoki oʻz joniga qasd qilish haqida oʻylasa"
+        ],
+        "urgentNote": "Agar sizda oʻzingizga zarar yetkazish haqida fikrlar boʻlsa, siz yolgʻiz emassiz. Ishonchli odamga ayting va darhol yordam soʻrang.",
+        "helpLinks": [
+          {
+            "label": "JSST: Ovqatlanish buzilishlari («Ruhiy buzilishlar» maʼlumotnomasi, ingliz tilida)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+          },
+          {
+            "label": "NIMH: Ovqatlanish buzilishlari — bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+            "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+          }
+        ]
       },
       "sources": [
         {
+          "id": "who-mental-disorders",
+          "label": "Ruhiy buzilishlar («Ovqatlanish buzilishlari» boʻlimi, ingliz tilida)",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        },
+        {
+          "id": "who-adolescent-mental-health",
+          "label": "Oʻsmirlarning ruhiy salomatligi («Ovqatlanish buzilishlari» boʻlimi, ingliz tilida)",
+          "organization": "Jahon sogʻliqni saqlash tashkiloti (JSST)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+        },
+        {
+          "id": "nimh-ed-pub",
+          "label": "Ovqatlanish buzilishlari: bilishingiz kerak boʻlgan narsalar (ingliz tilida)",
+          "organization": "AQSh Milliy ruhiy salomatlik instituti (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "id": "nimh-ed",
+          "label": "Ovqatlanish buzilishlari mavzusi (ingliz tilida)",
+          "organization": "AQSh Milliy ruhiy salomatlik instituti (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        },
+        {
+          "id": "nhs-anorexia",
+          "label": "Nerv anoreksiyasi — umumiy maʼlumot (ingliz tilida)",
+          "organization": "NHS (Buyuk Britaniya Milliy sogʻliqni saqlash xizmati)",
+          "url": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
           "id": "nhs-bed-overview",
-          "label": "Binge eating disorder — Overview",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Kompulsiv ortiqcha ovqatlanish — umumiy maʼlumot (ingliz tilida)",
+          "organization": "NHS (Buyuk Britaniya Milliy sogʻliqni saqlash xizmati)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
           "id": "nhs-bed-treatment",
-          "label": "Binge eating disorder — Treatment",
-          "organization": "NHS (UK National Health Service)",
+          "label": "Kompulsiv ortiqcha ovqatlanish — davolash (ingliz tilida)",
+          "organization": "NHS (Buyuk Britaniya Milliy sogʻliqni saqlash xizmati)",
           "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         },
         {
-          "id": "nimh-ed",
-          "label": "Eating Disorders health topic",
-          "organization": "National Institute of Mental Health (NIMH)",
-          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "id": "nida-drugs-brain",
+          "label": "Giyohvand moddalar, miya va xulq-atvor: giyohvand moddalar va miya (mukofot tizimi va dofamin) (ingliz tilida)",
+          "organization": "AQSh Giyohvand moddalarni suisteʼmol qilish milliy instituti (NIDA), NIH",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
         },
         {
-          "id": "who-mental-health",
-          "label": "Mental health: strengthening our response",
-          "organization": "World Health Organization (WHO)",
-          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+          "id": "frank-2018",
+          "label": "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
+          "organization": "Taqriz qilingan tadqiqot (PubMed Central’da ochiq)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+        },
+        {
+          "id": "pasquale-2024",
+          "label": "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",
+          "organization": "Taqriz qilingan sharh (PubMed Central’da ochiq)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
         }
       ]
     },
