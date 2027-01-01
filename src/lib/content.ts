@@ -114,6 +114,11 @@ export function getSearchIndex(locale: string): SearchableTopic[] {
             .map((p) => `${p.title} ${p.subtitle} ${p.everydayRole} ${p.inBingeEating}`)
             .join(" ")}`
         : "";
+      const deeperText = topic.goDeeper
+        ? `${topic.goDeeper.title} ${topic.goDeeper.intro} ${topic.goDeeper.points
+            .map((p) => `${p.heading} ${p.text}`)
+            .join(" ")}`
+        : "";
 
       results.push({
         categorySlug: category.slug,
@@ -132,6 +137,7 @@ export function getSearchIndex(locale: string): SearchableTopic[] {
           tipText,
           mythText,
           brainText,
+          deeperText,
         ]
           .join(" ")
           .toLowerCase(),

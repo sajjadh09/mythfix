@@ -9,133 +9,189 @@
     {
       "slug": "eating-and-the-mind",
       "title": "Eating and the Mind",
-      "summary": "Understanding binge eating disorder in simple words — how the brain's Notice, Enjoy, and Stop signals work, and why it is not about willpower.",
-      "readingTimeMinutes": 5,
+      "summary": "Anorexia, bulimia and binge eating disorder in simple words: what they are, common myths, and when to get help.",
+      "readingTimeMinutes": 6,
       "featured": true,
-      "lastReviewed": "2026-12-30",
+      "lastReviewed": "2027-01-01",
       "simpleExplanation": [
-        "Binge eating disorder is a real mental health condition where a person regularly eats a large amount of food in a short time and feels unable to stop, even when they want to. Afterwards, people often feel deep sadness, guilt, or shame — and many keep it a secret.",
-        "This is not about being weak, greedy, or lacking willpower. Scientists and doctors understand that the brain plays a big role in driving these urges, especially when someone is under stress, feeling overwhelmed, lonely, or emotionally drained.",
-        "Anyone of any age, gender, or background can experience binge eating disorder. The reassuring news is that it is treatable. With understanding, kindness, and the right professional support, people can rebuild a calmer, safer relationship with eating."
+        "Eating disorders are serious illnesses that change how a person eats and how they feel about food, weight and their body. They are not a choice. They can harm the body and the mind, but with treatment people can recover.",
+        "Anorexia (anorexia nervosa): the person eats far too little because of a strong fear of gaining weight or a wrong picture of their own body. They may see themselves as big even when they are dangerously thin. Anorexia can be life-threatening.",
+        "Bulimia (bulimia nervosa): the person often eats a very large amount of food and feels out of control, and then tries to get rid of the food in harmful ways. Over time this damages the body.",
+        "Binge eating disorder: the person often eats a very large amount of food in a short time and feels they cannot stop, even when they want to. Afterwards they often feel ashamed or guilty, and many eat in secret.",
+        "Anyone can get an eating disorder, whatever their age, sex or background. No single treatment works for everyone, but help is available: talking therapy, medical care, support with eating and, for some people, medicine. Getting help early is important for recovery."
       ],
       "brainModel": {
-        "title": "Three parts of the brain involved in eating",
-        "intro": "Think of eating as a conversation between three signals in your brain. In binge eating, those signals can get out of balance — so it is not about willpower.",
-        "takeaway": "In binge eating, the reward signal is stronger and the brake is weaker. It is a brain-signal imbalance, not a lack of willpower.",
+        "title": "Three parts of eating: Notice, Enjoy, Control",
+        "intro": "A simple way to picture eating is three parts working together. This is a teaching picture to explain the research above, not a medical test. Switch between everyday life and binge eating to compare.",
+        "takeaway": "Research links binge eating to a stronger reward pull and a weaker brake. It is about brain signals and health, not weak willpower, and help is available.",
         "parts": [
           {
             "id": "notice",
             "title": "Notice",
-            "subtitle": "Food feels important",
-            "everydayRole": "Helps you pay attention to food around you and remember that eating matters for energy and comfort.",
-            "inBingeEating": "This signal turns up loud, making food feel urgent and hard to stop thinking about — especially during stress or tired moments.",
+            "subtitle": "Food gets your attention",
+            "everydayRole": "Helps you notice food around you and remember that your body needs it.",
+            "inBingeEating": "Food and things that remind you of food can grab more attention and feel harder to ignore.",
             "levelLabel": "Turned up"
           },
           {
             "id": "enjoy",
             "title": "Enjoy",
             "subtitle": "The reward",
-            "everydayRole": "Gives a warm feeling of pleasure and relief when you taste food you like.",
-            "inBingeEating": "The reward signal feels stronger and more pulling, so the brain pushes hard to keep chasing that comfort feeling.",
+            "everydayRole": "Gives a good feeling when you taste food you like, which makes you want to eat again later.",
+            "inBingeEating": "The pull towards food can feel stronger, especially before eating, even if eating does not feel as good as expected.",
             "levelLabel": "Stronger pull"
           },
           {
             "id": "stop",
-            "title": "Stop",
+            "title": "Control",
             "subtitle": "The brake",
-            "everydayRole": "Acts like a gentle brake pedal, helping you pause and notice when you feel comfortably done.",
-            "inBingeEating": "The brake signal feels weaker or slower to turn on, so even when you want to stop, it can feel hard to press pause.",
+            "everydayRole": "Works like a brake that helps you pause and stop when you have had enough.",
+            "inBingeEating": "The brake can be weaker, so stopping can feel very hard even when you want to stop.",
             "levelLabel": "Weaker brake"
           }
         ]
       },
+      "goDeeper": {
+        "title": "Go deeper: the brain and eating",
+        "credit": "Research lead: Jenna Boshra",
+        "intro": "Scientists are still learning how the brain is involved in eating disorders. Here is some of that research in simple words. It helps explain these illnesses, but it is not a test and it does not replace a health worker.",
+        "points": [
+          {
+            "heading": "Dopamine and the reward system",
+            "text": "Dopamine is a chemical messenger in the brain. It is part of the brain's reward system, which helps us want to repeat things that feel good, like eating.",
+            "sourceLabel": "NIH (NIDA): Drugs and the brain",
+            "sourceUrl": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+          },
+          {
+            "heading": "Three parts of eating: Notice, Enjoy, Control",
+            "text": "One simple way to think about eating: Notice (food gets your attention), Enjoy (the reward), and Control (the brake that helps you stop). The picture below shows how these can change in binge eating."
+          },
+          {
+            "heading": "A brain-scan study in anorexia (Dr Guido Frank and team, 2018)",
+            "text": "The team scanned the brains of 56 girls and young women aged 11 to 21 with anorexia, who were in a treatment programme, and 52 healthy girls and young women of similar age. During a task where they learned to expect a sweet taste, the group with anorexia showed a stronger signal in reward areas of the brain (the caudate, nucleus accumbens and insula) than the healthy group. This is a learning signal linked to dopamine. A stronger signal went with rating the sweet taste as less pleasant, so it does not mean they enjoyed food more. The study looked at one point in time, so it cannot show that this brain difference causes anorexia.",
+            "sourceLabel": "Frank and others, JAMA Psychiatry 2018",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+          },
+          {
+            "heading": "Binge eating: stronger reward, weaker control",
+            "text": "A 2024 research review found that people with binge eating disorder tend to show a stronger response to food reward and weaker inhibitory control (the brain's brake) than similar people without the disorder. Treatments that target reward and control look promising, but most studies so far are small and more research is needed.",
+            "sourceLabel": "Pasquale, Boyar and Boutelle, Current Psychiatry Reports 2024",
+            "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
+          }
+        ],
+        "note": "These studies compare groups of people. They cannot tell you whether you or someone you know has an eating disorder. Only a health worker can do that."
+      },
       "keyTips": [
         {
-          "text": "Be kind to yourself after a hard moment. Shame and harsh self-criticism increase stress, which can make urges even louder.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "Eating disorders are not a choice. Be kind to yourself, or to the person you are worried about. Blame and shame do not help.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Eating disorders – what you need to know",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Talk to someone you trust — a close friend, family member, or doctor. Binge eating thrives in silence, and sharing it can lift a heavy burden.",
-          "sourceId": "nhs-bed-overview",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "text": "If you are worried about your eating, talk to a health worker or doctor. They can send you to a mental health professional who can help you decide the next steps.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Eating disorders – what you need to know",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Notice what feelings show up right before an urge — such as stress, boredom, sadness, loneliness, or tiredness — simply to understand your patterns without judging yourself.",
-          "sourceId": "nimh-ed",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "text": "Family can help a lot. Family members can encourage a loved one to get help and support them during treatment, especially teenagers.",
+          "sourceId": "nimh-ed-pub",
+          "sourceLabel": "NIMH: Eating disorders – what you need to know",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "text": "Build calm ways to care for strong emotions, such as stepping outside for fresh air, resting, taking slow breaths, listening to music, or messaging a friend.",
-          "sourceId": "who-mental-health",
-          "sourceLabel": "WHO: Mental health",
-          "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
-        },
-        {
-          "text": "Ask a health professional about proven talking therapies, such as cognitive behavioural therapy (CBT) or guided self-help, which help strengthen the brain's pause-and-cope skills.",
+          "text": "For binge eating disorder, the main treatments are guided self-help and a talking therapy called CBT. If one kind of help is not enough, a health worker can offer another.",
           "sourceId": "nhs-bed-treatment",
           "sourceLabel": "NHS: Binge eating disorder treatment",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "text": "Do not wait. Eating disorders can be treated successfully, and early treatment is important for recovery.",
+          "sourceId": "nimh-ed",
+          "sourceLabel": "NIMH: Eating disorders",
+          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Binge eating is just a lack of willpower.",
-          "fact": "Binge eating is a real mental health condition linked to how the brain's Notice, Enjoy, and Stop signals work — along with stress, emotions, and biology. When the brake is weaker and the reward is stronger, willpower alone is not enough.",
-          "sourceLabel": "NIMH: Eating disorders",
-          "sourceUrl": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+          "myth": "It's just willpower. People with eating disorders could stop if they tried harder.",
+          "fact": "This is not true. Eating disorders are serious illnesses, not a choice. Research points to a mix of genes, biology, behaviour, feelings and social factors.",
+          "sourceLabel": "NIMH: Eating disorders – what you need to know",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
-          "myth": "People who binge eat just enjoy food too much.",
-          "fact": "During a binge, many people do not even feel joyful — they often feel disconnected, rushed, uncomfortable, or upset. It is usually about coping with strong urges or hard feelings, not simply enjoying a meal.",
+          "myth": "Only girls get eating disorders.",
+          "fact": "This is not true. Eating disorders can affect people of all ages, backgrounds and sexes, including boys and men. Even people who look healthy can be very ill.",
+          "sourceLabel": "NIMH: Eating disorders – what you need to know",
+          "sourceUrl": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+        },
+        {
+          "myth": "Skipping meals is a healthy way to lose weight.",
+          "fact": "This is not true. Missing meals or eating very little can be a sign of anorexia, a serious illness. If you often skip meals or worry about eating, talk to a health worker.",
+          "sourceLabel": "NHS: Anorexia nervosa overview",
+          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "myth": "People with binge eating disorder could just stop eating if they wanted to.",
+          "fact": "This is not true. Binge eating disorder is a serious mental health condition. People eat without feeling in control, and may struggle to stop even when they want to.",
           "sourceLabel": "NHS: Binge eating disorder overview",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
         },
         {
-          "myth": "Only young women experience binge eating disorder.",
-          "fact": "People of any gender, age, culture, or background can experience binge eating disorder, including men, teenagers, and older adults.",
-          "sourceLabel": "NHS: Binge eating disorder overview",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
-        },
-        {
-          "myth": "Being harsher on yourself will make it stop.",
-          "fact": "Guilt and strict self-punishment tend to add emotional pressure and keep the cycle going. Compassionate care and evidence-based support work far better.",
-          "sourceLabel": "NHS: Binge eating disorder treatment",
-          "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
-        },
-        {
-          "myth": "Nothing can really help — you just have to live with it.",
-          "fact": "Effective treatments exist, including guided self-help, talking therapies like CBT, and support from doctors and counsellors. Many people recover and feel much more at peace.",
+          "myth": "Nothing can help, you just have to live with it.",
+          "fact": "This is not true. No single treatment works for everyone, but help is available. Most people recover from binge eating disorder with the right support and treatment, such as guided self-help, CBT or, for some people, medicine.",
           "sourceLabel": "NHS: Binge eating disorder treatment",
           "sourceUrl": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "You deserve support whenever eating feels stressful or hard to live with. Consider speaking with a doctor, nurse, or mental health counsellor if:",
+        "heading": "When to get help",
+        "intro": "Talk to a health worker, doctor or counsellor soon if you, or someone you know:",
         "signs": [
-          "You often feel unable to stop eating or feel out of control while eating",
-          "You regularly eat alone or in secret because you feel embarrassed or ashamed",
-          "You feel deep guilt, sadness, or disgust with yourself after eating",
-          "Stress about eating is affecting your sleep, mood, work, school, or friendships",
-          "You are worried about a family member or friend who shows these signs"
+          "Often eats very little, skips meals, or is very afraid of gaining weight",
+          "Often eats a very large amount of food and feels unable to stop",
+          "Tries to get rid of food after eating",
+          "Eats alone or in secret, or feels ashamed or guilty about eating",
+          "Thinks about food, weight or body shape most of the time",
+          "Feels tired all the time, or seems low, worried or withdrawn"
         ],
-        "urgentNote": "If you ever feel hopeless or have thoughts of hurting yourself, please reach out to a trusted person, a local emergency service, or a mental health crisis line right away. You do not have to carry this alone."
+        "urgentHeading": "Go to a clinic or hospital now if someone:",
+        "urgentSigns": [
+          "Faints or passes out",
+          "Has chest pain",
+          "Has thoughts of self-harm or suicide"
+        ],
+        "urgentNote": "If you have thoughts of hurting yourself, you are not alone. Tell someone you trust and get help right away.",
+        "helpLinks": [
+          {
+            "label": "WHO: Eating disorders (Mental disorders fact sheet)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+          },
+          {
+            "label": "NIMH: Eating disorders – what you need to know",
+            "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
+          }
+        ]
       },
       "sources": [
         {
-          "id": "nhs-bed-overview",
-          "label": "Binge eating disorder — Overview",
-          "organization": "NHS (UK National Health Service)",
-          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+          "id": "who-mental-disorders",
+          "label": "Mental disorders (section: Eating disorders)",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         },
         {
-          "id": "nhs-bed-treatment",
-          "label": "Binge eating disorder — Treatment",
-          "organization": "NHS (UK National Health Service)",
-          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+          "id": "who-adolescent-mental-health",
+          "label": "Mental health of adolescents (section: Eating disorders)",
+          "organization": "World Health Organization (WHO)",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+        },
+        {
+          "id": "nimh-ed-pub",
+          "label": "Eating Disorders: What You Need to Know",
+          "organization": "National Institute of Mental Health (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/publications/eating-disorders"
         },
         {
           "id": "nimh-ed",
@@ -144,10 +200,40 @@
           "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
         },
         {
-          "id": "who-mental-health",
-          "label": "Mental health: strengthening our response",
-          "organization": "World Health Organization (WHO)",
-          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+          "id": "nhs-anorexia",
+          "label": "Anorexia nervosa – Overview",
+          "organization": "NHS (UK National Health Service)",
+          "url": "https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+        },
+        {
+          "id": "nhs-bed-overview",
+          "label": "Binge eating disorder – Overview",
+          "organization": "NHS (UK National Health Service)",
+          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/overview/"
+        },
+        {
+          "id": "nhs-bed-treatment",
+          "label": "Binge eating disorder – Treatment",
+          "organization": "NHS (UK National Health Service)",
+          "url": "https://www.nhs.uk/mental-health/conditions/binge-eating/treatment/"
+        },
+        {
+          "id": "nida-drugs-brain",
+          "label": "Drugs, Brains, and Behavior: Drugs and the Brain (reward system and dopamine)",
+          "organization": "National Institute on Drug Abuse (NIDA), NIH",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+        },
+        {
+          "id": "frank-2018",
+          "label": "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
+          "organization": "Peer-reviewed study (open access on PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/"
+        },
+        {
+          "id": "pasquale-2024",
+          "label": "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",
+          "organization": "Peer-reviewed review (open access on PubMed Central)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/"
         }
       ]
     },

@@ -53,6 +53,29 @@ export interface BrainModelSection {
   parts: BrainPart[];
 }
 
+export interface HelpLink {
+  label: string;
+  url: string;
+}
+
+export interface GoDeeperPoint {
+  heading: string;
+  text: string;
+  sourceLabel?: string;
+  sourceUrl?: string;
+}
+
+/** Optional research section, shown closed by default. */
+export interface GoDeeperSection {
+  title: string;
+  /** Credit line shown on the closed toggle, e.g. "Research lead: Jenna Boshra". */
+  credit?: string;
+  intro: string;
+  points: GoDeeperPoint[];
+  /** Short note shown under the research points. */
+  note?: string;
+}
+
 export interface Topic {
   slug: string;
   title: string;
@@ -62,12 +85,20 @@ export interface Topic {
   lastReviewed: string;
   simpleExplanation: string[];
   brainModel?: BrainModelSection;
+  /** When present, the brain model is shown inside this closed-by-default section. */
+  goDeeper?: GoDeeperSection;
   keyTips: HealthTip[];
   mythsVsFacts: MythFact[];
   whenToSeeDoctor: {
+    /** Overrides the default "When to see a doctor" heading. */
+    heading?: string;
     intro: string;
     signs: string[];
+    /** Signs that need a clinic straight away, shown in their own box. */
+    urgentHeading?: string;
+    urgentSigns?: string[];
     urgentNote?: string;
+    helpLinks?: HelpLink[];
   };
   sources: SourceLink[];
 }

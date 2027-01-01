@@ -21,6 +21,7 @@ import {
 import { CATEGORY_THEMES } from "@/lib/theme";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { BrainModelVisual } from "@/components/BrainModelVisual";
+import { GoDeeperSection } from "@/components/GoDeeperSection";
 
 export const dynamicParams = true;
 
@@ -125,8 +126,9 @@ export default async function TopicPage({
         </div>
       </section>
 
-      {/* Optional Interactive 3-Part Brain Model (for Eating and the Mind) */}
-      {topic.brainModel && (
+      {/* Optional Interactive 3-Part Brain Model (for Eating and the Mind).
+          When the topic has a "Go deeper" section, the model is shown inside it instead. */}
+      {topic.brainModel && !topic.goDeeper && (
         <BrainModelVisual
           model={topic.brainModel}
           everydayLabel={t("brainEveryday")}
@@ -246,7 +248,7 @@ export default async function TopicPage({
             id="doctor-heading"
             className="text-[25px] sm:text-[28px] font-bold text-[#152420]"
           >
-            {t("doctorHeading")}
+            {topic.whenToSeeDoctor.heading ?? t("doctorHeading")}
           </h2>
         </div>
 
@@ -269,12 +271,72 @@ export default async function TopicPage({
           ))}
         </ul>
 
+        {topic.whenToSeeDoctor.urgentSigns &&
+          topic.whenToSeeDoctor.urgentSigns.length > 0 && (
+            <div className="rounded-2xl bg-[#fbe4dc] border border-[#eab8a6] p-5 space-y-3">
+              {topic.whenToSeeDoctor.urgentHeading && (
+                <p className="flex items-center gap-2 text-[18px] font-bold text-[#7a2410]">
+                  <AlertTriangle className="w-5 h-5 shrink-0" aria-hidden="true" />
+                  <span>{topic.whenToSeeDoctor.urgentHeading}</span>
+                </p>
+              )}
+              <ul className="space-y-2 pl-1">
+                {topic.whenToSeeDoctor.urgentSigns.map((sign, idx) => (
+                  <li
+                    key={idx}
+                    className="flex items-start gap-3 text-[17px] font-semibold text-[#5c1f0d] leading-relaxed"
+                  >
+                    <span
+                      className="w-2 h-2 rounded-full bg-[#a8341a] mt-2.5 shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span>{sign}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
         {topic.whenToSeeDoctor.urgentNote && (
           <p className="pt-2 text-[16px] font-semibold text-[#7a3314] leading-relaxed">
             {topic.whenToSeeDoctor.urgentNote}
           </p>
         )}
+
+        {topic.whenToSeeDoctor.helpLinks &&
+          topic.whenToSeeDoctor.helpLinks.length > 0 && (
+            <div className="pt-1 flex flex-wrap gap-2">
+              {topic.whenToSeeDoctor.helpLinks.map((link) => (
+                <a
+                  key={link.url}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="source-pill"
+                >
+                  <span>{link.label}</span>
+                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              ))}
+            </div>
+          )}
       </section>
+
+      {/* Optional "Go deeper" research section, closed by default */}
+      {topic.goDeeper && (
+        <GoDeeperSection
+          section={topic.goDeeper}
+          sourcePrefix={t("sourcePrefix")}
+        >
+          {topic.brainModel && (
+            <BrainModelVisual
+              model={topic.brainModel}
+              everydayLabel={t("brainEveryday")}
+              bingeLabel={t("brainInBinge")}
+            />
+          )}
+        </GoDeeperSection>
+      )}
 
       {/* Sources */}
       <section aria-labelledby="sources-heading" className="space-y-4">

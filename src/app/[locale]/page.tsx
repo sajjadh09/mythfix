@@ -18,6 +18,12 @@ import { CategoryIcon } from "@/components/CategoryIcon";
 import { SearchSection } from "@/components/SearchSection";
 import { MythCardSection } from "@/components/MythCardSection";
 
+const FEATURED_CHIP_STYLES: Record<"notice" | "enjoy" | "stop", string> = {
+  notice: "text-[#8f5810] border-[#ecd9b4]",
+  enjoy: "text-[#963b52] border-[#edd0d7]",
+  stop: "text-[#0e6359] border-[#c7e1dc]",
+};
+
 export default async function HomePage({
   params,
 }: {
@@ -147,17 +153,18 @@ export default async function HomePage({
               <p className="text-[17px] text-[#423d33] leading-relaxed max-w-2xl">
                 {featured.topic.summary}
               </p>
-              <div className="pt-1 flex flex-wrap gap-2">
-                <span className="px-3 py-1 rounded-full bg-white text-[14px] font-semibold text-[#8f5810] border border-[#ecd9b4]">
-                  Notice
-                </span>
-                <span className="px-3 py-1 rounded-full bg-white text-[14px] font-semibold text-[#963b52] border border-[#edd0d7]">
-                  Enjoy
-                </span>
-                <span className="px-3 py-1 rounded-full bg-white text-[14px] font-semibold text-[#0e6359] border border-[#c7e1dc]">
-                  Stop
-                </span>
-              </div>
+              {featured.topic.brainModel && (
+                <div className="pt-1 flex flex-wrap gap-2">
+                  {featured.topic.brainModel.parts.map((part) => (
+                    <span
+                      key={part.id}
+                      className={`px-3 py-1 rounded-full bg-white text-[14px] font-semibold border ${FEATURED_CHIP_STYLES[part.id]}`}
+                    >
+                      {part.title}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
 
             <Link
