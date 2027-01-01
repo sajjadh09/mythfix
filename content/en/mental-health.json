@@ -162,6 +162,16 @@
           "Has chest pain",
           "Has thoughts of self-harm or suicide"
         ],
+        "urgentSources": [
+          {
+            "label": "NHS: Fainting – when to call 999",
+            "url": "https://www.nhs.uk/conditions/fainting/"
+          },
+          {
+            "label": "NHS: Chest pain – when to call 999",
+            "url": "https://www.nhs.uk/conditions/chest-pain/"
+          }
+        ],
         "urgentNote": "If you have thoughts of hurting yourself, you are not alone. Tell someone you trust and get help right away.",
         "helpLinks": [
           {

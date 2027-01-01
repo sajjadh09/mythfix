@@ -97,6 +97,8 @@ export interface Topic {
     /** Signs that need a clinic straight away, shown in their own box. */
     urgentHeading?: string;
     urgentSigns?: string[];
+    /** Trusted pages (e.g. NHS "call 999" sections) backing the urgent signs, shown inside the urgent box. */
+    urgentSources?: HelpLink[];
     urgentNote?: string;
     helpLinks?: HelpLink[];
   };

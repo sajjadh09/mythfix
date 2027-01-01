@@ -294,6 +294,23 @@ export default async function TopicPage({
                   </li>
                 ))}
               </ul>
+              {topic.whenToSeeDoctor.urgentSources &&
+                topic.whenToSeeDoctor.urgentSources.length > 0 && (
+                  <div className="pt-1 flex flex-wrap gap-2">
+                    {topic.whenToSeeDoctor.urgentSources.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="source-pill"
+                      >
+                        <span>{link.label}</span>
+                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                      </a>
+                    ))}
+                  </div>
+                )}
             </div>
           )}
 

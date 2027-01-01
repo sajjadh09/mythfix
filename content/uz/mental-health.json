@@ -163,6 +163,16 @@
           "Koʻkragida ogʻriq boʻlsa",
           "Oʻziga zarar yetkazish yoki oʻz joniga qasd qilish haqida oʻylasa"
         ],
+        "urgentSources": [
+          {
+            "label": "NHS: Hushdan ketish — qachon tez yordam chaqirish kerak (ingliz tilida)",
+            "url": "https://www.nhs.uk/conditions/fainting/"
+          },
+          {
+            "label": "NHS: Koʻkrakdagi ogʻriq — qachon tez yordam chaqirish kerak (ingliz tilida)",
+            "url": "https://www.nhs.uk/conditions/chest-pain/"
+          }
+        ],
         "urgentNote": "Agar sizda oʻzingizga zarar yetkazish haqida fikrlar boʻlsa, siz yolgʻiz emassiz. Ishonchli odamga ayting va darhol yordam soʻrang.",
         "helpLinks": [
           {

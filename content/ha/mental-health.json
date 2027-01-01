@@ -163,6 +163,16 @@
           "Yana jin ciwon ƙirji",
           "Yana tunanin cutar da kansa ko kashe kansa"
         ],
+        "urgentSources": [
+          {
+            "label": "NHS: Suma – lokacin kiran gaggawa (da Turanci)",
+            "url": "https://www.nhs.uk/conditions/fainting/"
+          },
+          {
+            "label": "NHS: Ciwon kirji – lokacin kiran gaggawa (da Turanci)",
+            "url": "https://www.nhs.uk/conditions/chest-pain/"
+          }
+        ],
         "urgentNote": "Idan kana tunanin cutar da kanka, ba kai kaɗai ba ne. Faɗa wa wanda ka amince da shi kuma ka nemi taimako nan take.",
         "helpLinks": [
           {

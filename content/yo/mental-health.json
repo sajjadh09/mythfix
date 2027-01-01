@@ -163,6 +163,16 @@
           "Ní ìrora àyà",
           "Ní èrò láti ṣe ara rẹ̀ léṣe tàbí láti pa ara rẹ̀"
         ],
+        "urgentSources": [
+          {
+            "label": "NHS: Dídákú – ìgbà tí o gbọ́dọ̀ pe pàjáwìrì (ní èdè Gẹ̀ẹ́sì)",
+            "url": "https://www.nhs.uk/conditions/fainting/"
+          },
+          {
+            "label": "NHS: Ìrora àyà – ìgbà tí o gbọ́dọ̀ pe pàjáwìrì (ní èdè Gẹ̀ẹ́sì)",
+            "url": "https://www.nhs.uk/conditions/chest-pain/"
+          }
+        ],
         "urgentNote": "Bí o bá ní èrò láti ṣe ara rẹ léṣe, ìwọ nìkan kọ́. Sọ fún ẹni tí o fọkàn tán, kí o sì wá ìrànlọ́wọ́ lójú ẹsẹ̀.",
         "helpLinks": [
           {
