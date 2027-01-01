@@ -1,26 +1,39 @@
 /**
  * Simple keyword checks (several languages) for danger signs and self-harm.
  * These run before and independently of the AI, so the clinic box still shows
- * if the AI is down. They are deliberately broad: a false alarm only adds a
- * "go to a clinic" box.
+ * if the AI is down.
+ *
+ * Emergency words are SYMPTOMS or SITUATIONS (chest pain, fainting, not
+ * breathing, fits, heavy bleeding, swallowed poison), never disease names.
+ * A claim that only names a disease ("lemon water cures cholera") must not
+ * raise the clinic box. Symptom words stay broad on purpose: a false alarm
+ * only adds a "go to a clinic" box, a miss could cost a life.
  */
 
 const EMERGENCY_KEYWORDS = [
   // English
-  "chest pain", "fainted", "fainting", "passed out", "unconscious", "can't breathe", "cannot breathe",
-  "difficulty breathing", "not breathing", "seizure", "convulsion", "fits", "stroke", "heavy bleeding",
-  "bleeding a lot", "coughing blood", "vomiting blood", "blood in vomit", "poison", "poisoned", "overdose",
-  "snake bite", "snakebite", "stiff neck", "very high fever",
+  "chest pain", "pain in my chest", "pain in his chest", "pain in her chest", "fainted", "fainting",
+  "passed out", "collapsed", "unconscious", "won't wake up", "can't breathe", "cannot breathe",
+  "can't breath", "difficulty breathing", "trouble breathing", "struggling to breathe", "not breathing",
+  "seizure", "convulsion", "convulsing", "fits", "having a stroke", "face drooping", "heavy bleeding",
+  "bleeding a lot", "won't stop bleeding", "coughing blood", "coughing up blood", "vomiting blood",
+  "blood in vomit", "poisoned", "swallowed poison", "drank poison", "ate poison", "overdose", "overdosed",
+  "snake bite", "snakebite", "bitten by a snake", "stiff neck", "very high fever",
   // Hausa
-  "ciwon kirji", "ciwon ƙirji", "suma", "ya suma", "ta suma", "farfadiya", "zubar jini", "guba",
+  "ciwon kirji", "ciwon ƙirji", "ya suma", "ta suma", "na suma", "sun suma", "farfadiya",
+  "zubar jini", "jini yana zuba", "ya sha guba", "ta sha guba", "na sha guba", "ba ya numfashi",
+  "ba ta numfashi", "wahalar numfashi", "sari ya ciji", "maciji ya sare",
   // Yoruba
-  "irora àyà", "irora aya", "dákú", "daku", "gìrì", "giri", "majele", "májèlé",
+  "irora àyà", "irora aya", "àyà ń dùn", "aya n dun", "dákú", "daku", "gìrì", "giri", "jẹ májèlé",
+  "je majele", "mu májèlé", "mu majele", "kò lè mí", "ko le mi", "ẹ̀jẹ̀ ń dà", "eje n da",
+  "ejò bù", "ejo bu",
   // Russian
-  "боль в груди", "обморок", "потерял сознание", "потеряла сознание", "не могу дышать", "судорог",
-  "кровотечение", "отравлен", "передозиров",
+  "боль в груди", "болит грудь", "обморок", "потерял сознание", "потеряла сознание", "не могу дышать",
+  "не может дышать", "задыха", "судорог", "сильное кровотечение", "кровотечение", "отравился",
+  "отравилась", "отравлен", "передозиров", "укусила змея",
   // Uzbek
   "ko'krak og'rig", "koʻkrak ogʻrig", "ko‘krak og‘rig", "hushdan ketdi", "hushidan ketdi", "nafas ololmay",
-  "tutqanoq", "qon ketish", "zaharlan",
+  "tutqanoq", "qon ketish", "qon ketyapti", "zaharlan", "ilon chaqdi",
 ];
 
 const SELF_HARM_KEYWORDS = [
