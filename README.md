@@ -37,7 +37,36 @@ Team: **Myth Busters**
   - Yoruba (`yo`) — English fallback marked `TODO`
 - **File-based JSON content** in `/content/<language>/<category>.json` — no database required, so new topics can be added without changing application code.
 
-> **Scope note:** Rumour checker and offline mode are intentionally not included in this version and will be added in a future milestone.
+- **Rumour Checker** (`/<language>/check`, big button on the home page): paste a health claim and press Check. See [Rumour Checker](#rumour-checker) below.
+
+> **Scope note:** Offline mode is not included yet and will be added in a future milestone.
+
+---
+
+## Rumour Checker
+
+Page: `/<language>/check` (all 5 languages). API: `POST /api/check` with `{ "claim": "...", "locale": "en" }`.
+
+What the server route does, in order:
+
+1. **Limits:** claims over 500 characters are refused, and there is a simple per-IP rate limit (8 checks a minute). The rate limit is kept in memory, so on Vercel (serverless) it is **best-effort only**: each server instance counts on its own. The claim is always treated as data: it is placed between clear markers in the prompt and the AI is told to ignore any instructions inside it.
+2. **Our myth cards first:** the claim is compared with every MythFix myth card in all languages.
+3. **Language and translation:** Google Gemini (`gemini-3.8-flash`, a stable Flash model with a free tier, see https://ai.google.dev/gemini-api/docs/models and https://ai.google.dev/gemini-api/docs/pricing) detects the language, translates the claim to English and picks matching cards.
+4. **Fact checks:** Google Fact Check Tools `claims:search` (English, up to 5 results). Only results about the same claim are kept (Gemini judges each by number; it cannot add any).
+5. **Verdict:** Gemini gives a verdict (true / false / misleading / unverified) and risk (Safe / Careful / Dangerous), written in the user's language, using only those matches and trusted health guidance. If it is unsure, or nothing backs the answer, the verdict is "unverified".
+
+Safety rules:
+
+- **Links:** the AI never writes links. Sources shown are only: Fact Check result links, our myth card sources, or a fixed list of WHO and NHS pages checked by hand (`src/lib/checker/allowlist.ts`). The AI can only pick ids from that list.
+- **Danger signs and self-harm:** a multi-language keyword check plus an AI flag. If either fires, a "go to a clinic now" box is shown first, with NHS emergency links.
+- **No doses or diet tips:** the AI is told never to give them, and any sentence that looks like a dose or amount is removed before it is shown.
+- **Failures:** if Fact Check fails, the answer uses Gemini with trusted sources. If Gemini fails or a key is missing, the page shows a friendly message (and any card or safety links it can still find) instead of crashing.
+- **Privacy:** nothing the user types is saved or logged.
+- The page shows: "AI can make mistakes. This is not medical advice."
+
+Keys are set only as server environment variables on Vercel: `GEMINI_API_KEY` and `FACTCHECK_API_KEY`. They are read in the route handler only, never sent to the browser and never in the code. For local testing, put them in `.env.local` (ignored by git).
+
+The checker UI text in uz, ru, ha and yo (the `checker` strings in `messages/`) is an AI-assisted draft that needs native-speaker review, like the other translations.
 
 ---
 
@@ -106,9 +135,10 @@ UI strings live in `messages/<locale>.json`.
 ## Credits and licence
 
 - Myths marked with a report link come from **"Monitoring health misinformation in Nigeria: A collection of potentially harmful claims"**, quarterly reports by researchers from the **Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi**, published by **Africa Check** (funded by the Bill & Melinda Gates Foundation) under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Reports: https://africacheck.org/what-we-do/fact-checking-research. The structured dataset is in `/data` (see `data/README_africacheck.md`).
-- **Changes we made:** we shortened the claims, rewrote them in plain language, paired each with guidance from WHO or NHS, and translated them. Each fact opens with a clear line saying the myth is not true or not proven, doses from the original claims are removed, and local language labels use standard spelling ("Igbo", not "Ibo" as printed in some reports). The raw dataset in `/data` keeps the reports' original wording.
+- **Changes we made:** we shortened the claims, rewrote them in plain language, paired each with guidance from WHO or NHS, and translated them. Each fact opens with a clear line saying the myth is not true or not proven, doses from the original claims are removed, and local language labels and names use standard spelling ("Igbo", not "Ibo", and "Efinrin" for the Yoruba name of scent leaf, not "Efirin", as printed in some reports). The raw dataset in `/data` keeps the reports' original wording.
 - **Our adapted myth card content (`content/*/cards/`) is shared under the same licence, CC BY-SA 4.0.**
 - Facts and advice come from public WHO and NHS pages linked on each card.
+- **Rumour Checker:** fact checks come from **Google Fact Check Tools** (https://toolbox.google.com/factcheck/explorer). Each fact check is the work of its **original publisher**, whose name and link are shown with every result. Verdicts, translations and explanations are written with **Google Gemini**. The Eating and the Mind "clinic now" box links to the NHS pages on fainting and chest pain (their "call 999" sections).
 - **Eating and the Mind** (`content/<language>/mental-health.json`, slug `eating-and-the-mind`): **Research lead: Jenna Boshra.** Main facts come from WHO, NIMH and NHS pages linked on the page. The "Go deeper" section summarises Frank et al., *JAMA Psychiatry* 2018 (https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/), Pasquale, Boyar and Boutelle, *Current Psychiatry Reports* 2024 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/) and NIDA (NIH) on dopamine and the reward system. The uz, ru, ha and yo versions of this page are also AI-assisted drafts that need the same human review as the myth cards.
 
 ---
