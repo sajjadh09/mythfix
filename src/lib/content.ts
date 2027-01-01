@@ -8,6 +8,7 @@ import type {
   Topic,
 } from "./types";
 import { LOCALES } from "./types";
+import { normalizeSearch } from "./search";
 
 const CONTENT_ROOT = path.join(process.cwd(), "content");
 const SAFE_SEGMENT = /^[a-z0-9-]+$/;
@@ -129,18 +130,18 @@ export function getSearchIndex(locale: string): SearchableTopic[] {
         readingTimeMinutes: topic.readingTimeMinutes,
         icon: category.icon,
         colorTheme: category.colorTheme,
-        searchText: [
-          category.title,
-          topic.title,
-          topic.summary,
-          explanationText,
-          tipText,
-          mythText,
-          brainText,
-          deeperText,
-        ]
-          .join(" ")
-          .toLowerCase(),
+        searchText: normalizeSearch(
+          [
+            category.title,
+            topic.title,
+            topic.summary,
+            explanationText,
+            tipText,
+            mythText,
+            brainText,
+            deeperText,
+          ].join(" ")
+        ),
       });
     }
   }

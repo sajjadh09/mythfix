@@ -6,6 +6,7 @@ import { ArrowRight, Clock, Search, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { CATEGORY_THEMES } from "@/lib/theme";
 import type { SearchableTopic } from "@/lib/types";
+import { normalizeSearch } from "@/lib/search";
 import { CategoryIcon } from "./CategoryIcon";
 
 interface SearchSectionProps {
@@ -17,7 +18,7 @@ export function SearchSection({ items }: SearchSectionProps) {
   const catT = useTranslations("category");
   const [query, setQuery] = useState("");
 
-  const trimmed = query.trim().toLowerCase();
+  const trimmed = normalizeSearch(query);
 
   const matches = useMemo(() => {
     if (!trimmed) return [];
@@ -27,7 +28,7 @@ export function SearchSection({ items }: SearchSectionProps) {
     );
   }, [items, trimmed]);
 
-  const suggestions = ["Flu", "Malaria", "Binge eating", "Vaccines", "Handwashing"];
+  const suggestions = t.raw("searchSuggestions") as string[];
 
   return (
     <div className="w-full max-w-2xl mx-auto">
