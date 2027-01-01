@@ -104,7 +104,7 @@
     "example2": "Sleeping under a treated mosquito net helps prevent malaria",
     "example3": "Drinking hot lemon water kills cancer cells",
     "disclaimer": "AI can make mistakes. This is not medical advice.",
-    "privacy": "We don't save what you type.",
+    "privacy": "We don't keep your text. Answers may be stored for 24 hours to make repeat checks faster.",
     "resultHeading": "Result",
     "verdictLabel": "Verdict",
     "verdict_true": "True",
