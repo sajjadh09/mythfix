@@ -12,7 +12,7 @@ Team: **Myth Busters**
 - **Home page** with instant search across topics, tips, and myths/facts, plus 7 category cards:
   1. Common Illnesses
   2. Nutrition
-  3. Mental Health *(featuring **Eating and the Mind**, a kind, brain-based guide to binge eating disorder)*
+  3. Mental Health *(featuring **Eating and the Mind**, a simple guide to anorexia, bulimia and binge eating disorder, with a "Go deeper" research section led by **Jenna Boshra**)*
   4. Mothers and Children
   5. Vaccines
   6. Symptoms of Disease
@@ -20,10 +20,10 @@ Team: **Myth Busters**
 - **Category pages** listing every topic in that category with reading time and source count.
 - **Topic pages** displaying:
   - Simple explanation
-  - Interactive 3-part brain visual (**Notice**, **Enjoy**, **Stop**) on *Eating and the Mind*
+  - Interactive 3-part brain visual (**Notice**, **Enjoy**, **Control**) on *Eating and the Mind*, inside a "Go deeper" section that is closed by default
   - Key tips, each linked directly to its trusted public health source
   - Myths vs Facts
-  - When to see a doctor
+  - When to see a doctor (on *Eating and the Mind*: "When to get help", with warning signs and a "go to a clinic now" box)
   - Full list of trusted source links
 - **Myth cards** (reusable component): each card shows the myth, the fact, the possible harm, what to do, local names (when the source report gives them) and source links.
   - **Home page → "Prevention"**: 6 cards (malaria and fever, mosquito nets, handwashing, vaccines, when to see a health worker/stroke, diarrhoea and ORS).
@@ -106,9 +106,10 @@ UI strings live in `messages/<locale>.json`.
 ## Credits and licence
 
 - Myths marked with a report link come from **"Monitoring health misinformation in Nigeria: A collection of potentially harmful claims"**, quarterly reports by researchers from the **Department of Mass Communication, University of Lagos, led by Dr Theresa Amobi**, published by **Africa Check** (funded by the Bill & Melinda Gates Foundation) under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. Reports: https://africacheck.org/what-we-do/fact-checking-research. The structured dataset is in `/data` (see `data/README_africacheck.md`).
-- **Changes we made:** we shortened the claims, rewrote them in plain language, paired each with guidance from WHO or NHS, and translated them.
+- **Changes we made:** we shortened the claims, rewrote them in plain language, paired each with guidance from WHO or NHS, and translated them. Each fact opens with a clear line saying the myth is not true or not proven, doses from the original claims are removed, and local language labels use standard spelling ("Igbo", not "Ibo" as printed in some reports). The raw dataset in `/data` keeps the reports' original wording.
 - **Our adapted myth card content (`content/*/cards/`) is shared under the same licence, CC BY-SA 4.0.**
 - Facts and advice come from public WHO and NHS pages linked on each card.
+- **Eating and the Mind** (`content/<language>/mental-health.json`, slug `eating-and-the-mind`): **Research lead: Jenna Boshra.** Main facts come from WHO, NIMH and NHS pages linked on the page. The "Go deeper" section summarises Frank et al., *JAMA Psychiatry* 2018 (https://pmc.ncbi.nlm.nih.gov/articles/PMC6233809/), Pasquale, Boyar and Boutelle, *Current Psychiatry Reports* 2024 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11579074/) and NIDA (NIH) on dopamine and the reward system. The uz, ru, ha and yo versions of this page are also AI-assisted drafts that need the same human review as the myth cards.
 
 ---
 
