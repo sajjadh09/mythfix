@@ -28,21 +28,24 @@ interface ApiClaim {
   }[];
 }
 
-export async function searchFactChecks(query: string): Promise<FactCheckResult> {
+/**
+ * languageCode is optional: leave it out to search fact checks in every
+ * language (used for the first search with the claim exactly as typed).
+ */
+export async function searchFactChecks(
+  query: string,
+  opts: { languageCode?: string; timeoutMs?: number } = {}
+): Promise<FactCheckResult> {
   const key = process.env.FACTCHECK_API_KEY;
   if (!key) return { status: "missing_key" };
 
-  const params = new URLSearchParams({
-    query: query.slice(0, 300),
-    languageCode: "en",
-    pageSize: "5",
-    key,
-  });
+  const params = new URLSearchParams({ query: query.slice(0, 300), pageSize: "5", key });
+  if (opts.languageCode) params.set("languageCode", opts.languageCode);
 
   try {
     const res = await fetch(
       `https://factchecktools.googleapis.com/v1alpha1/claims:search?${params}`,
-      { signal: AbortSignal.timeout(10000), cache: "no-store" }
+      { signal: AbortSignal.timeout(opts.timeoutMs ?? 6000), cache: "no-store" }
     );
     if (!res.ok) return { status: "failed" };
     const data = (await res.json()) as { claims?: ApiClaim[] };
