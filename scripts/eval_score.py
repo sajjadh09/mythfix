@@ -1,9 +1,9 @@
 """Score the finished MythFix checker evaluation from data/eval_results/progress.jsonl.
 No API calls. Writes results.json and results.csv. 'Agreement with TrueSeeker labels', not accuracy:
 the labels are AI-written (TrueSeeker verdicts are language-model output with no human review)."""
-import csv, json
+import csv, json, os
 from collections import Counter, OrderedDict
-D = "data/eval_results/"
+D = os.environ.get("EVAL_DIR", "data/eval_results/")  # run 2: data/eval_results/run2/
 MAP = {"accurate": "true", "misleading": "misleading", "myth": "false", "unverified": "unverified"}
 VERDICTS = ["true", "misleading", "false", "unverified"]
 sample = json.load(open(D + "sample.json"))
@@ -34,7 +34,9 @@ for s in sample["items"]:
                  "gemini_attempts": r["gemini_attempts"], "retry_reasons": r.get("retry_reasons"),
                  "ai_detail": r.get("ai_detail"), "cache": r["cache"], "card_ids": r["card_ids"],
                  "fact_checks": r["fact_checks"], "truncated": r["truncated"], "http_status": r["http_status"],
-                 "checked_at_wat": r["checked_at_wat"], "claim": r["claim_sent"]})
+                 "checked_at_wat": r["checked_at_wat"], "claim": r["claim_sent"],
+                 "ai_verdict": r.get("ai_verdict"), "evidence_strength": r.get("evidence_strength"),
+                 "verdict_rule": r.get("verdict_rule"), "source_urls": r.get("source_urls")})
 done = [x for x in rows if x["status"] == "completed"]
 agree = sum(x["agree"] for x in done)
 confusion = {lab: {v: 0 for v in VERDICTS} for lab in MAP}
@@ -51,6 +53,7 @@ out = {
   "completed": len(done), "failed": len(failed), "failed_calls": failed, "missing_ids": missing,
   "duplicates_in_progress": dupes,
   "agreements": agree, "agreement_rate": round(agree / len(done), 4) if done else None,
+  "excluded_ids": sample.get("excluded_ids", []),
   "per_label": per_label, "confusion_label_by_verdict": confusion,
   "verdict_counts": dict(Counter(x["verdict"] for x in done)),
   "answered_by": dict(Counter(x["answered_by"] for x in done)),
@@ -61,11 +64,12 @@ out = {
   "fact_check_matches": sum(1 for x in done if x["fact_checks"]),
   "truncated_claims": sum(1 for x in done if x["truncated"]),
   "false_labelled_got_true": false_to_true,
+  "verdict_rules": dict(Counter(str(x.get("verdict_rule")) for x in done)),
   "rows": rows,
 }
 json.dump(out, open(D + "results.json", "w"), indent=1, ensure_ascii=False)
 cols = ["id", "label", "trueseeker_verdict", "expected_verdict", "status", "verdict", "agree", "answered_by", "mode",
-        "ai_status", "gemini_attempts", "cache", "card_ids", "fact_checks", "truncated", "checked_at_wat", "claim"]
+        "ai_status", "ai_verdict", "verdict_rule", "gemini_attempts", "cache", "card_ids", "fact_checks", "truncated", "checked_at_wat", "claim"]
 with open(D + "results.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore"); w.writeheader()
     for x in rows: w.writerow({**x, "card_ids": "|".join(x.get("card_ids") or [])})

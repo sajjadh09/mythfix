@@ -5,10 +5,11 @@ from datetime import datetime, timezone, timedelta
 ENDPOINT = os.environ.get("MYTHFIX_ENDPOINT", "https://mythfix.vercel.app/api/check")
 GAP_S = 12          # >= 10 s between calls
 MAX_CLAIM = 500     # the checker's own cap; longer claims are cut at a word boundary (recorded)
-PROGRESS = "data/eval_results/progress.jsonl"
+EVAL_DIR = os.environ.get("EVAL_DIR", "data/eval_results/")  # run 2: data/eval_results/run2/
+PROGRESS = EVAL_DIR + "progress.jsonl"
 BUDGET_S = float(sys.argv[1]) if len(sys.argv) > 1 else 1e9
 WAT = timezone(timedelta(hours=1))
-sample = json.load(open("data/eval_results/sample.json"))["items"]
+sample = json.load(open(EVAL_DIR + "sample.json"))["items"]
 done = set()
 if os.path.exists(PROGRESS):
     for line in open(PROGRESS):
@@ -60,7 +61,9 @@ for item in sample:
            "retry_reasons": meta.get("retryReasons"), "cache": meta.get("cache"),
            "card_ids": [c.get("id") for c in body.get("cards", [])] if ok else [],
            "fact_checks": len(body.get("factChecks", [])) if ok else 0,
-           "fact_check_status": body.get("factCheckStatus"), "risk": body.get("risk"),
+           "fact_check_status": body.get("factCheckStatus"),
+           "ai_verdict": meta.get("aiVerdict"), "evidence_strength": meta.get("evidenceStrength"),
+           "verdict_rule": meta.get("verdictRule"), "source_urls": [x.get("url") for x in body.get("sources", [])] if ok else [], "risk": body.get("risk"),
            "emergency": body.get("emergency"), "error": None if ok else (body.get("error") or f"http {status}"),
            "call_attempts": attempt, "seconds": round(secs, 1),
            "checked_at_wat": datetime.now(WAT).isoformat(timespec="seconds")}
