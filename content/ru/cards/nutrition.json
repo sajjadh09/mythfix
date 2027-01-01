@@ -18,17 +18,17 @@
       "factSources": [
         {
           "label": "ВОЗ: бюллетень о холере",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
         },
         {
           "label": "ВОЗ: бюллетень о питьевой воде",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "label": "ВОЗ: руководство «Пять основ безопасного питания» (PDF, англ.)",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],
@@ -54,12 +54,12 @@
       "factSources": [
         {
           "label": "ВОЗ: руководство «Пять основ безопасного питания» (PDF, англ.)",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         },
         {
           "label": "ВОЗ: бюллетень о безопасности пищевых продуктов",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
@@ -79,12 +79,12 @@
       "factSources": [
         {
           "label": "ВОЗ: вопросы и ответы о питании и COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
         },
         {
           "label": "ВОЗ: #HealthyAtHome — здоровое питание",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
         }
       ],
@@ -109,7 +109,7 @@
       "factSources": [
         {
           "label": "ВОЗ: бюллетень о раке",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
         }
       ],
@@ -134,29 +134,29 @@
       "localNames": [
         {
           "name": "Onugbu",
-          "language": "Igbo",
-          "refersTo": "bitter leaf"
+          "language": "игбо",
+          "refersTo": "горький лист (вернония)"
         },
         {
           "name": "Ewuro",
-          "language": "Yoruba",
-          "refersTo": "bitter leaf"
+          "language": "йоруба",
+          "refersTo": "горький лист (вернония)"
         },
         {
           "name": "Utazi",
-          "language": "Igbo",
+          "language": "игбо",
           "refersTo": "Gongronema latifolium"
         },
         {
           "name": "Arokeke",
-          "language": "Yoruba",
+          "language": "йоруба",
           "refersTo": "Gongronema latifolium"
         }
       ],
       "factSources": [
         {
           "label": "ВОЗ: бюллетень о диабете",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
         }
       ],
@@ -181,7 +181,7 @@
       "factSources": [
         {
           "label": "NHS: отравление",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Великобритания)",
           "url": "https://www.nhs.uk/conditions/poisoning/"
         }
       ],

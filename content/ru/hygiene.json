@@ -1,177 +1,176 @@
 {
-  "todo": "TODO: Translate this file from English into Russian (ru). Keep all sourceUrl links intact.",
   "slug": "hygiene",
-  "title": "Hygiene",
-  "description": "Simple everyday habits with soap, clean water, and safe kitchens that prevent hundreds of infections before they start.",
+  "title": "Гигиена",
+  "description": "Простые ежедневные привычки — мыло, чистая вода и безопасная кухня — предотвращают сотни инфекций ещё до их начала.",
   "icon": "droplets",
   "colorTheme": "mint",
   "order": 7,
   "topics": [
     {
       "slug": "handwashing-and-clean-water",
-      "title": "Handwashing and Clean Water",
-      "summary": "How clean hands, safe drinking water, and good sanitation protect entire families from stomach and breathing infections.",
+      "title": "Мытьё рук и чистая вода",
+      "summary": "Как чистые руки, безопасная питьевая вода и хорошие санитарные условия защищают всю семью от кишечных и дыхательных инфекций.",
       "readingTimeMinutes": 3,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Many germs that cause diarrhoea, cholera, typhoid, and respiratory infections are completely invisible to the eye. They travel easily on unwashed hands, unsafe water, and dirty surfaces.",
-        "Washing your hands well with soap and clean running water breaks that chain of germs. It is one of the simplest, lowest-cost, and most effective ways to stay healthy.",
-        "Using clean, covered storage for drinking water and keeping toilets clean and separate from water sources further protects your whole neighbourhood."
+        "Многие микробы, вызывающие диарею, холеру, брюшной тиф и инфекции дыхательных путей, совершенно невидимы глазу. Они легко переносятся на немытых руках, через небезопасную воду и грязные поверхности.",
+        "Тщательное мытьё рук с мылом под чистой проточной водой разрывает эту цепочку. Это один из самых простых, дешёвых и действенных способов оставаться здоровым.",
+        "Чистые закрытые ёмкости для питьевой воды, а также чистые туалеты вдали от источников воды дополнительно защищают весь район."
       ],
       "keyTips": [
         {
-          "text": "Wash hands with soap and clean running water after using the toilet, after changing diapers, before preparing food, and before eating.",
+          "text": "Мойте руки с мылом под чистой проточной водой после туалета, после смены подгузников, перед приготовлением еды и перед едой.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "ВОЗ: Питьевая вода",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Scrub all parts of your hands — palms, backs of hands, between fingers, and under fingernails — then rinse and dry with a clean cloth or air dry.",
+          "text": "Трите все части рук — ладони, тыльную сторону, между пальцами и под ногтями, — затем ополосните и вытрите чистой тканью или высушите на воздухе.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "ВОЗ: Санитария",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "text": "If you are unsure whether water is safe to drink, boil it (let it reach a rolling boil) or use an approved water filter or treatment tablets.",
+          "text": "Если вы не уверены, что воду можно пить, прокипятите её (доведите до сильного кипения) или используйте одобренный фильтр или таблетки для обеззараживания воды.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "ВОЗ: Питьевая вода",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Store drinking water in clean, covered containers with a narrow opening or tap so hands and cups do not dip inside.",
+          "text": "Храните питьевую воду в чистых закрытых ёмкостях с узким горлышком или краном, чтобы руки и кружки не попадали внутрь.",
           "sourceId": "who-water",
-          "sourceLabel": "WHO: Drinking-water",
+          "sourceLabel": "ВОЗ: Питьевая вода",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "text": "Keep toilets clean and dispose of child waste safely into a toilet or latrine so flies and rain do not carry germs to food or water.",
+          "text": "Содержите туалеты в чистоте и безопасно выбрасывайте детские испражнения в туалет или уборную, чтобы мухи и дождь не переносили микробы на еду и в воду.",
           "sourceId": "who-sanitation",
-          "sourceLabel": "WHO: Sanitation",
+          "sourceLabel": "ВОЗ: Санитария",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Clear, cool water is always safe to drink.",
-          "fact": "Harmful bacteria, viruses, and parasites are invisible. Even water that looks sparkling clear can carry germs if it has not been treated or protected.",
-          "sourceLabel": "WHO: Drinking-water",
+          "myth": "Прозрачную прохладную воду всегда безопасно пить.",
+          "fact": "Опасные бактерии, вирусы и паразиты невидимы. Даже кристально прозрачная вода может содержать микробы, если её не обработали и не защитили.",
+          "sourceLabel": "ВОЗ: Питьевая вода",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
-          "myth": "Rinsing hands quickly with plain water is enough if they look clean.",
-          "fact": "Plain water leaves oily dirt and many germs behind. Soap lifts germs off your skin so water can wash them away.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Если руки выглядят чистыми, достаточно быстро ополоснуть их водой.",
+          "fact": "Одна вода оставляет жирную грязь и многие микробы. Мыло снимает микробы с кожи, чтобы вода их смыла.",
+          "sourceLabel": "ВОЗ: Санитария",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         },
         {
-          "myth": "Scented or very expensive soap kills far more germs than plain bar soap.",
-          "fact": "Ordinary bar or liquid soap works extremely well when you rub your hands thoroughly and rinse with clean water.",
-          "sourceLabel": "WHO: Sanitation",
+          "myth": "Ароматное или очень дорогое мыло убивает гораздо больше микробов, чем обычное кусковое.",
+          "fact": "Обычное кусковое или жидкое мыло работает отлично, если тщательно тереть руки и смыть чистой водой.",
+          "sourceLabel": "ВОЗ: Санитария",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic if anyone in your home shows signs of a water- or hygiene-related illness:",
+        "intro": "Обратитесь в клинику, если у кого-то дома есть признаки болезни, связанной с водой или гигиеной:",
         "signs": [
-          "Frequent watery diarrhoea, stomach cramps, or repeated vomiting",
-          "A fever that keeps rising after drinking unsafe water or eating suspicious food",
-          "Yellowing of the eyes or skin, or very dark urine",
-          "Skin sores, redness, or swelling that feels warm or gets worse"
+          "Частая водянистая диарея, спазмы в животе или повторная рвота",
+          "Температура продолжает расти после того, как человек пил небезопасную воду или ел подозрительную еду",
+          "Пожелтение глаз или кожи либо очень тёмная моча",
+          "Язвы на коже, покраснение или отёк, который горячий на ощупь или усиливается"
         ]
       },
       "sources": [
         {
           "id": "who-water",
-          "label": "Drinking-water fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о питьевой воде",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
         },
         {
           "id": "who-sanitation",
-          "label": "Sanitation fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о санитарии",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
         }
       ]
     },
     {
       "slug": "safe-food-handling",
-      "title": "Safe Food Handling",
-      "summary": "Five simple kitchen habits from WHO to prevent food poisoning and keep every home meal safe.",
+      "title": "Безопасное обращение с едой",
+      "summary": "Пять простых кухонных привычек от ВОЗ, которые предотвращают пищевые отравления и делают домашнюю еду безопасной.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Unsafe food contaminated by harmful bacteria, viruses, parasites, or chemicals can cause more than 200 different illnesses — from mild stomach upset to serious infections.",
-        "Good news: almost all foodborne illnesses at home can be prevented with five simple habits recommended by the World Health Organization.",
-        "Those five keys are: keep clean, separate raw and cooked food, cook food thoroughly, keep food at safe temperatures, and use safe water and fresh raw ingredients."
+        "Небезопасная еда, заражённая опасными бактериями, вирусами, паразитами или химическими веществами, может вызвать более 200 разных болезней — от лёгкого расстройства желудка до тяжёлых инфекций.",
+        "Хорошая новость: почти все болезни, передающиеся через пищу дома, можно предотвратить пятью простыми привычками, которые рекомендует Всемирная организация здравоохранения.",
+        "Эти пять правил: соблюдайте чистоту, отделяйте сырое от приготовленного, тщательно готовьте еду, храните еду при безопасной температуре, используйте безопасную воду и свежие продукты."
       ],
       "keyTips": [
         {
-          "text": "Keep clean: wash your hands, knives, cutting boards, and kitchen counters well before and after touching food.",
+          "text": "Соблюдайте чистоту: хорошо мойте руки, ножи, разделочные доски и кухонные столы до и после работы с едой.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Separate raw and cooked food: keep raw meat, poultry, and fish away from ready-to-eat foods like salads, bread, or fruit.",
+          "text": "Отделяйте сырое от приготовленного: держите сырое мясо, птицу и рыбу подальше от готовой еды, например салатов, хлеба или фруктов.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Cook thoroughly: make sure meats, eggs, soups, and stews are cooked all the way through and steaming hot before serving.",
+          "text": "Тщательно готовьте: мясо, яйца, супы и рагу должны быть полностью приготовлены и горячими, с паром, перед подачей.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Keep food at safe temperatures: do not leave cooked food sitting out at room temperature for hours; refrigerate leftovers promptly and reheat thoroughly before eating.",
+          "text": "Храните еду при безопасной температуре: не оставляйте готовую еду при комнатной температуре на несколько часов; быстро убирайте остатки в холодильник и хорошо прогревайте перед едой.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "text": "Use safe water and raw materials: wash fruits and vegetables with clean water, choose fresh foods, and check expiry dates on packaged items.",
+          "text": "Используйте безопасную воду и продукты: мойте фрукты и овощи чистой водой, выбирайте свежие продукты и проверяйте срок годности на упаковках.",
           "sourceId": "who-food",
-          "sourceLabel": "WHO: Food safety",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If food smells and looks fine, it is always safe to eat.",
-          "fact": "Many dangerous food germs do not change the smell, taste, or look of food at all. Proper cooking and temperature storage keep food safe.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Если еда нормально пахнет и выглядит, её всегда можно есть.",
+          "fact": "Многие опасные микробы совсем не меняют запах, вкус или вид еды. Еду защищают правильное приготовление и хранение при нужной температуре.",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Washing raw chicken removes germs safely.",
-          "fact": "Splashing water actually spreads bacteria around the sink and nearby foods. Cooking chicken thoroughly is what kills the germs.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Если помыть сырую курицу, микробы безопасно смоются.",
+          "fact": "Брызги воды наоборот разносят бактерии по раковине и соседним продуктам. Микробы убивает только тщательное приготовление курицы.",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         },
         {
-          "myth": "Reheating spoiled leftovers kills everything dangerous.",
-          "fact": "Some bacteria leave heat-resistant toxins behind when food sits out too long. Throw out food you are unsure about.",
-          "sourceLabel": "WHO: Food safety",
+          "myth": "Если разогреть испорченные остатки, всё опасное погибнет.",
+          "fact": "Некоторые бактерии оставляют токсины, которые не разрушаются при нагревании, если еда долго стояла. Выбрасывайте еду, в которой не уверены.",
+          "sourceLabel": "ВОЗ: Безопасность пищевых продуктов",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical help after suspected food poisoning if you notice:",
+        "intro": "Обратитесь за медицинской помощью при подозрении на пищевое отравление, если заметили:",
         "signs": [
-          "High fever or severe belly cramps",
-          "Bloody stools or diarrhoea that lasts more than a couple of days",
-          "Repeated vomiting so you cannot keep fluids down",
-          "Signs of dehydration (dry mouth, dizziness, very little urine)",
-          "Symptoms in a pregnant woman, young child, older adult, or someone with a weak immune system"
+          "Высокую температуру или сильные спазмы в животе",
+          "Стул с кровью или диарею, которая длится больше пары дней",
+          "Повторную рвоту, из-за которой невозможно удержать выпитое",
+          "Признаки обезвоживания (сухость во рту, головокружение, очень мало мочи)",
+          "Симптомы у беременной женщины, маленького ребёнка, пожилого человека или у человека со слабым иммунитетом"
         ]
       },
       "sources": [
         {
           "id": "who-food",
-          "label": "Food safety fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о безопасности пищевых продуктов",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
         }
       ]

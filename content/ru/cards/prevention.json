@@ -18,14 +18,14 @@
       "localNames": [
         {
           "name": "Dogonyaro",
-          "language": "popular name in Nigeria (language not stated)",
-          "refersTo": "neem"
+          "language": "распространённое название в Нигерии (язык не указан)",
+          "refersTo": "ним (азадирахта)"
         }
       ],
       "factSources": [
         {
           "label": "ВОЗ: информационный бюллетень о малярии",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -49,21 +49,21 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "йоруба"
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "игбо"
         },
         {
           "name": "Daidoya",
-          "language": "Hausa"
+          "language": "хауса"
         }
       ],
       "factSources": [
         {
           "label": "ВОЗ: информационный бюллетень о малярии",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
         }
       ],
@@ -88,17 +88,17 @@
       "factSources": [
         {
           "label": "ВОЗ: развенчание мифов о COVID-19",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
         },
         {
           "label": "NHS: как правильно мыть руки",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Великобритания)",
           "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
         },
         {
           "label": "ВОЗ: бюллетень о диарейных болезнях",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
@@ -122,12 +122,12 @@
       "factSources": [
         {
           "label": "ВОЗ: что такое вакцинация?",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
         },
         {
           "label": "ВОЗ: безопасность вакцин",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
         }
       ],
@@ -151,7 +151,7 @@
       "factSources": [
         {
           "label": "NHS: симптомы инсульта",
-          "organization": "NHS (UK)",
+          "organization": "NHS (Великобритания)",
           "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
         }
       ],
@@ -176,26 +176,26 @@
       "localNames": [
         {
           "name": "Efinrin",
-          "language": "Yoruba"
+          "language": "йоруба"
         },
         {
           "name": "Daidoya",
-          "language": "Hausa"
+          "language": "хауса"
         },
         {
           "name": "Nchanwu",
-          "language": "Igbo"
+          "language": "игбо"
         }
       ],
       "factSources": [
         {
           "label": "ВОЗ: бюллетень о диарейных болезнях",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "label": "ВОЗ: руководство «Пять основ безопасного питания» (PDF, англ.)",
-          "organization": "World Health Organization",
+          "organization": "Всемирная организация здравоохранения",
           "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
         }
       ],

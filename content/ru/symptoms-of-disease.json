@@ -1,181 +1,180 @@
 {
-  "todo": "TODO: Translate this file from English into Russian (ru). Keep all sourceUrl links intact.",
   "slug": "symptoms-of-disease",
-  "title": "Symptoms of Disease",
-  "description": "Learn how to recognize important body signals and red-flag warning signs so you know when home care is enough and when to get urgent help.",
+  "title": "Симптомы болезней",
+  "description": "Научитесь узнавать важные сигналы тела и опасные признаки, чтобы понимать, когда достаточно домашнего ухода, а когда нужна срочная помощь.",
   "icon": "activity",
   "colorTheme": "coral",
   "order": 6,
   "topics": [
     {
       "slug": "fever-and-warning-signs",
-      "title": "Fever and Serious Warning Signs",
-      "summary": "What a fever really means, safe comfort steps at home, and the warning signs that call for urgent medical care.",
+      "title": "Температура и опасные признаки",
+      "summary": "Что на самом деле означает температура, безопасный уход дома и признаки, при которых нужна срочная медицинская помощь.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A fever is a temporary rise in body temperature. It is not a disease by itself — it is a signal that your body's immune system is working to fight an infection.",
-        "Many mild fevers come from common viral infections and improve with rest, fluids, and simple care. Other times, a fever can be the first sign of malaria, pneumonia, typhoid, or a serious infection called sepsis.",
-        "Instead of looking only at a thermometer number, always pay close attention to how the person looks, breathes, drinks, and responds."
+        "Температура (жар) — это временное повышение температуры тела. Это не болезнь сама по себе, а сигнал, что иммунная система организма борется с инфекцией.",
+        "Многие невысокие температуры возникают из-за частых вирусных инфекций и проходят при отдыхе, питье и простом уходе. Но иногда температура — первый признак малярии, пневмонии, брюшного тифа или опасной инфекции под названием сепсис.",
+        "Смотрите не только на цифру на градуснике: всегда внимательно следите за тем, как человек выглядит, дышит, пьёт и реагирует."
       ],
       "keyTips": [
         {
-          "text": "Offer plenty of clean fluids often, because fever makes the body lose water faster.",
+          "text": "Часто предлагайте много чистой жидкости: при температуре организм быстрее теряет воду.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "ВОЗ: Сепсис",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "text": "Keep the person comfortably dressed in light clothing in a cool, airy room — do not wrap someone with a high fever in heavy blankets.",
+          "text": "Одевайте человека в лёгкую удобную одежду и держите в прохладной проветриваемой комнате. Не укутывайте человека с высокой температурой в тяжёлые одеяла.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "ВОЗ: Пневмония",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Check breathing in children with fever and cough — fast breathing or the lower chest pulling in when they breathe in is a warning sign of pneumonia.",
+          "text": "Проверяйте дыхание у детей с температурой и кашлем: частое дыхание или втягивание нижней части грудной клетки при вдохе — тревожный признак пневмонии.",
           "sourceId": "who-pneumonia",
-          "sourceLabel": "WHO: Pneumonia",
+          "sourceLabel": "ВОЗ: Пневмония",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
-          "text": "Watch for signs of sepsis — a life-threatening emergency where the body reacts dangerously to infection, causing confusion, fast breathing, or clammy skin.",
+          "text": "Следите за признаками сепсиса — угрожающего жизни состояния, когда организм опасно реагирует на инфекцию. Признаки: спутанность сознания, частое дыхание или липкая холодная кожа.",
           "sourceId": "who-sepsis",
-          "sourceLabel": "WHO: Sepsis",
+          "sourceLabel": "ВОЗ: Сепсис",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "A fever should be 'sweated out' under thick blankets.",
-          "fact": "Heavy blankets trap heat and can make someone feel much worse or dehydrated. Light clothes and clean fluids help the body stay safer and more comfortable.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Температуру нужно «пропотеть» под толстыми одеялами.",
+          "fact": "Тяжёлые одеяла удерживают тепло, и человеку может стать гораздо хуже или начаться обезвоживание. Лёгкая одежда и чистая жидкость помогают телу оставаться в большей безопасности и комфорте.",
+          "sourceLabel": "ВОЗ: Сепсис",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
-          "myth": "A fever always means you must start antibiotics right away.",
-          "fact": "Many fevers are caused by viruses or malaria, where antibiotics do not work. A health worker should find the cause first.",
-          "sourceLabel": "WHO: Antimicrobial resistance",
+          "myth": "При температуре всегда нужно сразу начинать антибиотики.",
+          "fact": "Многие температуры вызваны вирусами или малярией, против которых антибиотики не действуют. Сначала медработник должен найти причину.",
+          "sourceLabel": "ВОЗ: Устойчивость к противомикробным препаратам",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         },
         {
-          "myth": "If the temperature drops briefly, the serious illness is gone.",
-          "fact": "Fever medicine can lower temperature temporarily without curing the underlying illness. Always watch breathing, alertness, and drinking.",
-          "sourceLabel": "WHO: Sepsis",
+          "myth": "Если температура ненадолго спала, опасная болезнь прошла.",
+          "fact": "Жаропонижающее может временно снизить температуру, но не вылечить болезнь. Всегда следите за дыханием, бодростью и тем, пьёт ли человек.",
+          "sourceLabel": "ВОЗ: Сепсис",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "intro": "Срочно обратитесь за медицинской помощью, если температура сопровождается любым из этих признаков:",
         "signs": [
-          "Any fever in a newborn baby under 3 months old",
-          "Fast breathing, difficulty breathing, or lower chest pulling in",
-          "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
-          "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
-          "Seizures (fits), repeated vomiting, or inability to drink fluids",
-          "A fever lasting more than 3 days without a clear, mild cause"
+          "Любая температура у новорождённого младше 3 месяцев",
+          "Частое или затруднённое дыхание или втягивание нижней части грудной клетки",
+          "Спутанность сознания, невнятная речь, сильная головная боль, ригидность (напряжение) шеи или человека трудно разбудить",
+          "Бледная, мраморная или пятнистая кожа либо сыпь, которая не бледнеет при надавливании",
+          "Судороги, повторная рвота или невозможно пить",
+          "Температура держится больше 3 дней без понятной лёгкой причины"
         ],
-        "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
+        "urgentNote": "Доверяйте своему чутью: если человек выглядит тяжелобольным, не ждите и обратитесь за помощью."
       },
       "sources": [
         {
           "id": "who-sepsis",
-          "label": "Sepsis fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о сепсисе",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis"
         },
         {
           "id": "who-pneumonia",
-          "label": "Pneumonia in children fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о пневмонии у детей",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pneumonia"
         },
         {
           "id": "who-amr",
-          "label": "Antimicrobial resistance fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень об устойчивости к противомикробным препаратам",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
         }
       ]
     },
     {
       "slug": "diarrhoea-and-dehydration",
-      "title": "Diarrhoea and Dehydration",
-      "summary": "Why replacing lost water and salts saves lives during diarrhoea, and how to spot dehydration early in children and adults.",
+      "title": "Диарея и обезвоживание",
+      "summary": "Почему восполнение потерянной воды и солей спасает жизни при диарее и как рано заметить обезвоживание у детей и взрослых.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Diarrhoea means passing loose or watery stools three or more times in a day. It is usually caused by an infection spread through unsafe drinking water, contaminated food, or poor hand hygiene.",
-        "The biggest danger of diarrhoea is dehydration — losing too much water and essential salts from the body. Young children and older adults can become dehydrated very quickly.",
-        "Most cases can be treated safely and effectively with oral rehydration salts (ORS) mixed in clean water, plus regular feeding and zinc supplements for children when advised by a health worker."
+        "Диарея — это жидкий или водянистый стул три раза в день или чаще. Обычно её вызывает инфекция, которая передаётся через небезопасную питьевую воду, заражённую еду или плохую гигиену рук.",
+        "Главная опасность диареи — обезвоживание, то есть потеря слишком большого количества воды и важных солей. Маленькие дети и пожилые люди могут обезводиться очень быстро.",
+        "Большинство случаев можно безопасно и эффективно лечить солями для пероральной регидратации (ОРС), разведёнными в чистой воде, а также регулярным питанием и цинком для детей по совету медработника."
       ],
       "keyTips": [
         {
-          "text": "Give oral rehydration salts (ORS) mixed with safe, clean water after every loose stool to replace lost water and salts.",
+          "text": "После каждого жидкого стула давайте соли для пероральной регидратации (ОРС), разведённые в безопасной чистой воде, чтобы восполнить потерю воды и солей.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Keep breastfeeding babies and keep offering regular nourishing food to older children and adults during recovery.",
+          "text": "Продолжайте кормить младенцев грудью и давать привычную питательную еду детям постарше и взрослым во время выздоровления.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Ask a clinic about zinc tablets for children with diarrhoea — zinc helps shorten the illness and keeps future episodes milder.",
+          "text": "Спросите в клинике о таблетках цинка для детей с диареей: цинк помогает быстрее выздороветь и делает следующие эпизоды легче.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "text": "Prevent diarrhoea with safe drinking water, handwashing with soap, clean toilets, and rotavirus vaccination for babies.",
+          "text": "Предотвращайте диарею: безопасная питьевая вода, мытьё рук с мылом, чистые туалеты и прививка от ротавируса для младенцев.",
           "sourceId": "who-diarrhoea",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Stop giving water and food so the diarrhoea will dry up.",
-          "fact": "Stopping fluids is dangerous and can cause deadly dehydration. Keep replacing fluids with ORS and continue gentle feeding.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Нужно перестать давать воду и еду, чтобы диарея «высохла».",
+          "fact": "Прекращать питьё опасно: это может вызвать смертельное обезвоживание. Продолжайте восполнять жидкость ОРС и мягко кормить.",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Sweet fizzy drinks or energy drinks are just as good as ORS.",
-          "fact": "Fizzy drinks have too much sugar and the wrong balance of salts, which can actually pull more water into the gut and worsen diarrhoea.",
-          "sourceLabel": "WHO: Diarrhoeal disease",
+          "myth": "Сладкая газировка или энергетики так же хороши, как ОРС.",
+          "fact": "В газировке слишком много сахара и неправильный баланс солей. Она может притягивать ещё больше воды в кишечник и усиливать диарею.",
+          "sourceLabel": "ВОЗ: Диарейные болезни",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
-          "myth": "Typhoid and all stomach bugs look identical and need home leftover pills.",
-          "fact": "A clinic should evaluate persistent fever with stomach illness (like typhoid) so the right tested treatment is used safely.",
-          "sourceLabel": "WHO: Typhoid",
+          "myth": "Брюшной тиф и все кишечные расстройства одинаковы, и их можно лечить оставшимися дома таблетками.",
+          "fact": "Долгую температуру с кишечным расстройством (например, при брюшном тифе) должен оценить врач в клинике, чтобы безопасно применить правильное проверенное лечение.",
+          "sourceLabel": "ВОЗ: Брюшной тиф",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "intro": "Немедленно обратитесь в медицинское учреждение, если есть признаки обезвоживания или тяжёлой инфекции:",
         "signs": [
-          "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
-          "Little or no urine for several hours, or very dark yellow urine",
-          "Unusual sleepiness, irritability, dizziness, or confusion",
-          "Blood in the stool or a high fever alongside diarrhoea",
-          "Constant vomiting that makes it impossible to keep ORS down",
-          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+          "Очень сухой рот, запавшие глаза, плач без слёз или сильная жажда",
+          "Мало мочи или её нет несколько часов либо очень тёмно-жёлтая моча",
+          "Необычная сонливость, раздражительность, головокружение или спутанность сознания",
+          "Кровь в стуле или высокая температура вместе с диареей",
+          "Постоянная рвота, из-за которой невозможно удержать ОРС",
+          "Диарея длится больше нескольких дней (или больше 1 дня у совсем маленького ребёнка)"
         ]
       },
       "sources": [
         {
           "id": "who-diarrhoea",
-          "label": "Diarrhoeal disease fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о диарейных болезнях",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         },
         {
           "id": "who-typhoid",
-          "label": "Typhoid fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о брюшном тифе",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
         }
       ]

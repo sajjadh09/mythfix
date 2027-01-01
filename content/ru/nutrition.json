@@ -1,165 +1,164 @@
 {
-  "todo": "TODO: Translate this file from English into Russian (ru). Keep all sourceUrl links intact.",
   "slug": "nutrition",
-  "title": "Nutrition",
-  "description": "Clear, practical facts about nourishing foods, vitamins, and minerals — backed by public health guidance.",
+  "title": "Питание",
+  "description": "Понятные практические факты о питательной еде, витаминах и минералах — на основе рекомендаций общественного здравоохранения.",
   "icon": "apple",
   "colorTheme": "sage",
   "order": 2,
   "topics": [
     {
       "slug": "everyday-balanced-meals",
-      "title": "Everyday Balanced Meals",
-      "summary": "Simple building blocks for everyday meals using fruits, vegetables, beans, whole grains, and safe fats.",
+      "title": "Сбалансированное питание каждый день",
+      "summary": "Простые основы ежедневного питания: фрукты, овощи, бобовые, цельные злаки и полезные жиры.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Good nutrition does not require expensive imported foods or complicated rules. A nourishing way of eating simply means enjoying a variety of everyday foods that give your body energy, strength, and protection against illness.",
-        "Local fruits, leafy greens, vegetables, beans, lentils, nuts, eggs, fish, and whole grains all work together to keep your heart, brain, muscles, and immune system working well.",
-        "Eating fewer heavily packaged foods high in salt and added sugar — and choosing clean water as your main drink — helps protect long-term health at every stage of life."
+        "Хорошее питание не требует дорогих импортных продуктов или сложных правил. Питаться полноценно — значит есть разнообразную привычную еду, которая даёт организму энергию, силу и защиту от болезней.",
+        "Местные фрукты, листовая зелень, овощи, фасоль, чечевица, орехи, яйца, рыба и цельные злаки вместе помогают сердцу, мозгу, мышцам и иммунитету хорошо работать.",
+        "Если реже есть магазинные продукты с большим количеством соли и добавленного сахара, а основным напитком сделать чистую воду, это защищает здоровье надолго в любом возрасте."
       ],
       "keyTips": [
         {
-          "text": "Include a colourful mix of fruits and vegetables in your meals throughout the week, whether fresh, cooked, or locally grown.",
+          "text": "В течение недели добавляйте в еду разноцветные фрукты и овощи — свежие, приготовленные или местные.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Add beans, lentils, peas, nuts, and whole grains like millet, oats, brown rice, or maize for steady energy and fibre.",
+          "text": "Добавляйте фасоль, чечевицу, горох, орехи и цельные злаки — просо, овёс, бурый рис или кукурузу — для ровной энергии и клетчатки.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Season meals with herbs, garlic, ginger, or spices so you can enjoy rich flavour while using less added salt and salty seasoning cubes.",
+          "text": "Приправляйте еду травами, чесноком, имбирём или специями, чтобы она была вкусной при меньшем количестве соли и солёных бульонных кубиков.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Drink safe, clean water more often than sweet fizzy drinks, packaged juices, or sweetened teas.",
+          "text": "Пейте безопасную чистую воду чаще, чем сладкую газировку, пакетированные соки или сладкий чай.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "text": "Cook with small amounts of unsaturated plant oils (such as groundnut, sunflower, olive, or soybean oil) rather than hard fats high in trans fats.",
+          "text": "Готовьте на небольшом количестве ненасыщенных растительных масел (арахисового, подсолнечного, оливкового или соевого), а не на твёрдых жирах с большим количеством трансжиров.",
           "sourceId": "who-diet",
-          "sourceLabel": "WHO: Healthy diet",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Healthy food is always expensive and only found in supermarkets.",
-          "fact": "Everyday local staples like beans, leafy greens, seasonal fruits, groundnuts, sweet potatoes, and eggs are often affordable and packed with nutrients.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Здоровая еда всегда дорогая и продаётся только в супермаркетах.",
+          "fact": "Привычные местные продукты — фасоль, листовая зелень, сезонные фрукты, арахис, батат и яйца — часто недорогие и богаты питательными веществами.",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Packaged fruit juices are just as healthy as whole fruit.",
-          "fact": "Whole fruit contains fibre and natural nutrients that help your body use its sugar slowly. Packaged drinks often contain lots of added sugar with little fibre.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Пакетированные фруктовые соки так же полезны, как целые фрукты.",
+          "fact": "В целых фруктах есть клетчатка и природные питательные вещества, которые помогают организму усваивать сахар медленно. В пакетированных напитках часто много добавленного сахара и мало клетчатки.",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         },
         {
-          "myth": "Sea salt or pink salt is completely harmless compared to regular salt.",
-          "fact": "All types of salt contain sodium. Eating too much sodium from any type of salt can raise blood pressure over time.",
-          "sourceLabel": "WHO: Healthy diet",
+          "myth": "Морская или розовая соль совершенно безвредна по сравнению с обычной.",
+          "fact": "Любая соль содержит натрий. Избыток натрия из соли любого вида со временем может повысить давление.",
+          "sourceLabel": "ВОЗ: Здоровое питание",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Talk with a doctor, nurse, or registered dietitian if:",
+        "intro": "Поговорите с врачом, медсестрой или диетологом, если:",
         "signs": [
-          "You have a health condition such as diabetes, high blood pressure, kidney disease, or food allergies and need tailored food advice",
-          "You feel tired, dizzy, or weak for weeks even when eating regularly",
-          "A child seems unusually slow to grow or loses interest in eating",
-          "You experience stomach pain, vomiting, or diarrhoea after eating certain foods"
+          "У вас есть болезнь, например диабет, высокое давление, болезнь почек или пищевая аллергия, и вам нужны советы по питанию именно для вас",
+          "Вы неделями чувствуете усталость, головокружение или слабость, даже если питаетесь регулярно",
+          "Ребёнок растёт необычно медленно или потерял интерес к еде",
+          "После определённой еды у вас болит живот, бывает рвота или диарея"
         ]
       },
       "sources": [
         {
           "id": "who-diet",
-          "label": "Healthy diet fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о здоровом питании",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
         }
       ]
     },
     {
       "slug": "understanding-iron-and-anaemia",
-      "title": "Iron and Anaemia",
-      "summary": "Why your body needs iron to carry oxygen, common signs of low iron, and simple foods that help your body absorb it.",
+      "title": "Железо и анемия",
+      "summary": "Зачем организму железо для переноса кислорода, частые признаки нехватки железа и простые продукты, которые помогают его усвоить.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Iron is a mineral your body uses to make red blood cells. Those blood cells carry oxygen from your lungs to every part of your body, giving you energy to think, learn, work, and play.",
-        "When your body does not have enough healthy red blood cells or haemoglobin, it is called anaemia. Anaemia is very common, especially among young children, teenage girls, and pregnant women.",
-        "People with anaemia may feel unusually tired, weak, dizzy, or short of breath easily. Because many things can cause anaemia — including low iron, infections, or malaria — a simple blood test at a clinic is the best way to know for sure."
+        "Железо — это минерал, из которого организм делает красные клетки крови. Они переносят кислород из лёгких во все части тела и дают энергию думать, учиться, работать и играть.",
+        "Когда в организме не хватает здоровых красных клеток крови или гемоглобина, это называется анемией. Анемия очень распространена, особенно у маленьких детей, девочек-подростков и беременных женщин.",
+        "При анемии человек может чувствовать необычную усталость, слабость, головокружение или легко задыхаться. Анемию вызывают многие причины — нехватка железа, инфекции или малярия, — поэтому лучше всего точно узнать с помощью простого анализа крови в клинике."
       ],
       "keyTips": [
         {
-          "text": "Eat iron-rich foods regularly, such as beans, lentils, dark leafy greens, eggs, fish, liver, or lean meat.",
+          "text": "Регулярно ешьте продукты, богатые железом: фасоль, чечевицу, тёмную листовую зелень, яйца, рыбу, печень или нежирное мясо.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Pair plant-based iron foods (like beans and greens) with vitamin C foods such as oranges, mangoes, tomatoes, or peppers to help your body absorb more iron.",
+          "text": "Сочетайте растительные источники железа (например, фасоль и зелень) с продуктами, богатыми витамином C — апельсинами, манго, помидорами или перцем, — чтобы организм усваивал больше железа.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "If you are pregnant or have heavy monthly periods, ask your health worker whether iron and folic acid tablets are right for you.",
+          "text": "Если вы беременны или у вас обильные месячные, спросите медработника, подходят ли вам таблетки железа и фолиевой кислоты.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "text": "Prevent infections that can contribute to anaemia, such as malaria and intestinal worms, by using mosquito nets and practising good hygiene.",
+          "text": "Предотвращайте инфекции, которые могут вызвать анемию, например малярию и кишечных глистов: спите под сеткой от комаров и соблюдайте гигиену.",
           "sourceId": "who-anaemia",
-          "sourceLabel": "WHO: Anaemia",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Feeling exhausted all the time is just laziness or normal life.",
-          "fact": "Ongoing tiredness, dizziness, or pale inner eyelids can be signs of anaemia — a treatable medical condition that a clinic can check quickly.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Постоянная усталость — это просто лень или обычная жизнь.",
+          "fact": "Постоянная усталость, головокружение или бледные внутренние веки могут быть признаками анемии — излечимого состояния, которое в клинике можно быстро проверить.",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Only people who eat very little can get anaemia.",
-          "fact": "Anaemia can happen even when you eat full meals if foods are low in iron, if your body has trouble absorbing it, or because of blood loss or infections like malaria.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Анемия бывает только у тех, кто очень мало ест.",
+          "fact": "Анемия может быть, даже если вы едите досыта: если в еде мало железа, если организм плохо его усваивает, а также из-за потери крови или инфекций, например малярии.",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         },
         {
-          "myth": "Everyone should take strong iron pills without asking a doctor.",
-          "fact": "Too much iron can be harmful, especially for children or people with certain blood conditions. Always check with a health worker before taking supplements.",
-          "sourceLabel": "WHO: Anaemia",
+          "myth": "Всем нужно пить сильные таблетки железа, не спрашивая врача.",
+          "fact": "Избыток железа может навредить, особенно детям или людям с некоторыми болезнями крови. Всегда советуйтесь с медработником, прежде чем принимать добавки.",
+          "sourceLabel": "ВОЗ: Анемия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Visit a clinic for a check-up if you notice:",
+        "intro": "Сходите в клинику на осмотр, если заметили:",
         "signs": [
-          "Constant tiredness or weakness that does not improve with rest",
-          "Dizziness, frequent headaches, or feeling faint when standing up",
-          "Shortness of breath during everyday activities",
-          "Very pale skin, lips, gums, or inside of the lower eyelids",
-          "A fast or pounding heartbeat, or chest pain (seek urgent care)"
+          "Постоянную усталость или слабость, которая не проходит после отдыха",
+          "Головокружение, частые головные боли или слабость до обморока, когда встаёте",
+          "Одышку при обычных делах",
+          "Очень бледную кожу, губы, дёсны или внутреннюю сторону нижних век",
+          "Частое или сильное сердцебиение либо боль в груди (срочно обратитесь за помощью)"
         ]
       },
       "sources": [
         {
           "id": "who-anaemia",
-          "label": "Anaemia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень об анемии",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
         }
       ]

@@ -1,186 +1,185 @@
 {
-  "todo": "TODO: Translate this file from English into Russian (ru). Keep all sourceUrl links intact.",
   "slug": "mothers-and-children",
-  "title": "Mothers and Children",
-  "description": "Trusted care tips for pregnancy, newborns, and growing children — written simply for parents and caregivers.",
+  "title": "Матери и дети",
+  "description": "Надёжные советы по уходу во время беременности, за новорождёнными и растущими детьми — простыми словами для родителей и тех, кто ухаживает за детьми.",
   "icon": "baby",
   "colorTheme": "rose",
   "order": 4,
   "topics": [
     {
       "slug": "safe-pregnancy-care",
-      "title": "Staying Well During Pregnancy",
-      "summary": "Why regular clinic visits, rest, safe birth planning, and knowing warning signs protect both mother and baby.",
+      "title": "Здоровье во время беременности",
+      "summary": "Почему регулярные визиты в клинику, отдых, план безопасных родов и знание тревожных признаков защищают и маму, и ребёнка.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Most pregnancies go smoothly, and regular care from a trained midwife, nurse, or doctor helps catch small problems before they become serious.",
-        "During check-ups, health workers check blood pressure, test for anaemia and infections, offer safe vaccines, and help families plan a safe delivery with skilled care.",
-        "Knowing the warning signs during pregnancy and after birth helps mothers and families get fast help when it matters most."
+        "Большинство беременностей проходят гладко, а регулярное наблюдение у обученной акушерки, медсестры или врача помогает заметить небольшие проблемы до того, как они станут серьёзными.",
+        "На осмотрах медработники измеряют давление, проверяют на анемию и инфекции, предлагают безопасные прививки и помогают семье спланировать безопасные роды с квалифицированной помощью.",
+        "Знание тревожных признаков во время беременности и после родов помогает маме и семье быстро получить помощь, когда это важнее всего."
       ],
       "keyTips": [
         {
-          "text": "Attend all recommended antenatal check-ups, starting as early in pregnancy as you can.",
+          "text": "Посещайте все рекомендуемые дородовые осмотры и начинайте их как можно раньше.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Have your blood pressure checked at every visit, because high blood pressure during pregnancy (pre-eclampsia) needs early medical care.",
+          "text": "Измеряйте давление на каждом визите: высокое давление во время беременности (преэклампсия) требует ранней медицинской помощи.",
           "sourceId": "who-preeclampsia",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "sourceLabel": "ВОЗ: Преэклампсия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "text": "Take only medicines, vitamins, or iron/folic acid supplements approved by your doctor or midwife.",
+          "text": "Принимайте только те лекарства, витамины или препараты железа и фолиевой кислоты, которые одобрил врач или акушерка.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Plan ahead to give birth at a clinic or with a skilled birth attendant, and arrange transport in case labour starts suddenly.",
+          "text": "Заранее спланируйте роды в клинике или с квалифицированной акушеркой и договоритесь о транспорте на случай, если схватки начнутся внезапно.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "text": "Go for postnatal check-ups after delivery as well — the weeks after birth are just as important for a mother's recovery and wellbeing.",
+          "text": "После родов тоже ходите на осмотры: недели после родов так же важны для восстановления и самочувствия мамы.",
           "sourceId": "who-maternal",
-          "sourceLabel": "WHO: Maternal mortality",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "If a pregnant woman feels fine, she does not need clinic check-ups.",
-          "fact": "Serious conditions like high blood pressure or anaemia can have few early signs. Check-ups spot them early while they are easy to treat.",
-          "sourceLabel": "WHO: Pre-eclampsia",
+          "myth": "Если беременная женщина хорошо себя чувствует, ей не нужны осмотры в клинике.",
+          "fact": "Серьёзные состояния, например высокое давление или анемия, могут почти не давать ранних признаков. Осмотры выявляют их рано, пока их легко лечить.",
+          "sourceLabel": "ВОЗ: Преэклампсия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         },
         {
-          "myth": "Unproven herbal mixtures are always safe during pregnancy because they are natural.",
-          "fact": "Even natural herbs can contain strong chemicals that may harm a mother or baby. Always ask a midwife or doctor before taking anything.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Непроверенные травяные смеси всегда безопасны во время беременности, потому что они натуральные.",
+          "fact": "Даже натуральные травы могут содержать сильные вещества, которые навредят маме или ребёнку. Всегда спрашивайте акушерку или врача, прежде чем что-то принимать.",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
-          "myth": "Once the baby is born safely, the mother no longer needs medical care.",
-          "fact": "Complications like heavy bleeding, infections, or postnatal depression can happen after delivery. Follow-up visits protect the mother's life and health.",
-          "sourceLabel": "WHO: Maternal mortality",
+          "myth": "Когда ребёнок благополучно родился, маме больше не нужна медицинская помощь.",
+          "fact": "После родов могут возникнуть осложнения: сильное кровотечение, инфекции или послеродовая депрессия. Повторные визиты защищают жизнь и здоровье мамы.",
+          "sourceLabel": "ВОЗ: Материнская смертность",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital immediately during pregnancy or after birth if there is:",
+        "intro": "Немедленно обратитесь в клинику или больницу во время беременности или после родов, если есть:",
         "signs": [
-          "Any vaginal bleeding or leaking fluid",
-          "A severe headache that does not go away, blurred vision, or seeing spots",
-          "Sudden swelling of the face or hands",
-          "Severe belly pain or high fever",
-          "Noticeably less movement from the baby",
-          "Trouble breathing, chest pain, or seizures"
+          "Любое кровотечение из влагалища или подтекание жидкости",
+          "Сильная головная боль, которая не проходит, нечёткое зрение или «мушки» перед глазами",
+          "Внезапный отёк лица или рук",
+          "Сильная боль в животе или высокая температура",
+          "Ребёнок заметно меньше шевелится",
+          "Трудно дышать, боль в груди или судороги"
         ]
       },
       "sources": [
         {
           "id": "who-maternal",
-          "label": "Maternal mortality fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о материнской смертности",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality"
         },
         {
           "id": "who-preeclampsia",
-          "label": "Pre-eclampsia fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о преэклампсии",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"
         }
       ]
     },
     {
       "slug": "feeding-babies-and-young-children",
-      "title": "Feeding Babies and Young Children",
-      "summary": "WHO guidance on breastfeeding in the first 6 months and adding safe, nourishing family foods as babies grow.",
+      "title": "Кормление младенцев и маленьких детей",
+      "summary": "Рекомендации ВОЗ о грудном вскармливании в первые 6 месяцев и о введении безопасной питательной семейной еды по мере роста ребёнка.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "A baby's first two years are a special time of fast brain and body growth. Breast milk gives newborns all the nourishment and gentle germ protection they need in the early months.",
-        "WHO recommends starting breastfeeding within the first hour after birth and giving only breast milk (no water or other drinks) for the first 6 months of life.",
-        "At 6 months, babies are ready to keep breastfeeding while slowly trying safe, soft, nourishing foods such as mashed fruits, vegetables, beans, eggs, fish, and grains."
+        "Первые два года жизни — особое время быстрого роста мозга и тела. Грудное молоко даёт новорождённому всё питание и мягкую защиту от микробов, которые нужны в первые месяцы.",
+        "ВОЗ рекомендует начинать грудное вскармливание в первый час после родов и давать только грудное молоко (без воды и других напитков) первые 6 месяцев жизни.",
+        "В 6 месяцев ребёнок готов продолжать грудное вскармливание и понемногу пробовать безопасную мягкую питательную еду: пюре из фруктов и овощей, бобовые, яйца, рыбу и крупы."
       ],
       "keyTips": [
         {
-          "text": "Start breastfeeding within 1 hour of birth when possible — the first thick milk (colostrum) is rich in natural protection against infection.",
+          "text": "По возможности начните кормить грудью в течение 1 часа после родов: первое густое молоко (молозиво) богато естественной защитой от инфекций.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Give only breast milk for the first 6 months. Breast milk already contains all the water a healthy baby needs, even in hot weather.",
+          "text": "Первые 6 месяцев давайте только грудное молоко. В нём уже есть вся вода, которая нужна здоровому ребёнку, даже в жару.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "At 6 months, introduce safe, soft, nourishing foods alongside continued breastfeeding.",
+          "text": "В 6 месяцев вводите безопасную мягкую питательную еду и продолжайте кормить грудью.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "text": "Keep spoons, bowls, hands, and food clean when preparing baby meals to help prevent diarrhoea and infections.",
+          "text": "Держите ложки, миски, руки и еду в чистоте, когда готовите для ребёнка, чтобы предотвратить диарею и инфекции.",
           "sourceId": "who-child-mortality",
-          "sourceLabel": "WHO: Child mortality (under 5)",
+          "sourceLabel": "ВОЗ: Смертность детей до 5 лет",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         },
         {
-          "text": "Support breastfeeding mothers with rest, kindness, help at home, and good care — if breastfeeding hurts or feels hard, ask a nurse or midwife for help.",
+          "text": "Поддерживайте кормящих мам отдыхом, добротой, помощью по дому и хорошим уходом. Если кормить грудью больно или трудно, попросите помощи у медсестры или акушерки.",
           "sourceId": "who-iycf",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Newborn babies need plain water or herbal tea in hot weather.",
-          "fact": "Breast milk is mostly water and keeps babies well hydrated. Giving water or tea before 6 months can bring germs and fill a baby's small tummy instead of milk.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "В жару новорождённым нужна простая вода или травяной чай.",
+          "fact": "Грудное молоко в основном состоит из воды и хорошо утоляет жажду. Вода или чай до 6 месяцев могут занести микробы и заполнить маленький желудок вместо молока.",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "The yellowish first milk (colostrum) is dirty and should be thrown away.",
-          "fact": "Colostrum is safe and precious — it works like a baby's first natural shield against germs and helps the newborn's gut mature.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Желтоватое первое молоко (молозиво) грязное, и его нужно сцеживать и выливать.",
+          "fact": "Молозиво безопасно и очень ценно: это первый естественный щит ребёнка от микробов, и оно помогает созреванию кишечника новорождённого.",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
-          "myth": "Babies should stop breastfeeding as soon as they start solid foods at 6 months.",
-          "fact": "WHO recommends continuing breastfeeding alongside safe family foods up to 2 years of age or beyond, if mother and child both want to.",
-          "sourceLabel": "WHO: Infant and young child feeding",
+          "myth": "Ребёнка нужно отлучить от груди, как только в 6 месяцев он начинает есть твёрдую пищу.",
+          "fact": "ВОЗ рекомендует продолжать грудное вскармливание вместе с безопасной семейной едой до 2 лет и дольше, если этого хотят и мама, и ребёнок.",
+          "sourceLabel": "ВОЗ: Кормление детей грудного и раннего возраста",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Take a baby or young child to a health worker right away if they:",
+        "intro": "Сразу покажите младенца или маленького ребёнка медработнику, если он:",
         "signs": [
-          "Are too sleepy or weak to wake up for feeds, or refuse to drink",
-          "Vomit everything they eat or drink",
-          "Have a fever (especially any fever in a newborn under 3 months old)",
-          "Have fast or difficult breathing, or their chest pulls in when breathing",
-          "Have very few wet diapers or signs of dehydration",
-          "Have a seizure (fit)"
+          "Слишком сонный или слабый, чтобы проснуться для кормления, или отказывается пить",
+          "Срыгивает или рвёт всё, что съел или выпил",
+          "Имеет температуру (особенно любую температуру у новорождённого младше 3 месяцев)",
+          "Дышит часто или с трудом, или у него втягивается грудная клетка при дыхании",
+          "Очень редко мочит подгузник или есть признаки обезвоживания",
+          "Судороги"
         ]
       },
       "sources": [
         {
           "id": "who-iycf",
-          "label": "Infant and young child feeding fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о кормлении детей грудного и раннего возраста",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
         },
         {
           "id": "who-child-mortality",
-          "label": "Child mortality (under 5 years) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о смертности детей до 5 лет",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/child-mortality-under-5-years"
         }
       ]

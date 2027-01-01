@@ -1,8 +1,7 @@
 {
-  "todo": "TODO: The \"eating-and-the-mind\" topic is translated into Russian (ru) as an AI-assisted draft that still needs review by a native speaker and a health worker. The other topics and the category title are still English: translate them, keeping all sourceUrl links intact.",
   "slug": "mental-health",
-  "title": "Mental Health",
-  "description": "Kind, science-based guides to understanding emotions, stress, and the brain — with zero shame and clear paths to support.",
+  "title": "Психическое здоровье",
+  "description": "Добрые, основанные на науке руководства о чувствах, стрессе и мозге — без стыда и с понятными путями к поддержке.",
   "icon": "brain",
   "colorTheme": "amber",
   "order": 3,
@@ -250,95 +249,95 @@
     },
     {
       "slug": "handling-stress-and-worry",
-      "title": "Stress, Worry and Low Mood",
-      "summary": "Plain-language guide to everyday stress, anxiety, and depression — simple daily steps that help and when to talk to a professional.",
+      "title": "Стресс, тревога и подавленность",
+      "summary": "Простое руководство о повседневном стрессе, тревоге и депрессии: небольшие ежедневные шаги, которые помогают, и когда стоит поговорить со специалистом.",
       "readingTimeMinutes": 4,
       "lastReviewed": "2026-12-30",
       "simpleExplanation": [
-        "Feeling stressed, worried, or sad sometimes is a normal part of life. Your mind and body react to pressure, loss, money worries, illness, or big changes.",
-        "When heavy worry lasts for weeks and interrupts your daily life, it may be an anxiety disorder. When deep sadness, emptiness, or loss of interest in things you once loved lasts for most of the day for at least two weeks, it may be depression.",
-        "Both anxiety and depression are common, real health conditions — not signs of weakness. Talking with someone you trust and getting care from a health worker can make a real difference."
+        "Иногда чувствовать стресс, беспокойство или грусть — нормальная часть жизни. Психика и тело реагируют на давление, потери, денежные трудности, болезни или большие перемены.",
+        "Если сильное беспокойство длится неделями и мешает повседневной жизни, это может быть тревожное расстройство. Если глубокая грусть, пустота или потеря интереса к тому, что раньше радовало, держатся большую часть дня не меньше двух недель, это может быть депрессия.",
+        "И тревога, и депрессия — частые и настоящие нарушения здоровья, а не признак слабости. Разговор с человеком, которому вы доверяете, и помощь медработника могут многое изменить."
       ],
       "keyTips": [
         {
-          "text": "Keep talking to people you trust — staying connected with friends, family, or community members protects your mental wellbeing.",
+          "text": "Продолжайте общаться с теми, кому доверяете: связь с друзьями, семьёй или соседями защищает психическое благополучие.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "ВОЗ: Депрессия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Try gentle daily movement like walking, stretching, or dancing to release built-up tension and lift your mood.",
+          "text": "Попробуйте мягкие ежедневные движения — ходьбу, растяжку или танцы, — чтобы снять накопившееся напряжение и поднять настроение.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "ВОЗ: Тревожные расстройства",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
-          "text": "Stick to regular sleep and rest routines as much as you can, because tired brains find worry harder to manage.",
+          "text": "По возможности соблюдайте режим сна и отдыха: уставшему мозгу труднее справляться с беспокойством.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "ВОЗ: Депрессия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Limit alcohol and avoid using unprescribed substances to cope with stress, as they can deepen low mood and anxiety over time.",
+          "text": "Ограничьте алкоголь и не используйте неназначенные вещества, чтобы справиться со стрессом: со временем они могут усилить подавленность и тревогу.",
           "sourceId": "who-depression",
-          "sourceLabel": "WHO: Depression",
+          "sourceLabel": "ВОЗ: Депрессия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "text": "Take slow, steady breaths when worry spikes — breathing out slowly helps tell your nervous system that you are safe right now.",
+          "text": "Когда беспокойство резко усиливается, дышите медленно и ровно: медленный выдох помогает нервной системе понять, что сейчас вы в безопасности.",
           "sourceId": "who-anxiety",
-          "sourceLabel": "WHO: Anxiety disorders",
+          "sourceLabel": "ВОЗ: Тревожные расстройства",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         }
       ],
       "mythsVsFacts": [
         {
-          "myth": "Depression just means being lazy or ungrateful.",
-          "fact": "Depression is a recognized medical condition affecting mood, energy, sleep, and thinking. People cannot simply 'snap out of it' by trying harder.",
-          "sourceLabel": "WHO: Depression",
+          "myth": "Депрессия — это просто лень или неблагодарность.",
+          "fact": "Депрессия — признанное медицинское состояние, которое влияет на настроение, энергию, сон и мышление. Человек не может просто «взять себя в руки», если постарается сильнее.",
+          "sourceLabel": "ВОЗ: Депрессия",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
-          "myth": "Talking about mental health makes feelings worse.",
-          "fact": "Speaking safely with a trusted person or trained professional reduces isolation and is often the first step toward feeling better.",
-          "sourceLabel": "WHO: Mental disorders",
+          "myth": "Разговоры о психическом здоровье делают чувства только хуже.",
+          "fact": "Безопасный разговор с человеком, которому вы доверяете, или с обученным специалистом уменьшает одиночество и часто становится первым шагом к улучшению.",
+          "sourceLabel": "ВОЗ: Психические расстройства",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         },
         {
-          "myth": "Only adults face anxiety or depression.",
-          "fact": "Children, teenagers, and adults can all experience mental health struggles, and early care helps young people thrive.",
-          "sourceLabel": "WHO: Mental health",
+          "myth": "Тревога и депрессия бывают только у взрослых.",
+          "fact": "Трудности с психическим здоровьем бывают у детей, подростков и взрослых, а ранняя помощь помогает молодым людям развиваться и жить полноценно.",
+          "sourceLabel": "ВОЗ: Психическое здоровье",
           "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Reach out to a doctor, clinic, or counsellor if:",
+        "intro": "Обратитесь к врачу, в клинику или к психологу, если:",
         "signs": [
-          "Low mood, hopelessness, or heavy worry lasts more than two weeks",
-          "You lose interest in daily routines, school, work, or activities you used to enjoy",
-          "You have frequent racing heartbeat, panic feelings, or constant restlessness",
-          "Sleep is badly disrupted or you feel exhausted almost every day",
-          "You have any thoughts of self-harm or feel you cannot keep yourself safe"
+          "Подавленность, безнадёжность или сильное беспокойство длятся больше двух недель",
+          "Вы потеряли интерес к повседневным делам, учёбе, работе или занятиям, которые раньше нравились",
+          "У вас часто бывает учащённое сердцебиение, приступы паники или постоянное беспокойство",
+          "Сон сильно нарушен или вы чувствуете себя измотанным почти каждый день",
+          "У вас есть любые мысли о том, чтобы навредить себе, или вы чувствуете, что не можете обеспечить свою безопасность"
         ],
-        "urgentNote": "If you are in immediate danger or thinking about hurting yourself, tell someone near you and contact local emergency services right away."
+        "urgentNote": "Если вам угрожает непосредственная опасность или вы думаете о том, чтобы навредить себе, скажите об этом кому-то рядом и сразу позвоните в местную экстренную службу."
       },
       "sources": [
         {
           "id": "who-depression",
-          "label": "Depressive disorder (depression) fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о депрессивном расстройстве (депрессии)",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
         },
         {
           "id": "who-anxiety",
-          "label": "Anxiety disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о тревожных расстройствах",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders"
         },
         {
           "id": "who-mental-disorders",
-          "label": "Mental disorders fact sheet",
-          "organization": "World Health Organization (WHO)",
+          "label": "Информационный бюллетень о психических расстройствах",
+          "organization": "Всемирная организация здравоохранения (ВОЗ)",
           "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
         }
       ]
