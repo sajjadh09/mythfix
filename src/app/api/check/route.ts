@@ -102,9 +102,17 @@ function dedupeByUrl<T extends { url: string }>(list: T[]): T[] {
   return list.filter((x) => (seen.has(x.url) ? false : (seen.add(x.url), true)));
 }
 
+/**
+ * Known spelling slips in AI text, fixed before showing. "Mutanekan" should be
+ * two words in Hausa: "Mutane kan" ("people often").
+ */
+const SPELLING_FIXES: [RegExp, string][] = [[/\b(M|m)utanekan\b/g, "$1utane kan"]];
+
 function clean(text: unknown, max = 900): string {
   if (typeof text !== "string") return "";
-  const noLinks = text.replace(/https?:\/\/\S+|www\.\S+/gi, "").trim();
+  let fixed = text;
+  for (const [re, to] of SPELLING_FIXES) fixed = fixed.replace(re, to);
+  const noLinks = fixed.replace(/https?:\/\/\S+|www\.\S+/gi, "").trim();
   return stripDoseSentences(noLinks).slice(0, max);
 }
 
@@ -158,7 +166,7 @@ export async function POST(req: Request) {
 
   // d) ONE Gemini call: detect language, translate, pick cards and fact checks,
   // give the verdict in the claim's language, and flag danger.
-  let out: (CheckOut & { _model: string; _attempts: number }) | null = null;
+  let out: (CheckOut & { _model: string; _attempts: number; _retryReasons: string[] }) | null = null;
   let aiError: "missing_key" | "failed" | null = null;
   let aiDetail = "";
   let aiAttempts = 0;
@@ -367,7 +375,14 @@ ${sourceText}`,
   if (complete && !emergency && !selfHarm) cacheSet(key, result);
 
   return NextResponse.json(
-    { ...result, meta: { cache: "miss", geminiCalls: out._attempts, model: out._model } },
+    { ...result, meta: {
+        cache: "miss",
+        geminiCalls: out._attempts,
+        model: out._model,
+        // Safe reasons only (model, HTTP status, Google error code), never the key or claim.
+        retryReasons: out._retryReasons,
+      },
+    },
     { headers: { "x-mythfix-cache": "miss" } }
   );
 }

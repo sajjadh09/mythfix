@@ -52,7 +52,7 @@ export async function geminiJson<T>(opts: {
   schema: Record<string, unknown>;
   /** Epoch ms after which no new attempt is started (keeps the route under its time limit). */
   deadline?: number;
-}): Promise<T & { _model: string; _attempts: number }> {
+}): Promise<T & { _model: string; _attempts: number; _retryReasons: string[] }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new GeminiError("missing_key");
 
@@ -98,7 +98,7 @@ export async function geminiJson<T>(opts: {
           if (text) {
             try {
               const parsed = JSON.parse(text) as T;
-              return { ...parsed, _model: model.name, _attempts: attemptsUsed };
+              return { ...parsed, _model: model.name, _attempts: attemptsUsed, _retryReasons: details };
             } catch {
               details.push(`${model.name}:bad_json`);
             }
