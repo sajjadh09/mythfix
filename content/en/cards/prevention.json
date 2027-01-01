@@ -1,0 +1,209 @@
+{
+  "id": "prevention",
+  "title": "Prevention: stop the rumour, stay well",
+  "intro": "Six common rumours checked against WHO and NHS advice, with simple steps you can take today.",
+  "cards": [
+    {
+      "id": "malaria-fever",
+      "topic": "Malaria and fever",
+      "myth": "Neem leaves (Dogonyaro) or their seed oil cure malaria, typhoid and many other diseases.",
+      "fact": "Not every fever is malaria. Early malaria looks like many other fevers, so WHO says every suspected case should be confirmed with a test (a rapid test or a microscope) before treatment. Confirmed malaria is treated with proper medicines, such as artemisinin-based combination therapy (ACT).",
+      "harm": "Treating a fever at home with leaves can delay real treatment. WHO warns that the most dangerous type of malaria can become severe and cause death within 24 hours if it is not treated.",
+      "whatToDo": [
+        "With a fever, go to a clinic, pharmacy or health worker and ask for a malaria test.",
+        "If the test is positive, take the medicine exactly as the health worker tells you.",
+        "If the test is negative, ask what else could be causing the fever.",
+        "Children under 5 and pregnant women are at higher risk of severe malaria, so get them checked quickly."
+      ],
+      "localNames": [
+        {
+          "name": "Dogonyaro",
+          "language": "popular name in Nigeria (language not stated)",
+          "refersTo": "neem"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Malaria fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 1 (Oct–Dec 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-005"
+      }
+    },
+    {
+      "id": "mosquito-nets",
+      "topic": "Mosquito nets",
+      "myth": "Scent leaf repels mosquitoes and relieves fever, coughs and many other problems.",
+      "fact": "WHO says the two main ways to control the mosquitoes that spread malaria are insecticide-treated nets (ITNs) and spraying insecticide inside homes. These are highly effective at preventing infection.",
+      "harm": "If you rely on a plant instead of a treated net, you may not be protected from malaria mosquitoes. The researchers also warn that depending on the plant alone can stop people from seeing a health worker.",
+      "whatToDo": [
+        "Sleep under an insecticide-treated net.",
+        "Children under 5 and pregnant women are at higher risk of severe malaria, so make sure they are protected too.",
+        "Even with a net, get a malaria test if you develop a fever."
+      ],
+      "localNames": [
+        {
+          "name": "Efinrin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Malaria fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 3 (May–Jul 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%203_August%202020.pdf",
+        "claimId": "AC-NG-R3-124"
+      }
+    },
+    {
+      "id": "handwashing",
+      "topic": "Handwashing",
+      "myth": "Lime or lemon juice works as a natural hand sanitiser.",
+      "fact": "WHO advises cleaning your hands with an alcohol-based hand rub or washing them with soap and water. The NHS says to wash for about 20 seconds, as long as it takes to sing \"Happy Birthday\" twice. WHO also says handwashing with soap helps prevent diarrhoea.",
+      "harm": "The researchers say this claim is not evidence-based and could lead to serious illness if people use it instead of proper handwashing.",
+      "whatToDo": [
+        "Wash with soap and water for about 20 seconds, rubbing between your fingers and the backs of your hands.",
+        "Wash after using the toilet or changing a nappy.",
+        "Wash before eating, and before and after handling raw foods like meat and vegetables.",
+        "Wash after blowing your nose, sneezing or coughing."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: COVID-19 Mythbusters",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters"
+        },
+        {
+          "label": "NHS: Best way to wash your hands",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/"
+        },
+        {
+          "label": "WHO: Diarrhoeal disease fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 2 (Jan–Apr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-069"
+      }
+    },
+    {
+      "id": "vaccines",
+      "topic": "Vaccines",
+      "myth": "Coronavirus was made to reduce the world's population, and vaccines will be used to inject Africans with the virus, so refuse the vaccine.",
+      "fact": "WHO says vaccination is a simple, safe and effective way to protect you from harmful diseases. Vaccines go through several phases of strict clinical trials before use, and health authorities keep checking their safety after. Over the past 50 years, vaccines against just 14 diseases have saved at least 154 million lives.",
+      "harm": "The researchers warn that this rumour can make people refuse vaccines and ignore safety advice from medical experts.",
+      "whatToDo": [
+        "Take your child for every vaccine on the schedule at your health centre.",
+        "Ask a health worker any questions you have. WHO says they can help you make an informed choice.",
+        "Check vaccine stories with official sources like WHO before you share them."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: What is vaccination?",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+        },
+        {
+          "label": "WHO: Vaccine safety",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 2 (Jan–Apr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-082"
+      }
+    },
+    {
+      "id": "see-a-health-worker",
+      "topic": "When to see a health worker: stroke",
+      "myth": "Snail water mixed with Peak milk, three teaspoons three times a day, treats stroke.",
+      "fact": "A stroke needs emergency medical help. The NHS says to remember FAST: Face dropping on one side, Arm weakness, Speech problems – Time to call for emergency help. Get help straight away, even if the signs go away.",
+      "harm": "The researchers warn that this home remedy is not evidence-based and, if people use it instead of getting medical help, the result may be death or serious health problems.",
+      "whatToDo": [
+        "If you see face dropping, arm weakness or speech problems, get the person to a hospital straight away.",
+        "Other warning signs include weakness or numbness down one side of the body, sudden blurred vision or loss of sight, and confusion.",
+        "Do not wait to see if the signs pass, and do not give home remedies instead of medical care."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Stroke symptoms",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 4 (Aug–Dec 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-162"
+      }
+    },
+    {
+      "id": "ors-diarrhoea",
+      "topic": "Diarrhoea: use ORS",
+      "myth": "Scent leaf (African basil) cures diarrhoea, dysentery, stomach ache and vomiting.",
+      "fact": "WHO says diarrhoea should be treated with oral rehydration solution (ORS), a mix of clean water, salt and sugar that replaces the water and salts the body loses. A 10–14 day course of zinc tablets shortens diarrhoea and helps recovery. Diarrhoea is the third leading cause of death in children under 5.",
+      "harm": "The researchers warn the claim may stop people from seeking proper care. WHO explains that diarrhoea can leave the body without the water and salts it needs to survive.",
+      "whatToDo": [
+        "Give ORS to replace lost water and salts.",
+        "Ask a health worker about zinc tablets for a child with diarrhoea.",
+        "Keep giving nutritious food, including breast milk, during diarrhoea.",
+        "See a health worker quickly if stools are very frequent, very watery or contain blood, or if diarrhoea lasts more than 3 days."
+      ],
+      "localNames": [
+        {
+          "name": "Efirin",
+          "language": "Yoruba"
+        },
+        {
+          "name": "Daidoya",
+          "language": "Hausa"
+        },
+        {
+          "name": "Nchanwu",
+          "language": "Igbo"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Diarrhoeal disease fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        },
+        {
+          "label": "WHO: Five Keys to Safer Food manual (PDF)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 1 (Oct–Dec 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-006"
+      }
+    }
+  ]
+}

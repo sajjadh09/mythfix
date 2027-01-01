@@ -1,0 +1,195 @@
+{
+  "id": "nutrition",
+  "title": "Food myths",
+  "intro": "Six food and drink rumours checked against WHO and NHS advice, including how to keep food and water safe.",
+  "cards": [
+    {
+      "id": "safe-water",
+      "topic": "Safe drinking water",
+      "myth": "\"Alkaline water\" made from lemon kills cancer, disinfects, and treats many conditions from bad breath to cholera.",
+      "fact": "Cholera comes from food or water contaminated with cholera bacteria. WHO says safe water, basic sanitation and hygiene are essential to prevent it. Most people with cholera can be treated with oral rehydration solution (ORS), and severe cases need fluids through a drip and antibiotics. Water that looks clear can still be unsafe.",
+      "harm": "The researchers warn the claim could raise false hope and stop people from getting prompt medical care. WHO says cholera can get worse quickly, so starting treatment fast saves lives.",
+      "whatToDo": [
+        "Drink water from a safe source.",
+        "Do not judge water by how it looks. WHO says safe water cannot be identified by its appearance.",
+        "Wash your hands with soap after using the toilet and before touching food.",
+        "If someone has sudden watery diarrhoea, give ORS and get them to a health worker quickly."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Cholera fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+        },
+        {
+          "label": "WHO: Drinking-water fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+        },
+        {
+          "label": "WHO: Five Keys to Safer Food manual (PDF)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 1 (Oct–Dec 2019, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-1_January-2020.pdf",
+        "claimId": "AC-NG-R1-031"
+      }
+    },
+    {
+      "id": "safe-food",
+      "topic": "Safe food",
+      "myth": "If food looks, smells and tastes fine, it is safe to eat.",
+      "fact": "WHO says most germs that make people sick do not change how food looks, and the smell, taste and look of food are not good signs of whether it will make you sick. WHO's Five Keys to Safer Food are: keep clean; separate raw and cooked food; cook thoroughly; keep food at safe temperatures; use safe water and raw materials.",
+      "harm": "WHO says unsafe food can cause more than 200 diseases, from diarrhoea to cancers. Children under 5 carry 29% of the health burden from unsafe food.",
+      "whatToDo": [
+        "Wash your hands before handling food and often while cooking.",
+        "Keep raw meat and fish away from cooked food, and use separate knives and boards for them.",
+        "Reheat cooked food until it is steaming hot all the way through.",
+        "Do not leave cooked food at room temperature for more than two hours.",
+        "Wash fruit and vegetables with safe water."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Five Keys to Safer Food manual (PDF)",
+          "organization": "World Health Organization",
+          "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+        },
+        {
+          "label": "WHO: Food safety fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+        }
+      ],
+      "mythOriginNote": "Common belief. WHO's Five Keys manual corrects it; it is not from the Africa Check reports."
+    },
+    {
+      "id": "garlic-covid",
+      "topic": "Garlic and COVID-19",
+      "myth": "Garlic cures COVID-19.",
+      "fact": "WHO says there is no evidence that eating garlic has protected people from COVID-19, even though garlic may have some antimicrobial properties. No foods or dietary supplements can prevent or cure COVID-19, but a healthy diet supports your immune system.",
+      "harm": "The researchers warn that people who use garlic instead of medical care may face serious health problems and death.",
+      "whatToDo": [
+        "Enjoy garlic as food, not as a cure.",
+        "Eat a varied, healthy diet to support your body.",
+        "If you are ill, follow the advice of a health worker."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: COVID-19 food safety and nutrition Q&A",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-food-safety-and-nutrition"
+        },
+        {
+          "label": "WHO: #HealthyAtHome – Healthy diet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/campaigns/connecting-the-world-to-combat-coronavirus/healthyathome/healthyathome---healthy-diet"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 2 (Jan–Apr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-063"
+      }
+    },
+    {
+      "id": "lemon-water-cancer",
+      "topic": "Lemon water and cancer",
+      "myth": "Drinking hot lemon water without sugar prevents cancer, kills cancer cells and helps you live longer.",
+      "fact": "WHO says many cancers can be cured if they are found early and treated well, and about 38% of cancers can be prevented by avoiding risk factors such as tobacco, and by getting vaccinated against HPV and hepatitis B where this is recommended.",
+      "harm": "The researchers warn that relying only on lemon water could place people with cancer at serious risk.",
+      "whatToDo": [
+        "See a health worker early if you notice a change in your body that worries you.",
+        "Do not stop or delay cancer treatment for home remedies.",
+        "Avoid tobacco, eat a healthy diet with fruit and vegetables, and stay active.",
+        "Ask a health worker whether you or your child should get the HPV or hepatitis B vaccine."
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Cancer fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 4 (Aug–Dec 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-165"
+      }
+    },
+    {
+      "id": "bitter-leaf-diabetes",
+      "topic": "Bitter leaf and diabetes",
+      "myth": "A glass of bitter leaf and utazi juice every morning treats diabetes.",
+      "fact": "WHO says diabetes is treated with diet, physical activity and medicine, and its damage can be avoided with regular check-ups and timely treatment. A healthy diet, regular activity, a healthy weight and avoiding tobacco help prevent or delay type 2 diabetes.",
+      "harm": "The researchers warn that people may skip medical care or stop their prescribed medicine, which can be dangerous.",
+      "whatToDo": [
+        "Keep taking the diabetes medicine your health worker prescribed.",
+        "Eat healthy meals and stay active.",
+        "Go for regular check-ups. Over time diabetes can damage the heart, eyes, kidneys and nerves, and checks help catch problems early.",
+        "Talk to your health worker before adding any herbal remedy."
+      ],
+      "localNames": [
+        {
+          "name": "Onugbu",
+          "language": "Ibo",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Ewuro",
+          "language": "Yoruba",
+          "refersTo": "bitter leaf"
+        },
+        {
+          "name": "Utazi",
+          "language": "Igbo",
+          "refersTo": "Gongronema latifolium"
+        },
+        {
+          "name": "Arokeke",
+          "language": "Yoruba",
+          "refersTo": "Gongronema latifolium"
+        }
+      ],
+      "factSources": [
+        {
+          "label": "WHO: Diabetes fact sheet",
+          "organization": "World Health Organization",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 4 (Aug–Dec 2020, PDF)",
+        "url": "https://africacheck.org/sites/default/files/media/documents/2021-01/Africa%20Check%20Health%20Misinformation%20in%20Nigeria_Quarterly%20report%204_December%202020.pdf",
+        "claimId": "AC-NG-R4-154"
+      }
+    },
+    {
+      "id": "coconut-water-poison",
+      "topic": "Coconut water and poisoning",
+      "myth": "Coconut water neutralises poison.",
+      "fact": "Poisoning needs urgent medical help. The NHS says that if you think someone has been poisoned, do not give them anything to eat or drink, and do not try to make them sick, because they could choke.",
+      "harm": "The researchers say the claim lacks scientific merit and could mislead people during an emergency.",
+      "whatToDo": [
+        "Get the person to a hospital or call for emergency help straight away.",
+        "Take the packaging or container of what they swallowed to show the doctors.",
+        "Do not give food or drink, including coconut water, and do not make them vomit.",
+        "Keep medicines and chemicals out of children's reach, ideally locked away."
+      ],
+      "factSources": [
+        {
+          "label": "NHS: Poisoning",
+          "organization": "NHS (UK)",
+          "url": "https://www.nhs.uk/conditions/poisoning/"
+        }
+      ],
+      "reportedIn": {
+        "label": "Africa Check report 2 (Jan–Apr 2020, PDF)",
+        "url": "http://www.africacheck.org/sites/default/files/media/documents/2020-11/Africa-Check-Health-Misinformation-in-Nigeria_Quarterly-report-2_May-2020.pdf",
+        "claimId": "AC-NG-R2-061"
+      }
+    }
+  ]
+}
