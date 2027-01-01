@@ -64,12 +64,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Martani mai tsanani ga allurar rigakafi ba kasafai ake samu ba, amma ka yi magana da ma'aikacin lafiya ko ka nemi kulawar gaggawa idan bayan allura wani yana da:",
+        "intro": "Mummunan martani ga allurar rigakafi ba kasafai yake faruwa ba. Ka yi magana da ma'aikacin lafiya idan:",
         "signs": [
-          "Wahalar numfashi, numfashi mai fitar da kuka, ko kumburin fuska, leɓe, ko maƙogwaro",
           "Zazzaɓi mai zafi sosai da bai sauka ba bayan kwana biyu",
-          "Barci mai tsanani, ruɗewar hankali, ko farfaɗiya",
           "Duk wata damuwa ko tambaya kafin karɓar rigakafi — nas da likitoci suna farin cikin bayyana abin da za a yi tsammani"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan, bayan allurar rigakafi, mutum yana da:",
+        "urgentSigns": [
+          "Wahalar numfashi, numfashi mai fitar da kuka, ko kumburin fuska, leɓe, ko maƙogwaro",
+          "Barci mai tsanani, ruɗewar hankali, ko farfaɗiya"
         ]
       },
       "sources": [
@@ -139,13 +142,16 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Nemi kulawar likita nan take idan mai kyanda ya samu:",
+        "intro": "Ka ga ma'aikacin lafiya ba da daɗewa ba idan mai kyanda yana da:",
         "signs": [
+          "Ciwon kunne ko ruwa da ke fita daga kunne"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan mai kyanda yana da:",
+        "urgentSigns": [
           "Numfashi da sauri, wahalar numfashi, ko tari mai ƙara muni (mai yiwuwa ciwon huhu)",
           "Ruɗewar hankali, taurin wuya, barci mai tsanani, ko farfaɗiya",
           "Gudawa mai tsanani ko rashin iya shan ruwa",
-          "Ciwon ido, jan ido mai tsanani, ko canjin gani farat ɗaya",
-          "Ciwon kunne ko ruwa da ke fita daga kunne"
+          "Ciwon ido, jan ido mai tsanani, ko canjin gani farat ɗaya"
         ]
       },
       "sources": [

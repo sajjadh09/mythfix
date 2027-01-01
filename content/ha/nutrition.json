@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka yi magana da likita, nas, ko ƙwararren mai ba da shawara kan abinci idan:",
+        "intro": "Ka yi magana da likita, ma'aikaciyar jinya, ko masanin abinci mai gina jiki idan:",
         "signs": [
           "Kana da matsalar lafiya kamar ciwon suga, hawan jini, ciwon ƙoda, ko rashin jituwa da wani abinci (allergy) kuma kana buƙatar shawarar abinci ta musamman",
           "Kana jin gajiya, jiri, ko rashin ƙarfi na makonni ko da kana cin abinci akai-akai",
           "Yaro yana ganin yana girma a hankali fiye da yadda aka saba ko ya rasa sha'awar ci",
           "Kana jin ciwon ciki, amai, ko gudawa bayan cin wasu abinci"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
+          "Kumburin maƙogwaro ko harshe, ko wahalar numfashi ko haɗiya jim kaɗan bayan cin abinci (mummunan rashin lafiyar abinci)"
+        ],
+        "urgentSources": [
+          {
+            "label": "NHS: Anaphylaxis – mummunan rashin lafiyar jiki (da Turanci)",
+            "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+          }
         ]
       },
       "sources": [
@@ -145,13 +155,23 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka je asibiti don duba lafiya idan ka lura da:",
+        "intro": "Ka je asibiti don a duba ka idan ka lura da:",
         "signs": [
           "Gajiya ko rashin ƙarfi koyaushe da ba ya samun sauƙi da hutu",
           "Jiri, yawan ciwon kai, ko jin kamar za ka suma lokacin tashi tsaye",
           "Ƙarancin numfashi yayin ayyukan yau da kullum",
-          "Fata, leɓe, dasashi, ko cikin fatar idon ƙasa masu fari sosai",
-          "Bugun zuciya da sauri ko da ƙarfi, ko ciwon ƙirji (nemi kulawa cikin gaggawa)"
+          "Fata, leɓe, dasashi, ko cikin fatar idon ƙasa masu fari sosai"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
+          "Bugun zuciya da sauri ko da ƙarfi, ko ciwon ƙirji",
+          "Numfashi da sauri ko da lokacin hutu"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Ƙarancin jini (Anaemia)",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+          }
         ]
       },
       "sources": [

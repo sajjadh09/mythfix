@@ -70,12 +70,22 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka je asibiti idan wani a gidanka yana da alamomin cutar da ke da alaƙa da ruwa ko rashin tsafta:",
+        "intro": "Ku je asibiti ba da daɗewa ba idan wani a gidanku yana da alamomin cuta da ke da alaƙa da ruwa ko tsafta:",
         "signs": [
           "Yawan gudawa mai ruwa, murɗewar ciki, ko amai akai-akai",
           "Zazzaɓin da ke ci gaba da hauhawa bayan shan ruwa marar tsafta ko cin abincin da ake shakku a kansa",
           "Rawayar idanu ko fata, ko fitsari mai duhu sosai",
           "Gyambo a fata, ja, ko kumburin da ke jin zafi ko ke ƙara muni"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
+          "Barci sosai ko wahalar farkawa, lotsawar idanu, ko kasa sha bayan gudawa ko amai"
+        ],
+        "urgentSources": [
+          {
+            "label": "WHO: Cututtukan gudawa",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+          }
         ]
       },
       "sources": [
@@ -157,13 +167,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Nemi taimakon likita bayan zargin gubar abinci idan ka lura da:",
+        "intro": "Ka ga ma'aikacin lafiya ba da daɗewa ba bayan zargin gubar abinci idan ka lura da:",
         "signs": [
           "Zazzaɓi mai zafi ko murɗewar ciki mai tsanani",
-          "Bayan gida mai jini ko gudawar da ta wuce kwana biyu",
-          "Amai akai-akai har ba za ka iya riƙe ruwan da ka sha ba",
-          "Alamomin bushewar jiki (bushewar baki, jiri, ƙarancin fitsari sosai)",
+          "Gudawa da ta wuce kwana biyu",
           "Alamomi ga mace mai ciki, ƙaramin yaro, tsoho, ko wanda garkuwar jikinsa ba ta da ƙarfi"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
+          "Jini a cikin bayan gida",
+          "Amai akai-akai har ba za ka iya riƙe ruwa ba",
+          "Alamomin bushewar jiki (bushewar baki, jiri, fitsari kaɗan sosai)"
         ]
       },
       "sources": [

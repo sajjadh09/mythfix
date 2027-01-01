@@ -64,14 +64,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Nemi kulawar likita cikin gaggawa nan take idan zazzaɓi ya zo tare da ɗaya daga cikin waɗannan alamomi:",
+        "intro": "Ka ga ma'aikacin lafiya ba da daɗewa ba idan:",
         "signs": [
+          "Zazzaɓin da ya wuce kwanaki 3 ba tare da bayyanannen dalili mai sauƙi ba"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan zazzaɓi ya zo tare da:",
+        "urgentSigns": [
           "Kowane zazzaɓi ga jariri sabon haihuwa ɗan ƙasa da wata 3",
           "Numfashi da sauri, wahalar numfashi, ko lotsawar ƙasan ƙirji ciki",
           "Ruɗewar hankali, rashin iya magana sosai, ciwon kai mai tsanani, taurin wuya, ko wahalar farkawa",
           "Fata mai fari, mai tabo-tabo, ko ƙuraje da ba sa ɓacewa idan an danna su",
-          "Farfaɗiya, amai akai-akai, ko rashin iya shan ruwa",
-          "Zazzaɓin da ya wuce kwanaki 3 ba tare da bayyanannen dalili mai sauƙi ba"
+          "Farfaɗiya, amai akai-akai, ko rashin iya shan ruwa"
         ],
         "urgentNote": "Ka amince da zuciyarka — idan wani yana ganin ba shi da lafiya sosai, kada ka jira kafin neman kulawa."
       },
@@ -154,14 +157,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka je cibiyar lafiya nan take idan akwai alamomin bushewar jiki ko cuta mai tsanani:",
+        "intro": "Ka ga ma'aikacin lafiya ba da daɗewa ba idan:",
         "signs": [
+          "Gudawar da ta wuce kwanaki kaɗan (ko fiye da kwana 1 ga ƙaramin jariri sosai)"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
           "Bushewar baki sosai, idanu da suka lotsa, kuka ba tare da hawaye ba, ko ƙishirwa mai tsanani",
           "Ƙarancin fitsari ko babu fitsari na awoyi da dama, ko fitsari mai ruwan ɗorawa mai duhu sosai",
           "Barci fiye da yadda aka saba, saurin fushi, jiri, ko ruɗewar hankali",
           "Jini a bayan gida ko zazzaɓi mai zafi tare da gudawa",
-          "Amai koyaushe da ke hana riƙe ORS",
-          "Gudawar da ta wuce kwanaki kaɗan (ko fiye da kwana 1 ga ƙaramin jariri sosai)"
+          "Amai koyaushe da ke hana riƙe ORS"
         ]
       },
       "sources": [

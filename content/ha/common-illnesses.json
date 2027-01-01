@@ -76,14 +76,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Nemi kulawar likita nan take idan kai ko wanda kake kula da shi yana da ɗaya daga cikin waɗannan alamomi:",
+        "intro": "Ka ga ma'aikacin lafiya ba da daɗewa ba idan:",
         "signs": [
+          "Zazzaɓi mai zafi da ya wuce kwanaki kaɗan ko ya dawo bayan an samu sauƙi",
+          "Alamomin mura ga mace mai ciki, jariri, tsoho, ko wanda ke da asma, ciwon zuciya ko ciwon suga"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
           "Wahalar numfashi, numfashi da sauri, ko ƙarancin numfashi",
           "Ciwo ko matsi a ƙirji",
           "Jiri, ruɗewar hankali, ko wahalar farkawa",
-          "Zazzaɓi mai zafi da ya wuce kwanaki kaɗan ko ya dawo bayan an samu sauƙi",
-          "Alamomin bushewar jiki mai tsanani, kamar ƙarancin fitsari sosai ko rashin iya riƙe ruwan da aka sha",
-          "Alamomin mura ga mace mai ciki, jariri, tsoho, ko wanda ke da asma, ciwon zuciya ko ciwon suga"
+          "Alamomin bushewar jiki mai tsanani, kamar ƙarancin fitsari sosai ko rashin iya riƙe ruwan da aka sha"
         ]
       },
       "sources": [
@@ -165,14 +168,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka je asibiti cikin gaggawa idan kana da zazzaɓi a yankin da ake fama da zazzaɓin cizon sauro kuma ka lura da ɗaya daga cikin waɗannan alamomin haɗari:",
+        "intro": "Idan kana da zazzaɓi a yankin da ake da zazzaɓin cizon sauro, je asibiti a yi maka gwaji cikin awa 24. Ka je da sauri fiye da haka idan:",
         "signs": [
+          "Kowane zazzaɓi ga yaro ɗan ƙasa da shekara 5 ko mace mai ciki"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan ka ga:",
+        "urgentSigns": [
           "Gajiya mai tsanani, ruɗewar hankali, ko wahalar zama a farke",
           "Amai akai-akai ko rashin iya shan ruwa",
           "Numfashi da sauri ko da wahala",
           "Farfaɗiya (jijjiga ko firgita)",
-          "Idanu ko fata masu launin rawaya, ko fitsari mai duhu sosai",
-          "Kowane zazzaɓi ga yaro ɗan ƙasa da shekara 5 ko mace mai ciki"
+          "Idanu ko fata masu launin rawaya, ko fitsari mai duhu sosai"
         ],
         "urgentNote": "Zazzaɓin cizon sauro mai tsanani na iya yin muni da sauri sosai. Neman kulawa cikin awa 24 da fara zazzaɓi na iya ceton rai."
       },

@@ -70,8 +70,10 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ki je asibiti nan take lokacin ciki ko bayan haihuwa idan akwai:",
-        "signs": [
+        "intro": "Ki halarci dukkan ziyarar awon ciki, ki fara da wuri gwargwadon iko.",
+        "signs": [],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu, lokacin ciki ko bayan haihuwa, idan akwai:",
+        "urgentSigns": [
           "Duk wani zubar jini ko ruwa daga gaba",
           "Ciwon kai mai tsanani da ba ya tafiya, dishewar gani, ko ganin tabo",
           "Kumburin fuska ko hannaye farat ɗaya",
@@ -159,11 +161,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Ka kai jariri ko ƙaramin yaro wurin ma'aikacin lafiya nan take idan:",
+        "intro": "Ka kai jariri ko ƙaramin yaro wurin ma'aikacin lafiya ba da daɗewa ba idan:",
         "signs": [
+          "Yana da zazzaɓi"
+        ],
+        "urgentHeading": "Je asibiti ko cibiyar lafiya yanzu idan yaron:",
+        "urgentSigns": [
           "Yana barci sosai ko ba shi da ƙarfin farkawa don shan nono, ko ya ƙi sha",
           "Yana amayar da duk abin da ya ci ko ya sha",
-          "Yana da zazzaɓi (musamman kowane zazzaɓi ga jariri ɗan ƙasa da wata 3)",
+          "Kowane zazzaɓi ga jariri ɗan ƙasa da wata 3",
           "Yana numfashi da sauri ko da wahala, ko ƙirjinsa yana lotsawa ciki lokacin numfashi",
           "Kunzugunsa yana jikewa kaɗan sosai ko yana da alamomin bushewar jiki",
           "Yana farfaɗiya (jijjiga)"
