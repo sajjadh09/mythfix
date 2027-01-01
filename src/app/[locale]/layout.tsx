@@ -8,14 +8,16 @@ import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 
+// "vietnamese" is needed for Yoruba: it holds ẹ, ọ (U+1EB9, U+1ECD) and the
+// combining tone marks (U+0300, U+0301). latin-ext holds Hausa ɓ ɗ ƙ ƴ and ṣ.
 const inter = Inter({
-  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
+  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext", "vietnamese"],
   variable: "--font-inter",
   display: "swap",
 });
 
 const sourceSerif = Source_Serif_4({
-  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
+  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext", "vietnamese"],
   variable: "--font-source-serif",
   display: "swap",
 });

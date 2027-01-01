@@ -31,7 +31,8 @@
 
 @theme inline {
   --font-sans: var(--font-inter), "Inter", "Noto Sans", system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-source-serif), "Source Serif 4", Georgia, serif;
+  /* Inter after Source Serif fills letters the serif lacks (Hausa ɓ ɗ ƙ ƴ). */
+  --font-serif: var(--font-source-serif), "Source Serif 4", var(--font-inter), Georgia, serif;
 }
 
 html {
