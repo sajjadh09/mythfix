@@ -76,7 +76,13 @@ function isSafeHttpUrl(url: string) {
   return /^https:\/\//.test(url);
 }
 
-export function RumourChecker({ savedExamples }: { savedExamples?: SavedExamplesProp | null }) {
+export function RumourChecker({
+  savedExamples,
+  savedDateLabel,
+}: {
+  savedExamples?: SavedExamplesProp | null;
+  savedDateLabel?: string;
+}) {
   const t = useTranslations("checker");
   const locale = useLocale();
   const [claim, setClaim] = useState("");
@@ -207,17 +213,24 @@ export function RumourChecker({ savedExamples }: { savedExamples?: SavedExamples
             {error}
           </p>
         )}
-        {result && <ResultView result={result} claim={checkedClaim} />}
+        {result && <ResultView result={result} claim={checkedClaim} savedDateLabel={savedDateLabel} />}
       </div>
     </div>
   );
 }
 
-function ResultView({ result, claim }: { result: CheckResult; claim: string }) {
+function ResultView({
+  result,
+  claim,
+  savedDateLabel,
+}: {
+  result: CheckResult;
+  claim: string;
+  savedDateLabel?: string;
+}) {
   const t = useTranslations("checker");
   const ts = useTranslations("share");
   const tm = useTranslations("mythCards");
-  const locale = useLocale();
   const shareLabels: ShareButtonLabels = {
     button: ts("button"),
     preparing: ts("preparing"),
@@ -240,16 +253,8 @@ function ResultView({ result, claim }: { result: CheckResult; claim: string }) {
   // or when the AI could not give a full answer.
   const canShare =
     result.mode === "full" && hasText(result.explanation) && !result.emergency && !result.selfHarm;
-  let savedDate = "";
-  if (result.saved?.date) {
-    try {
-      savedDate = new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" }).format(
-        new Date(`${result.saved.date}T00:00:00Z`)
-      );
-    } catch {
-      savedDate = result.saved.date;
-    }
-  }
+  // Same saved date as the page's examples: use the server-formatted label.
+  const savedDate = result.saved?.date ? savedDateLabel || result.saved.date : "";
   const sources = result.sources.filter((s) => isSafeHttpUrl(s.url));
   const factChecks = result.factChecks.filter((f) => isSafeHttpUrl(f.url)).slice(0, 3);
 
