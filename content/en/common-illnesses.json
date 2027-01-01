@@ -76,14 +76,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get medical care right away if you or someone you care for has any of these signs:",
+        "intro": "See a health worker soon if:",
         "signs": [
+          "A high fever that lasts more than a few days or comes back after improving",
+          "Flu symptoms in a pregnant woman, a baby, an older adult, or someone with asthma, heart disease, or diabetes"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
           "Trouble breathing, fast breathing, or shortness of breath",
           "Pain or pressure in the chest",
           "Dizziness, confusion, or trouble waking up",
-          "A high fever that lasts more than a few days or comes back after improving",
-          "Signs of severe dehydration, such as very little urine or being unable to keep fluids down",
-          "Flu symptoms in a pregnant woman, a baby, an older adult, or someone with asthma, heart disease, or diabetes"
+          "Signs of severe dehydration, such as very little urine or being unable to keep fluids down"
         ]
       },
       "sources": [
@@ -165,14 +168,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital urgently if you have a fever in a malaria area and notice any of these danger signs:",
+        "intro": "If you have a fever in a malaria area, go to a clinic for a test within 24 hours. Go even faster for:",
         "signs": [
+          "Any fever in a child under 5 years old or in a pregnant woman"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
           "Extreme tiredness, confusion, or trouble staying awake",
           "Repeated vomiting or being unable to drink liquids",
           "Fast or difficult breathing",
           "Seizures (fits or convulsions)",
-          "Yellow eyes or skin, or very dark urine",
-          "Any fever in a child under 5 years old or in a pregnant woman"
+          "Yellow eyes or skin, or very dark urine"
         ],
         "urgentNote": "Severe malaria can get worse very quickly. Seeking care within 24 hours of a fever starting can be life-saving."
       },

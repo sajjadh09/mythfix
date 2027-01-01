@@ -70,8 +70,10 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a clinic or hospital immediately during pregnancy or after birth if there is:",
-        "signs": [
+        "intro": "Go to all your antenatal check-ups, starting as early in pregnancy as you can.",
+        "signs": [],
+        "urgentHeading": "Go to a clinic or hospital now, during pregnancy or after birth, if there is:",
+        "urgentSigns": [
           "Any vaginal bleeding or leaking fluid",
           "A severe headache that does not go away, blurred vision, or seeing spots",
           "Sudden swelling of the face or hands",
@@ -159,11 +161,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Take a baby or young child to a health worker right away if they:",
+        "intro": "Take a baby or young child to a health worker soon if they:",
         "signs": [
+          "Have a fever"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if the child:",
+        "urgentSigns": [
           "Are too sleepy or weak to wake up for feeds, or refuse to drink",
           "Vomit everything they eat or drink",
-          "Have a fever (especially any fever in a newborn under 3 months old)",
+          "Have any fever as a newborn under 3 months old",
           "Have fast or difficult breathing, or their chest pulls in when breathing",
           "Have very few wet diapers or signs of dehydration",
           "Have a seizure (fit)"

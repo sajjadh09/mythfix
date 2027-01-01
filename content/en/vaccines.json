@@ -64,12 +64,15 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Serious reactions to vaccines are very rare, but talk to a health worker or seek urgent care if after a vaccine someone has:",
+        "intro": "Serious reactions to vaccines are very rare. Talk to a health worker if:",
         "signs": [
-          "Trouble breathing, wheezing, or swelling of the face, lips, or throat",
           "A very high fever that does not settle after a couple of days",
-          "Extreme sleepiness, confusion, or a seizure",
           "Any worry or question before getting vaccinated — nurses and doctors are glad to explain what to expect"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if, after a vaccine, someone has:",
+        "urgentSigns": [
+          "Trouble breathing, wheezing, or swelling of the face, lips, or throat",
+          "Extreme sleepiness, confusion, or a seizure"
         ]
       },
       "sources": [
@@ -139,13 +142,16 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Seek medical care right away if someone with measles develops:",
+        "intro": "See a health worker soon if someone with measles has:",
         "signs": [
+          "Ear pain or fluid coming from the ear"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if someone with measles has:",
+        "urgentSigns": [
           "Fast breathing, trouble breathing, or worsening cough (possible pneumonia)",
           "Confusion, stiff neck, extreme sleepiness, or seizures",
           "Severe diarrhoea or inability to drink fluids",
-          "Eye pain, severe redness, or sudden vision changes",
-          "Ear pain or fluid coming from the ear"
+          "Eye pain, severe redness, or sudden vision changes"
         ]
       },
       "sources": [

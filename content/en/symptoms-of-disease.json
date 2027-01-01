@@ -64,14 +64,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Get urgent medical care right away if a fever comes with any of these signs:",
+        "intro": "See a health worker soon if:",
         "signs": [
+          "A fever lasting more than 3 days without a clear, mild cause"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if a fever comes with:",
+        "urgentSigns": [
           "Any fever in a newborn baby under 3 months old",
           "Fast breathing, difficulty breathing, or lower chest pulling in",
           "Confusion, slurred speech, severe headache, stiff neck, or trouble waking up",
           "Pale, mottled, or blotchy skin, or a rash that does not fade when pressed",
-          "Seizures (fits), repeated vomiting, or inability to drink fluids",
-          "A fever lasting more than 3 days without a clear, mild cause"
+          "Seizures (fits), repeated vomiting, or inability to drink fluids"
         ],
         "urgentNote": "Trust your instincts — if someone looks seriously unwell, do not wait to seek care."
       },
@@ -154,14 +157,17 @@
         }
       ],
       "whenToSeeDoctor": {
-        "intro": "Go to a health facility immediately if there are signs of dehydration or severe infection:",
+        "intro": "See a health worker soon if:",
         "signs": [
+          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+        ],
+        "urgentHeading": "Go to a clinic or hospital now if you see:",
+        "urgentSigns": [
           "Very dry mouth, sunken eyes, crying with no tears, or extreme thirst",
           "Little or no urine for several hours, or very dark yellow urine",
           "Unusual sleepiness, irritability, dizziness, or confusion",
           "Blood in the stool or a high fever alongside diarrhoea",
-          "Constant vomiting that makes it impossible to keep ORS down",
-          "Diarrhoea lasting more than a few days (or more than 1 day in a very young baby)"
+          "Constant vomiting that makes it impossible to keep ORS down"
         ]
       },
       "sources": [
