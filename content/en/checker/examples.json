@@ -1,0 +1,142 @@
+{
+  "savedAt": "2027-01-01",
+  "note": "Real answers returned by the live Rumour Checker (https://mythfix.vercel.app/api/check) on 2027-01-01 for the 3 example claims. AI text is unedited. Only the response 'meta' field (cache and model info) was removed.",
+  "examples": [
+    {
+      "claim": "Neem leaves cure malaria",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Dangerous",
+        "explanation": "Neem leaves or extracts are not a proven cure for malaria. Malaria is a serious illness caused by parasites. Relying on herbal remedies instead of proven medical treatment can allow the illness to become severe and life-threatening.",
+        "whyPeopleBelieve": "Many traditional remedies have been passed down through generations to treat fevers, and neem is locally available and commonly used for various health conditions.",
+        "whatToDo": [
+          "Go to a health clinic or hospital if you have a fever.",
+          "Ask a health worker for a malaria test.",
+          "Take the proper medicines prescribed by a health worker if you have malaria."
+        ],
+        "whenToSeeDoctor": "See a doctor right away if you have a fever, chills, headache, or feel very weak.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "en",
+          "name": "English"
+        },
+        "outputLanguage": "en",
+        "cards": [
+          {
+            "id": "malaria-fever",
+            "myth": "Neem leaves (Dogonyaro) or their seed oil cure malaria, typhoid and many other diseases.",
+            "href": "/en#card-malaria-fever"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Sleeping under a treated mosquito net helps prevent malaria",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "true",
+        "risk": "Safe",
+        "explanation": "Sleeping under an insecticide-treated net is one of the best ways to stop mosquitoes from biting you at night and spreading malaria.",
+        "whyPeopleBelieve": "This is a proven fact supported by major health organizations like the World Health Organization.",
+        "whatToDo": [
+          "Get an insecticide-treated mosquito net",
+          "Hang the net properly over your bed every night",
+          "Check the net for holes regularly and repair them"
+        ],
+        "whenToSeeDoctor": "See a doctor right away if you get a fever, chills, or headache, so you can be tested for malaria.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "en",
+          "name": "English"
+        },
+        "outputLanguage": "en",
+        "cards": [
+          {
+            "id": "mosquito-nets",
+            "myth": "Scent leaf repels mosquitoes and relieves fever, coughs and many other problems.",
+            "href": "/en#card-mosquito-nets"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Drinking hot lemon water kills cancer cells",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "There is no proof that hot lemon water kills cancer cells or cures cancer. Cancer is a serious illness that needs proper medical treatment from doctors, such as surgery, medicine, or radiation. Drinking lemon water cannot cure it.",
+        "whyPeopleBelieve": "People often share this idea online because lemons are healthy and contain vitamins, which leads some to believe they have magical healing powers against serious diseases like cancer.",
+        "whatToDo": [
+          "Talk to a qualified doctor if you have health worries",
+          "Get regular health check-ups",
+          "Follow proven medical advice for any serious illness"
+        ],
+        "whenToSeeDoctor": "",
+        "factChecks": [
+          {
+            "claim": "Hot lemon water kills cancer cells",
+            "publisher": "AFP Fact Check",
+            "rating": "False",
+            "url": "https://factcheck.afp.com/doc.afp.com.9JA8ZM"
+          },
+          {
+            "claim": "Chief Executive Professor Chen Horin from the Beijing Military Hospital found that drinking hot lemon water kills cancer cells.",
+            "publisher": "BOOM Fact Check",
+            "rating": "False",
+            "url": "https://www.boomlive.in/world/fake-news-cancer-cure-drinking-hot-lemon-water-destroys-cell-14282"
+          }
+        ],
+        "sources": [
+          {
+            "label": "WHO: Cancer fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "en",
+          "name": "English"
+        },
+        "outputLanguage": "en",
+        "cards": [
+          {
+            "id": "lemon-water-cancer",
+            "myth": "Drinking hot lemon water without sugar prevents cancer, kills cancer cells and helps you live longer.",
+            "href": "/en/category/nutrition#card-lemon-water-cancer"
+          }
+        ],
+        "factCheckStatus": "ok"
+      }
+    }
+  ]
+}

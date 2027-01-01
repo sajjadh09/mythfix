@@ -1,0 +1,148 @@
+{
+  "savedAt": "2027-01-01",
+  "note": "Real answers returned by the live Rumour Checker (https://mythfix.vercel.app/api/check) on 2027-01-01 for the 3 example claims. AI text is unedited. Only the response 'meta' field (cache and model info) was removed.",
+  "examples": [
+    {
+      "claim": "Nim barglari bezgakni davolaydi",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Nim barglari bezgakni davolamaydi. Bezgak – bu jiddiy kasallik bo'lib, uni tasdiqlash uchun tibbiy tekshiruv zarur va u faqat maxsus dori-darmonlar yordamida davolanadi.",
+        "whyPeopleBelieve": "Nim barglari qadimdan turli xil kasalliklarni davolashda xalq tabobatida ishlatilib kelingani uchun odamlar ularni har qanday kasallikka, jumladan bezgakka ham davo deb o'ylashadi.",
+        "whatToDo": [
+          "Bezgak alomatlari sezilsa, shifokorga boring.",
+          "Kasallikni aniqlash uchun test topshiring.",
+          "Faqat shifokor buyurgan dorilarni qabul qiling."
+        ],
+        "whenToSeeDoctor": "Agar isitma chiqsa, titroq tutsa yoki bezak alomatlari sezsangiz, darhol shifokorga murojaat qiling.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "uz",
+          "name": "Uzbek"
+        },
+        "outputLanguage": "uz",
+        "cards": [
+          {
+            "id": "malaria-fever",
+            "myth": "Neem (Dogonyaro) barglari yoki urugʻ moyi bezgak, ich terlama va boshqa koʻp kasalliklarni davolaydi.",
+            "href": "/uz#card-malaria-fever"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Dori shimdirilgan chivin toʻri ostida uxlash bezgakning oldini olishga yordam beradi",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "true",
+        "risk": "Safe",
+        "explanation": "Chivin to'rlaridan foydalanish bezgakni keltirib chiqaradigan chivin chaqishining oldini olish uchun eng yaxshi usullardan biridir. Jahon sog'liqni saqlash tashkiloti ma'lumotlariga ko'ra, dori shimdirilgan chivin to'rlari odamlarni bezgak kasalligidan juda samarali himoya qiladi.",
+        "whyPeopleBelieve": "Chunki bu usul butun dunyoda bezgak tarqalishini kamaytirishda o'zining yuqori samaradorligini amalda ko'rsatgan.",
+        "whatToDo": [
+          "Har kuni kechqurun dori shimdirilgan chivin to'ri ostida uxlang",
+          "To'rda teshiklar yo'qligiga ishonch hosil qiling",
+          "Uy ichiga chivinlarga qarshi vositalar seping"
+        ],
+        "whenToSeeDoctor": "Agar isitma, et uvushishi yoki bezgak alomatlari sezsangiz, darhol shifokorga boring.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "uz",
+          "name": "Uzbek"
+        },
+        "outputLanguage": "uz",
+        "cards": [
+          {
+            "id": "mosquito-nets",
+            "myth": "Xushboʻy rayhon bargi chivinlarni haydaydi va isitma, yoʻtal hamda boshqa koʻp muammolarni yengillashtiradi.",
+            "href": "/uz#card-mosquito-nets"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Issiq limonli suv saraton hujayralarini oʻldiradi",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Issiq limonli suv saraton hujayralarini oʻldirishi yoki saratonni davolashi haqida hech qanday ilmiy dalil yoʻq. Saraton jiddiy kasallik boʻlib, uni faqat shifokorlar tomonidan tasdiqlangan tibbiy usullar bilan davolash mumkin.",
+        "whyPeopleBelieve": "Odamlar limonning tarkibida foydali moddalar va vitaminlar koʻpligini bilishadi va bu ularning har qanday kasallikni, jumladan saratonni davolay olishiga ishonishlariga sabab boʻladi.",
+        "whatToDo": [
+          "Sogʻligingiz haqida shifokor bilan maslahatlashing",
+          "Saratonni davolash uchun faqat tibbiy muassasalarga murojaat qiling",
+          "Sogʻlom turmush tarziga amal qiling"
+        ],
+        "whenToSeeDoctor": "Agar tanangizda biron bir yangi yoki gʻayrioddiy oʻzgarishlarni sezsangiz, darhol shifokorga koʻrining.",
+        "factChecks": [
+          {
+            "claim": "Hot lemon water kills cancer cells",
+            "publisher": "AFP Fact Check",
+            "rating": "False",
+            "url": "https://factcheck.afp.com/doc.afp.com.9JA8ZM"
+          },
+          {
+            "claim": "Drinking hot lemon water or three spoons of organic coconut oil daily in addition to not taking sugar can cure cancer.",
+            "publisher": "FACTLY",
+            "rating": "FALSE",
+            "url": "https://factly.in/no-scientific-basis-for-claims-of-curing-cancer-with-a-sugar-free-diet-drinking-hot-lemon-water-and-organic-coconut-oil/"
+          },
+          {
+            "claim": "Chief Executive Professor Chen Horin from the Beijing Military Hospital found that drinking hot lemon water kills cancer cells.",
+            "publisher": "BOOM Fact Check",
+            "rating": "False",
+            "url": "https://www.boomlive.in/world/fake-news-cancer-cure-drinking-hot-lemon-water-destroys-cell-14282"
+          }
+        ],
+        "sources": [
+          {
+            "label": "JSST: saraton haqida maʼlumotnoma",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "uz",
+          "name": "Uzbek"
+        },
+        "outputLanguage": "uz",
+        "cards": [
+          {
+            "id": "lemon-water-cancer",
+            "myth": "Shakarsiz issiq limonli suv ichish saratonning oldini oladi, saraton hujayralarini oʻldiradi va umrni uzaytiradi.",
+            "href": "/uz/category/nutrition#card-lemon-water-cancer"
+          }
+        ],
+        "factCheckStatus": "ok"
+      }
+    }
+  ]
+}

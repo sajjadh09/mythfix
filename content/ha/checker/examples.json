@@ -1,0 +1,139 @@
+{
+  "savedAt": "2027-01-01",
+  "note": "Real answers returned by the live Rumour Checker (https://mythfix.vercel.app/api/check) on 2027-01-01 for the 3 example claims. AI text is unedited. Only the response 'meta' field (cache and model info) was removed.",
+  "examples": [
+    {
+      "claim": "Ganyen Dogonyaro yana warkar da zazzaɓin cizon sauro",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Ba a da wani tabbataccen shaida ko hujjar kimiyya da ta nuna cewa ganyen Dogonyaro na warkar da zazzaɓin cizon sauro. Ana buƙatar gwaji domin tabbatar da zazzaɓin cizon sauro sannan a sha ingantattun magunguna da likita ya ba da.",
+        "whyPeopleBelieve": "Mutane da yawa na amfani da maganin gargajiya saboda sun gaje shi daga iyaye kuma yana da sauƙin samu.",
+        "whatToDo": [
+          "Je wurin asibiti domin yin gwajin zazzaɓin cizon sauro.",
+          "Sha ingantattun magunguna da likita ya rubuta maku.",
+          "Yi amfani da gidan sauro da maganin sauro ko feshin kashe sauro."
+        ],
+        "whenToSeeDoctor": "Idan kana da zazzaɓi ko jikinka na zafi, ka je asibiti don a duba ka kafin yanayin ya tsananta.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ha",
+          "name": "Hausa"
+        },
+        "outputLanguage": "ha",
+        "cards": [
+          {
+            "id": "malaria-fever",
+            "myth": "Ganyen Dogonyaro ko man ƙwayarsa yana warkar da zazzaɓin cizon sauro, taifot da sauran cututtuka da yawa.",
+            "href": "/ha#card-malaria-fever"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Kwana a cikin gidan sauro mai magani yana taimakawa wajen hana zazzaɓin cizon sauro",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "true",
+        "risk": "Safe",
+        "explanation": "Wannan gaskiya ne. Hukumar Lafiya ta Duniya (WHO) ta tabbatar da cewa kwana a cikin gidan sauro mai magani yana daya daga cikin manyan hanyoyi masu inganci wajen kare mutane daga cizon sauro da ke yada zazzabin cizon sauro.",
+        "whyPeopleBelieve": "Hukumomin lafiya da asibitoci suna yawan wayar da kan mutane da rarraba gidajen sauro domin kariya daga cutar zazzabin cizon sauro.",
+        "whatToDo": [
+          "Koyaushe a kwana a karkashin gidan sauro mai magani.",
+          "A tabbatar cewa gidan sauron ba shi da huda ko yagewa.",
+          "Idan ana zargin zazzabi, a je asibiti domin yin gwaji kafin shan magani."
+        ],
+        "whenToSeeDoctor": "A ziyarci likita nan da nan idan ana jin zazzabi, ciwon jiki, ko sanyi don a yi gwajin zazzabin cizon sauro a kuma sami maganin da ya dace.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ha",
+          "name": "Hausa"
+        },
+        "outputLanguage": "ha",
+        "cards": [
+          {
+            "id": "mosquito-nets",
+            "myth": "Ganyen doddoya yana korar sauro kuma yana rage zazzaɓi, tari da sauran matsaloli da yawa.",
+            "href": "/ha#card-mosquito-nets"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Ruwan lemun tsami yana warkar da kwalara",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Dangerous",
+        "explanation": "Babu wata shaida da ke nuna cewa ruwan lemun tsami yana warkar da kwalara. Kwalara cuta ce mai tsanani da ke sa mutum fama da gudawa sosai, kuma tana buƙatar magani na gaske kamar shan ruwa na musamman da likitoci suka amince da shi domin mayar da ruwan da jiki ya rasa, ko kuma maganin rigakafi a asibiti.",
+        "whyPeopleBelieve": "Mutane kan yi imani da haka ne domin lemun tsami yana da bitamin da kuma dandano mai tsami, don haka wasu ke tunanin zai iya kashe ƙwayoyin cuta a ciki.",
+        "whatToDo": [
+          "Sha ruwa mai tsafta wanda aka tafasa ko aka tsarkake.",
+          "Nemi taimakon likita a asibiti nan da nan idan an ga alamun kwalara.",
+          "A tabbatar an wanke hannaye da sabulu da ruwa mai tsafta kafin cin abinci ko bayan an fito daga bayan gida."
+        ],
+        "whenToSeeDoctor": "Je asibiti ko wurin kula da lafiya da zaran an fara jin alamun gudawa mai tsanani ko amai don samun taimako kafin jiki ya ƙafe da ruwa.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Cholera fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+          },
+          {
+            "label": "WHO: Drinking-water fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+          },
+          {
+            "label": "WHO: Littafin \"Mabuɗai Biyar na Abinci Mai Tsafta\" (PDF, Turanci)",
+            "organization": "World Health Organization",
+            "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ha",
+          "name": "Hausa"
+        },
+        "outputLanguage": "ha",
+        "cards": [
+          {
+            "id": "safe-water",
+            "myth": "\"Ruwan alkaline\" da aka yi da lemun tsami yana kashe ciwon daji, yana kashe ƙwayoyin cuta, kuma yana warkar da cututtuka da dama daga warin baki zuwa kwalara.",
+            "href": "/ha/category/nutrition#card-safe-water"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    }
+  ]
+}

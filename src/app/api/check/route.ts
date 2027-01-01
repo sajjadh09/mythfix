@@ -12,6 +12,7 @@ import { geminiJson, GeminiError } from "@/lib/checker/gemini";
 import { searchFactChecks, type FactCheckItem } from "@/lib/checker/factcheck";
 import { rateLimited } from "@/lib/checker/rateLimit";
 import { cacheGet, cacheKey, cacheSet } from "@/lib/checker/cache";
+import { findSavedExample } from "@/lib/checker/examples";
 
 // Never stored on disk or logged. Finished answers (not the typed text) may be
 // kept in server memory for up to 24 hours, see src/lib/checker/cache.ts.
@@ -142,6 +143,16 @@ export async function POST(req: Request) {
   }
 
   const startedAt = Date.now();
+
+  // The 3 example claims have saved answers from the live checker (no AI call).
+  const saved = findSavedExample(claim, pageLocale);
+  if (saved) {
+    return NextResponse.json(
+      { ...saved.result, saved: { date: saved.savedAt }, meta: { cache: "saved", geminiCalls: 0 } },
+      { headers: { "x-mythfix-cache": "saved" } }
+    );
+  }
+
   const key = cacheKey(claim, pageLocale);
   const cached = cacheGet<Record<string, unknown>>(key);
   if (cached) {

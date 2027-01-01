@@ -1,0 +1,142 @@
+{
+  "savedAt": "2027-01-01",
+  "note": "Real answers returned by the live Rumour Checker (https://mythfix.vercel.app/api/check) on 2027-01-01 for the 3 example claims. AI text is unedited. Only the response 'meta' field (cache and model info) was removed.",
+  "examples": [
+    {
+      "claim": "Листья нима лечат малярию",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Листья нима не являются доказанным лекарством от малярии. Малярия — это серьезное заболевание, которое требует подтверждения с помощью теста и лечения специальными медицинскими препаратами, назначенными врачом.",
+        "whyPeopleBelieve": "Многие верят в целебные свойства растений и народных средств, которые передаются из поколения в поколение.",
+        "whatToDo": [
+          "Обратитесь к врачу для проведения теста на малярию при появлении лихорадки",
+          "Используйте только проверенные медицинские препараты для лечения малярии",
+          "Пользуйтесь противомоскитными сетками для защиты от укусов комаров"
+        ],
+        "whenToSeeDoctor": "Обратитесь к врачу немедленно, если у вас поднялась высокая температура, появилась сильная головная боль, озноб или рвота.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ru",
+          "name": "Russian"
+        },
+        "outputLanguage": "ru",
+        "cards": [
+          {
+            "id": "malaria-fever",
+            "myth": "Листья нима (Dogonyaro) или масло из его семян лечат малярию, брюшной тиф и многие другие болезни.",
+            "href": "/ru#card-malaria-fever"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Сон под обработанной москитной сеткой помогает защититься от малярии",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "true",
+        "risk": "Safe",
+        "explanation": "Сон под обработанной москитной сеткой — это один из лучших способов защититься от укусов комаров, которые переносят малярию. Всемирная организация здравоохранения рекомендует использовать такие сетки для предотвращения болезни.",
+        "whyPeopleBelieve": "Люди знают, что малярию переносят комары, а сетки создают физический барьер и отпугивают или убивают насекомых.",
+        "whatToDo": [
+          "Используйте обработанную москитную сетку каждую ночь.",
+          "Убедитесь, что на сетке нет дыр.",
+          "Заправляйте края сетки под матрас."
+        ],
+        "whenToSeeDoctor": "Обратитесь к врачу, если у вас поднялась температура, появился озноб или другие симптомы, похожие на малярию.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ru",
+          "name": "Russian"
+        },
+        "outputLanguage": "ru",
+        "cards": [
+          {
+            "id": "mosquito-nets",
+            "myth": "Листья душистого базилика отпугивают комаров и облегчают лихорадку, кашель и многие другие проблемы.",
+            "href": "/ru#card-mosquito-nets"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Горячая вода с лимоном убивает раковые клетки",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Dangerous",
+        "explanation": "Горячая вода с лимоном не убивает раковые клетки. Научных доказательств этому нет. Рак — это серьезное заболевание, которое требует квалифицированного медицинского лечения, такого как операция, лучевая терапия или лекарства, назначенные врачом.",
+        "whyPeopleBelieve": "Люди часто верят в такие мифы, потому что лимон полезен для здоровья и содержит витамины, из-за чего кажется, что простые продукты могут вылечить тяжелые болезни.",
+        "whatToDo": [
+          "Обратитесь к врачу для проверки здоровья",
+          "Следуйте плану лечения, назначенному онкологом",
+          "Задавайте врачам вопросы о безопасных методах поддержки сил"
+        ],
+        "whenToSeeDoctor": "Обратитесь к врачу при любых тревожных симптомах, боли или изменениях в самочувствии.",
+        "factChecks": [
+          {
+            "claim": "Hot lemon water kills cancer cells",
+            "publisher": "AFP Fact Check",
+            "rating": "False",
+            "url": "https://factcheck.afp.com/doc.afp.com.9JA8ZM"
+          },
+          {
+            "claim": "Chief Executive Professor Chen Horin from the Beijing Military Hospital found that drinking hot lemon water kills cancer cells.",
+            "publisher": "BOOM Fact Check",
+            "rating": "False",
+            "url": "https://www.boomlive.in/world/fake-news-cancer-cure-drinking-hot-lemon-water-destroys-cell-14282"
+          }
+        ],
+        "sources": [
+          {
+            "label": "ВОЗ: бюллетень о раке",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/cancer"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "ru",
+          "name": "Russian"
+        },
+        "outputLanguage": "ru",
+        "cards": [
+          {
+            "id": "lemon-water-cancer",
+            "myth": "Горячая лимонная вода без сахара предотвращает рак, убивает раковые клетки и продлевает жизнь.",
+            "href": "/ru/category/nutrition#card-lemon-water-cancer"
+          }
+        ],
+        "factCheckStatus": "ok"
+      }
+    }
+  ]
+}

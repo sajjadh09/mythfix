@@ -1,0 +1,133 @@
+{
+  "savedAt": "2027-01-01",
+  "note": "Real answers returned by the live Rumour Checker (https://mythfix.vercel.app/api/check) on 2027-01-01 for the 3 example claims. AI text is unedited. Only the response 'meta' field (cache and model info) was removed.",
+  "examples": [
+    {
+      "claim": "Ewé Dogonyaro máa ń wo ibà ẹ̀fọn sàn",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Kò sí ẹ̀rí kankan pé ewé Dogonyaro (neem) lè wo ibà ẹ̀fọn sàn. Àìsàn ibà ẹ̀fọn nílò ìtọ́jú tó péye láti ọ̀dọ̀ olùtọ́jú aláìsàn pẹ̀lú oògùn tó tọ́.",
+        "whyPeopleBelieve": "Àwọn ènìyàn máa ń lo àwọn ewé ìbílẹ̀ fún ìtọ́jú láti ìṣẹ̀báyé, wọ́n sì gbàgbọ́ pé ohun tí a rí ní àyíká wa lè wo àìsàn sàn.",
+        "whatToDo": [
+          "Lọ sí ilé ìwòsàn fún àyẹ̀wò ibà ẹ̀fọn.",
+          "Lo àwọn oògùn tí dókítà fún ọ."
+        ],
+        "whenToSeeDoctor": "Lọ rí dókítà ní kíákíá bí o bá ní ibà tàbí ara rẹ̀ kò bá yá ọ.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "yo",
+          "name": "Yoruba"
+        },
+        "outputLanguage": "yo",
+        "cards": [
+          {
+            "id": "malaria-fever",
+            "myth": "Ewé Dogonyaro tàbí òróró èso rẹ̀ máa ń wo ibà ẹ̀fọn, ibà jẹ̀funjẹ̀fun (typhoid) àti ọ̀pọ̀ àìsàn mìíràn sàn.",
+            "href": "/yo#card-malaria-fever"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Sísùn lábẹ́ àwọ̀n ẹ̀fọn tí a fi oògùn sí máa ń ṣèrànwọ́ láti dènà ibà",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "true",
+        "risk": "Safe",
+        "explanation": "Wíwà lábẹ́ àwọ̀n ẹ̀fọn tí a fi oògùn sí jẹ́ ọ̀nà pàtàkì láti dènà ibà. Àwọn àwọ̀n wọ̀nyí ń pa ẹ̀fọn tí ó ń gbé àrùn ibà wá, wọ́n sì ń dáàbò bo ọ́ lọ́wọ́ jíjẹ.",
+        "whyPeopleBelieve": "Àwọn ilé-iṣẹ́ ìlera àgbáyé bí WHO àti NHS ti fihàn nípa ìwádìí pé àwọn àwọ̀n ẹ̀fọn yìí wúlò gidigidi.",
+        "whatToDo": [
+          "Sun lábẹ́ àwọ̀n ẹ̀fọn tí a fi oògùn sí ní gbogbo alẹ́.",
+          "Rí i pé àwọ̀n náà kò ní ihò kankan.",
+          "Jẹ́ kí àwọ̀n náà bo ibùsùn rẹ mọ́lẹ̀ dáadaa."
+        ],
+        "whenToSeeDoctor": "Bá a bá ní ìbà tàbí àmì àrùn mìíràn, lọ sí ilé-ìwòsàn fún àyẹ̀wò kí olùtọ́jú ìlera lè fún ọ ní ìrànlọ́wọ́.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Malaria fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "yo",
+          "name": "Yoruba"
+        },
+        "outputLanguage": "yo",
+        "cards": [
+          {
+            "id": "mosquito-nets",
+            "myth": "Ewé efinrin máa ń lé ẹ̀fọn lọ, ó sì máa ń dín ibà, ikọ́ àti ọ̀pọ̀ ìṣòro mìíràn kù.",
+            "href": "/yo#card-mosquito-nets"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    },
+    {
+      "claim": "Ewé efinrin máa ń wo ìgbẹ́ gbuuru sàn",
+      "result": {
+        "ok": true,
+        "mode": "full",
+        "aiStatus": "ok",
+        "verdict": "false",
+        "risk": "Careful",
+        "explanation": "Kò sí ẹ̀rí kankan pé ewé efinrin máa ń wo ìgbẹ́ gbuuru sàn. Nígbà tíẹnì kan bá ní ìgbẹ́ gbuuru, ohun pàtàkì ni pé kí wọ́n máa mu omi pẹ̀lú iyọ̀ àti sugà láti rọ́pò omi tí ara sọnù.",
+        "whyPeopleBelieve": "Àwọn ènìyàn máa ń lo ewé efinrin fún ọ̀pọ̀ nǹkan ìbílẹ̀, nítorí náà wọ́n ronú pé ó lè wo ìgbẹ́ gbuuru sàn.",
+        "whatToDo": [
+          "Mú omi tó mọ́ pẹ̀lú iyọ̀ àti sugà láti rọ́pò omi tó sọnù nínú ara.",
+          "Jẹ́ kí alarùn sinmi dáadáa.",
+          "Lọ sí ilé ìwòsùn tí ipò náà bá le."
+        ],
+        "whenToSeeDoctor": "Lọ sí ilé ìwòsùn bí ìgbẹ́ gbuuru bá pẹ́ ju ọjọ́ méjì lọ, tí ara ba gbẹ gidigidi, tàbí tí ẹ̀jẹ̀ bá wà nínú ìgbẹ́ náà.",
+        "factChecks": [],
+        "sources": [
+          {
+            "label": "WHO: Diarrhoeal disease fact sheet",
+            "organization": "World Health Organization",
+            "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+          },
+          {
+            "label": "WHO: Ìwé \"Kọ́kọ́rọ́ Márùn-ún sí Oúnjẹ Aláìléwu\" (PDF, Gẹ̀ẹ́sì)",
+            "organization": "World Health Organization",
+            "url": "https://iris.who.int/bitstream/handle/10665/43546/9789241594639_eng.pdf"
+          }
+        ],
+        "emergency": false,
+        "selfHarm": false,
+        "language": {
+          "code": "yo",
+          "name": "Yoruba"
+        },
+        "outputLanguage": "yo",
+        "cards": [
+          {
+            "id": "ors-diarrhoea",
+            "myth": "Ewé efinrin máa ń wo ìgbẹ́ gbuuru, ìgbẹ́ ọ̀rìn (dysentery), inú rírun àti èébì sàn.",
+            "href": "/yo#card-ors-diarrhoea"
+          }
+        ],
+        "factCheckStatus": "none"
+      }
+    }
+  ]
+}
