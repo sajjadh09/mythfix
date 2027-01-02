@@ -16,6 +16,7 @@ The numbers are *agreement with TrueSeeker labels*, not accuracy: TrueSeeker's v
 | unverified → unverified | 5/5 | – (none left) |
 | Verdicts: true / misleading / false / unverified | 1 / 3 / 1 / 45 | 8 / 1 / 2 / 39 |
 | **False-labelled claims called true** | **0 of 15** | **0 of 5** |
+| **Misleading-labelled claims called true** | **0 of 15** | **2 of 23** |
 | Answered by | flash-lite 49, fallback 0, no AI 1 | flash-lite 50, fallback 0, no AI 0 |
 | Gemini retries (503) | 3 | 2 |
 | Failed calls | 0 | 0 |

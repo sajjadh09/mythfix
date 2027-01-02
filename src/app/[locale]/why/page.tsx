@@ -13,6 +13,8 @@ const AFRICA_CHECK_CLAIMS = 182;
 const EVAL = {
   r1Agree: 9, r1Total: 50, r1Percent: 18, r1Unverified: 45, r1FalseTotal: 15, r1FalseToTrue: 0,
   r2Agree: 7, r2Total: 50, r2Percent: 14, r2Unverified: 39, r2FalseTotal: 5, r2FalseToTrue: 0,
+  // confusion_label_by_verdict.misleading.true in run2/results.json
+  r2MisleadingToTrue: 2,
 };
 
 const SOURCES = {
@@ -83,6 +85,8 @@ export default async function WhyPage({
         <p className={p}>{t("evalRun1", EVAL)}</p>
         <p className={p}>{t("evalChanged")}</p>
         <p className={p}>{t("evalRun2", EVAL)}</p>
+        <p className={`${p} font-semibold`}>{t("evalCaution")}</p>
+        <p className={p}>{t("evalMisleadingTrue", EVAL)}</p>
         <p className={p}>{t("evalLimits", EVAL)}</p>
         <SourceLink href={SOURCES.evalMethod} label={t("evalSource")} />
       </InfoSection>
