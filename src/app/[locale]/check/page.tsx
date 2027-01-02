@@ -36,15 +36,16 @@ export default async function CheckPage({
   }
 
   return (
-    <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12 space-y-8">
-      <header className="space-y-3">
-        <p className="text-[13px] sm:text-[14px] font-semibold tracking-wide uppercase text-[#0e6359]">
+    <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-5 sm:pt-10 pb-10 space-y-5 sm:space-y-6">
+      {/* Short intro so the box and the Check button fit on the first screen. */}
+      <header className="space-y-1.5 sm:space-y-2">
+        <p className="hidden sm:block text-[14px] font-semibold tracking-wide uppercase text-[#0e6359]">
           {t("eyebrow")}
         </p>
-        <h1 className="text-[32px] sm:text-[42px] font-bold leading-[1.1] text-[#152420]">
+        <h1 className="text-[28px] sm:text-[40px] font-bold leading-[1.15] text-[#152420]">
           {t("title")}
         </h1>
-        <p className="text-[18px] text-[#4a5954] leading-relaxed">{t("subtitle")}</p>
+        <p className="text-[16px] sm:text-[18px] text-[#4a5954] leading-relaxed max-w-[65ch]">{t("subtitle")}</p>
       </header>
       <RumourChecker savedExamples={saved} savedDateLabel={savedDateLabel} />
     </div>

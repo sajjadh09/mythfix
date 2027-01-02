@@ -23,6 +23,7 @@ import { CATEGORY_THEMES } from "@/lib/theme";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { BrainModelVisual } from "@/components/BrainModelVisual";
 import { GoDeeperSection } from "@/components/GoDeeperSection";
+import { ReadMore } from "@/components/ui/ReadMore";
 
 export const dynamicParams = true;
 
@@ -72,11 +73,12 @@ export default async function TopicPage({
 
   const { category, topic } = result;
   const t = await getTranslations("topic");
+  const tc = await getTranslations("common");
   const theme = CATEGORY_THEMES[category.colorTheme];
   const otherTopics = category.topics.filter((item) => item.slug !== topic.slug);
 
   return (
-    <article className="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-14 space-y-10">
+    <article className="max-w-3xl mx-auto px-4 sm:px-6 pt-6 sm:pt-10 pb-10 space-y-8">
       {/* Breadcrumb / Back Link */}
       <div>
         <Link
@@ -116,31 +118,6 @@ export default async function TopicPage({
 
         <SaveOfflineButton path={`/${locale}/category/${category.slug}/${topic.slug}`} title={topic.title} />
       </header>
-
-      {/* Simple Explanation */}
-      <section aria-labelledby="explanation-heading" className="space-y-4">
-        <h2
-          id="explanation-heading"
-          className="text-[26px] sm:text-[30px] font-bold text-[#152420]"
-        >
-          {t("explanationHeading")}
-        </h2>
-        <div className="space-y-4 text-[18px] text-[#22322d] leading-[1.75]">
-          {topic.simpleExplanation.map((paragraph, idx) => (
-            <p key={idx}>{paragraph}</p>
-          ))}
-        </div>
-      </section>
-
-      {/* Optional Interactive 3-Part Brain Model (for Eating and the Mind).
-          When the topic has a "Go deeper" section, the model is shown inside it instead. */}
-      {topic.brainModel && !topic.goDeeper && (
-        <BrainModelVisual
-          model={topic.brainModel}
-          everydayLabel={t("brainEveryday")}
-          bingeLabel={t("brainInBinge")}
-        />
-      )}
 
       {/* Key Tips — Every tip linked to a trusted source */}
       <section aria-labelledby="tips-heading" className="space-y-5">
@@ -186,61 +163,6 @@ export default async function TopicPage({
         </ul>
       </section>
 
-      {/* Myths vs Facts */}
-      <section aria-labelledby="myths-heading" className="space-y-5">
-        <div>
-          <h2
-            id="myths-heading"
-            className="text-[26px] sm:text-[30px] font-bold text-[#152420]"
-          >
-            {t("mythsHeading")}
-          </h2>
-          <p className="text-[16px] text-[#4a5954] mt-1">
-            {t("mythsSubtitle")}
-          </p>
-        </div>
-
-        <div className="space-y-4">
-          {topic.mythsVsFacts.map((item, idx) => (
-            <div
-              key={idx}
-              className="surface-card overflow-hidden grid md:grid-cols-2"
-            >
-              <div className="p-5 sm:p-6 bg-[#fbeee9]/75 border-b md:border-b-0 md:border-r border-[#f1d8d0] space-y-2">
-                <p className="inline-flex items-center gap-1.5 text-[14px] font-bold uppercase tracking-wide text-[#9e3927]">
-                  <XCircle className="w-4 h-4" aria-hidden="true" />
-                  {t("mythLabel")}
-                </p>
-                <p className="text-[17px] font-medium text-[#2c1e1b] leading-relaxed">
-                  &ldquo;{item.myth}&rdquo;
-                </p>
-              </div>
-
-              <div className="p-5 sm:p-6 bg-[#e9f5ee]/65 space-y-2.5">
-                <p className="inline-flex items-center gap-1.5 text-[14px] font-bold uppercase tracking-wide text-[#165f44]">
-                  <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
-                  {t("factLabel")}
-                </p>
-                <p className="text-[17px] text-[#182e25] leading-relaxed">
-                  {item.fact}
-                </p>
-                {item.sourceUrl && item.sourceLabel && (
-                  <a
-                    href={item.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#165f44] hover:underline pt-0.5"
-                  >
-                    <span>{item.sourceLabel}</span>
-                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                  </a>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* When to See a Doctor */}
       <section
         aria-labelledby="doctor-heading"
@@ -252,7 +174,7 @@ export default async function TopicPage({
           </span>
           <h2
             id="doctor-heading"
-            className="text-[25px] sm:text-[28px] font-bold text-[#152420]"
+            className="text-[25px] sm:text-[28px] font-bold leading-tight text-[#152420]"
           >
             {topic.whenToSeeDoctor.heading ?? t("doctorHeading")}
           </h2>
@@ -345,6 +267,96 @@ export default async function TopicPage({
           )}
       </section>
 
+      {/* Details behind "Read more": the full explanation, myths vs facts,
+          and the research section. Key points, the doctor box and Save for
+          offline stay visible above. */}
+      <ReadMore
+        title={`${t("explanationHeading")} · ${t("mythsHeading")}`}
+        more={tc("readMore")}
+        less={tc("showLess")}
+        className="surface-card px-5 sm:px-6 py-3"
+      >
+        <div className="space-y-10 pb-4">
+      {/* Simple Explanation */}
+      <section aria-labelledby="explanation-heading" className="space-y-4">
+        <h2
+          id="explanation-heading"
+          className="text-[26px] sm:text-[30px] font-bold text-[#152420]"
+        >
+          {t("explanationHeading")}
+        </h2>
+        <div className="space-y-4 text-[18px] text-[#22322d] leading-[1.75]">
+          {topic.simpleExplanation.map((paragraph, idx) => (
+            <p key={idx}>{paragraph}</p>
+          ))}
+        </div>
+      </section>
+
+      {/* Optional Interactive 3-Part Brain Model (for Eating and the Mind).
+          When the topic has a "Go deeper" section, the model is shown inside it instead. */}
+      {topic.brainModel && !topic.goDeeper && (
+        <BrainModelVisual
+          model={topic.brainModel}
+          everydayLabel={t("brainEveryday")}
+          bingeLabel={t("brainInBinge")}
+        />
+      )}
+
+      {/* Myths vs Facts */}
+      <section aria-labelledby="myths-heading" className="space-y-5">
+        <div>
+          <h2
+            id="myths-heading"
+            className="text-[26px] sm:text-[30px] font-bold text-[#152420]"
+          >
+            {t("mythsHeading")}
+          </h2>
+          <p className="text-[16px] text-[#4a5954] mt-1">
+            {t("mythsSubtitle")}
+          </p>
+        </div>
+
+        <div className="space-y-4">
+          {topic.mythsVsFacts.map((item, idx) => (
+            <div
+              key={idx}
+              className="surface-card overflow-hidden grid md:grid-cols-2"
+            >
+              <div className="p-5 sm:p-6 bg-[#fbeee9]/75 border-b md:border-b-0 md:border-r border-[#f1d8d0] space-y-2">
+                <p className="inline-flex items-center gap-1.5 text-[14px] font-bold uppercase tracking-wide text-[#9e3927]">
+                  <XCircle className="w-4 h-4" aria-hidden="true" />
+                  {t("mythLabel")}
+                </p>
+                <p className="text-[17px] font-medium text-[#2c1e1b] leading-relaxed">
+                  &ldquo;{item.myth}&rdquo;
+                </p>
+              </div>
+
+              <div className="p-5 sm:p-6 bg-[#e9f5ee]/65 space-y-2.5">
+                <p className="inline-flex items-center gap-1.5 text-[14px] font-bold uppercase tracking-wide text-[#165f44]">
+                  <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
+                  {t("factLabel")}
+                </p>
+                <p className="text-[17px] text-[#182e25] leading-relaxed">
+                  {item.fact}
+                </p>
+                {item.sourceUrl && item.sourceLabel && (
+                  <a
+                    href={item.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#165f44] hover:underline pt-0.5"
+                  >
+                    <span>{item.sourceLabel}</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Optional "Go deeper" research section, closed by default */}
       {topic.goDeeper && (
         <GoDeeperSection
@@ -360,6 +372,9 @@ export default async function TopicPage({
           )}
         </GoDeeperSection>
       )}
+
+        </div>
+      </ReadMore>
 
       {/* Sources */}
       <section aria-labelledby="sources-heading" className="space-y-4">

@@ -1,15 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
   AlertTriangle,
+  ChevronDown,
   ExternalLink,
   HeartHandshake,
   Loader2,
   Search,
   ShieldAlert,
 } from "lucide-react";
+import { splitFirstSentence } from "@/lib/text";
 import { ShareButton, type ShareButtonLabels } from "@/components/share/ShareButton";
 import { CheckerOfflineNotice, useOffline } from "@/components/offline/OfflineBits";
 
@@ -97,6 +99,18 @@ export function RumourChecker({
   const [lostConnection, setLostConnection] = useState(false);
   const examples = [t("example1"), t("example2"), t("example3")];
 
+  // After Check or an example, smooth-scroll to the loading card, then to the
+  // result or error (instant when the user asks for reduced motion).
+  const outRef = useRef<HTMLDivElement>(null);
+  const wantScroll = useRef(false);
+  useEffect(() => {
+    if (!wantScroll.current || !outRef.current) return;
+    if (!loading && !result && !error && !lostConnection) return;
+    if (!loading) wantScroll.current = false;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    outRef.current.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  }, [loading, result, error, lostConnection]);
+
   /** The saved live answer for an example claim, if we have one. */
   function savedFor(text: string): CheckResult | null {
     if (!savedExamples) return null;
@@ -107,6 +121,7 @@ export function RumourChecker({
 
   async function runCheck(text: string) {
     const trimmed = text.trim();
+    wantScroll.current = true;
     setResult(null);
     setError(null);
     if (trimmed.length > MAX) {
@@ -158,9 +173,9 @@ export function RumourChecker({
           e.preventDefault();
           runCheck(claim);
         }}
-        className="surface-card p-5 sm:p-7 space-y-4"
+        className="surface-card p-4 sm:p-7 space-y-3 sm:space-y-4"
       >
-        <label htmlFor="claim-input" className="block text-[18px] font-semibold text-[#152420]">
+        <label htmlFor="claim-input" className="block text-[17px] sm:text-[18px] font-semibold text-[#152420]">
           {t("label")}
         </label>
         <textarea
@@ -168,7 +183,7 @@ export function RumourChecker({
           value={claim}
           onChange={(e) => setClaim(e.target.value.slice(0, MAX))}
           maxLength={MAX}
-          rows={4}
+          rows={3}
           placeholder={t("placeholder")}
           className="w-full rounded-2xl border border-[#d9d2c4] bg-white px-4 py-3 text-[17px] text-[#152420] leading-relaxed focus:outline-none focus:ring-2 focus:ring-[#0e6359] focus:border-[#0e6359]"
         />
@@ -179,7 +194,7 @@ export function RumourChecker({
           <button
             type="submit"
             disabled={loading || offline}
-            className="inline-flex items-center justify-center gap-2 min-h-[52px] px-8 rounded-full bg-[#0e6359] text-white text-[17px] font-semibold hover:bg-[#0a4a42] disabled:opacity-60 transition-colors"
+            className="btn-action min-h-[52px] px-8 text-[17px]"
           >
             {loading ? (
               <Loader2 className="w-5 h-5 animate-spin" aria-hidden="true" />
@@ -199,10 +214,16 @@ export function RumourChecker({
                 type="button"
                 onClick={() => {
                   setClaim(ex);
-                  setCheckedClaim(ex);
-                  setError(null);
-                  // Show the saved answer straight away (no waiting for the AI).
-                  setResult(savedFor(ex));
+                  const saved = savedFor(ex);
+                  if (saved) {
+                    // Show the saved answer straight away (no waiting for the AI).
+                    setCheckedClaim(ex);
+                    setError(null);
+                    wantScroll.current = true;
+                    setResult(saved);
+                  } else {
+                    runCheck(ex);
+                  }
                 }}
                 className="text-left px-4 py-2 rounded-full border border-[#d9d2c4] bg-[#faf8f3] text-[15px] text-[#152420] hover:border-[#0e6359] hover:text-[#0e6359] transition-colors"
               >
@@ -217,7 +238,13 @@ export function RumourChecker({
         </p>
       </form>
 
-      <div aria-live="polite" className="space-y-4">
+      <div ref={outRef} aria-live="polite" aria-busy={loading} className="space-y-4 scroll-mt-20">
+        {loading && (
+          <div className="surface-card p-5 sm:p-6 flex items-center gap-3" role="status">
+            <Loader2 className="w-6 h-6 shrink-0 text-[#0e6359] animate-spin motion-reduce:animate-none" aria-hidden="true" />
+            <p className="text-[17px] font-semibold text-[#152420]">{t("checking")}</p>
+          </div>
+        )}
         {(offline || lostConnection) && <CheckerOfflineNotice />}
         {error && (
           <p className="rounded-2xl bg-[#fbf0dd] border border-[#ecd9b4] p-4 text-[16px] text-[#5c3a0a]">
@@ -242,6 +269,7 @@ function ResultView({
   const t = useTranslations("checker");
   const ts = useTranslations("share");
   const tm = useTranslations("mythCards");
+  const tc = useTranslations("common");
   const shareLabels: ShareButtonLabels = {
     button: ts("button"),
     preparing: ts("preparing"),
@@ -274,6 +302,7 @@ function ResultView({
   const savedDate = result.saved?.date ? savedDateLabel || result.saved.date : "";
   const sources = result.sources.filter((s) => isSafeHttpUrl(s.url));
   const factChecks = result.factChecks.filter((f) => isSafeHttpUrl(f.url)).slice(0, 3);
+  const explain = splitFirstSentence(result.explanation);
 
   return (
     <section aria-labelledby="result-heading" className="space-y-5">
@@ -313,28 +342,43 @@ function ResultView({
       )}
 
       <div className="surface-card p-5 sm:p-7 space-y-5">
-        <div className="flex flex-wrap items-center gap-3">
-          {result.mode === "full" && (
-            <span className={`px-4 py-1.5 rounded-full border text-[16px] font-bold ${VERDICT_STYLES[result.verdict]}`}>
-              {t("verdictLabel")}: {t(`verdict_${result.verdict}`)}
-            </span>
-          )}
-          {result.risk && (
-            <span className={`px-4 py-1.5 rounded-full border text-[16px] font-bold ${RISK_STYLES[result.risk]}`}>
-              {t("riskLabel")}: {t(`risk_${result.risk}`)}
-            </span>
-          )}
-          {result.saved && (
-            <span className="px-3 py-1 rounded-full bg-[#eef0f2] border border-[#d5dbe0] text-[14px] font-semibold text-[#3d4a52]">
-              {t("savedExample", { date: savedDate })}
-            </span>
-          )}
-          {result.language?.name && (
-            <span className="text-[14px] text-[#4a5954]">
-              {t("detectedLanguage", { language: result.language.name })}
-            </span>
-          )}
-        </div>
+        {/* Verdict and risk side by side, in words (not colour only). */}
+        {(result.mode === "full" || result.risk) && (
+          <div className="grid grid-cols-2 gap-3">
+            {result.mode === "full" && (
+              <div className={`rounded-2xl border p-3 sm:p-4 min-w-0 ${result.risk ? "" : "col-span-2"} ${VERDICT_STYLES[result.verdict]}`}>
+                <p className="text-[13px] font-semibold uppercase tracking-wide opacity-80">{t("verdictLabel")}</p>
+                <p className="text-[19px] sm:text-[22px] font-bold leading-tight break-words">{t(`verdict_${result.verdict}`)}</p>
+              </div>
+            )}
+            {result.risk && (
+              <div className={`rounded-2xl border p-3 sm:p-4 min-w-0 ${result.mode === "full" ? "" : "col-span-2"} ${RISK_STYLES[result.risk]}`}>
+                <p className="text-[13px] font-semibold uppercase tracking-wide opacity-80">{t("riskLabel")}</p>
+                <p className="text-[19px] sm:text-[22px] font-bold leading-tight break-words">{t(`risk_${result.risk}`)}</p>
+              </div>
+            )}
+          </div>
+        )}
+
+        {(result.saved || result.language?.name) && (
+          <div className="flex flex-wrap items-center gap-2">
+            {result.saved && (
+              <span className="px-3 py-1 rounded-full bg-[#eef0f2] border border-[#d5dbe0] text-[14px] font-semibold text-[#3d4a52]">
+                {t("savedExample", { date: savedDate })}
+              </span>
+            )}
+            {result.language?.name && (
+              <span className="text-[14px] text-[#4a5954]">
+                {t("detectedLanguage", { language: result.language.name })}
+              </span>
+            )}
+          </div>
+        )}
+
+        {/* Short answer: the first sentence of the explanation. */}
+        {hasText(explain.first) && (
+          <p className="text-[18px] sm:text-[19px] font-semibold leading-snug text-[#152420]">{explain.first}</p>
+        )}
 
         {result.mode === "full" && result.verdict === "true" && (
           <p className="rounded-2xl bg-[#fbf0dd] border border-[#ecd9b4] p-3 text-[16px] font-semibold text-[#5c3a0a] flex gap-2">
@@ -343,16 +387,6 @@ function ResultView({
           </p>
         )}
 
-        {hasText(result.explanation) && (
-          <Block heading={t("explanationHeading")}>
-            <p>{result.explanation}</p>
-          </Block>
-        )}
-        {hasText(result.whyPeopleBelieve) && (
-          <Block heading={t("whyHeading")}>
-            <p>{result.whyPeopleBelieve}</p>
-          </Block>
-        )}
         {result.whatToDo.length > 0 && (
           <Block heading={t("whatToDoHeading")}>
             <ul className="list-disc pl-5 space-y-1">
@@ -363,23 +397,25 @@ function ResultView({
           </Block>
         )}
         {hasText(result.whenToSeeDoctor) && (
-          <Block heading={t("doctorHeading")}>
-            <p>{result.whenToSeeDoctor}</p>
-          </Block>
+          <div className="rounded-2xl bg-[#fcf2ea] border border-[#eed4be] p-4 space-y-1">
+            <h3 className="flex items-center gap-2 text-[17px] font-semibold text-[#7a3314]">
+              <AlertTriangle className="w-5 h-5 shrink-0" aria-hidden="true" />
+              <span>{t("doctorHeading")}</span>
+            </h3>
+            <p className="text-[16px] text-[#3f2c21] leading-relaxed">{result.whenToSeeDoctor}</p>
+          </div>
         )}
 
-        {result.cards.length > 0 && (
-          <Block heading={t("cardsHeading")}>
-            <ul className="space-y-2">
-              {result.cards.map((c) => (
-                <li key={c.id} className="flex flex-wrap items-center gap-2">
-                  <span>{c.myth}</span>
-                  <a href={c.href} className="source-pill">
-                    <span>{t("openCard")}</span>
-                  </a>
-                </li>
+        {sources.length > 0 && (
+          <Block heading={t("sourcesHeading")}>
+            <div className="flex flex-wrap gap-2">
+              {sources.map((s) => (
+                <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="source-pill max-w-full">
+                  <span className="min-w-0 break-words">{s.label}</span>
+                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                </a>
               ))}
-            </ul>
+            </div>
           </Block>
         )}
 
@@ -397,51 +433,67 @@ function ResultView({
           />
         )}
 
-        {sources.length > 0 && (
-          <Block heading={t("sourcesHeading")}>
-            <div className="flex flex-wrap gap-2">
-              {sources.map((s) => (
-                <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="source-pill">
-                  <span>{s.label}</span>
-                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
-              ))}
-            </div>
-          </Block>
-        )}
-      </div>
-
-      <div className="surface-card p-5 sm:p-7 space-y-3">
-        <h3 className="text-[20px] font-semibold text-[#152420]">{t("factChecksHeading")}</h3>
-        {result.factCheckStatus === "unavailable" && (
-          <p className="text-[16px] text-[#4a5954]">{t("factChecksUnavailable")}</p>
-        )}
-        {result.factCheckStatus !== "unavailable" && factChecks.length === 0 && (
-          <p className="text-[16px] text-[#4a5954]">{t("noFactChecks")}</p>
-        )}
-        {factChecks.length > 0 && (
-          <ul className="space-y-3">
-            {factChecks.map((f) => (
-              <li key={f.url} className="rounded-2xl border border-[#ece6da] bg-[#faf8f3] p-4 space-y-1 text-[16px] text-[#152420]">
-                <p>
-                  <span className="font-semibold">{t("factCheckClaim")}:</span> {f.claim}
-                </p>
-                <p>
-                  <span className="font-semibold">{t("factCheckPublisher")}:</span> {f.publisher}
-                </p>
-                {f.rating && (
-                  <p>
-                    <span className="font-semibold">{t("factCheckRating")}:</span> {f.rating}
-                  </p>
-                )}
-                <a href={f.url} target="_blank" rel="noopener noreferrer" className="source-pill mt-1">
-                  <span>{t("factCheckLink")}</span>
-                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
+        {/* Longer details behind "Read more". */}
+        <details className="readmore group border-t border-[#f0ece3] pt-1">
+          <summary className="inline-flex items-center gap-1.5 min-h-[44px] cursor-pointer text-[15px] font-semibold text-[#0e6359] hover:underline underline-offset-2">
+            <span className="rm-more">{tc("readMore")}</span>
+            <span className="rm-less">{tc("showLess")}</span>
+            <ChevronDown className="w-4 h-4 shrink-0 transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" />
+          </summary>
+          <div className="pt-2 space-y-5">
+            {hasText(explain.rest) && (
+              <Block heading={t("explanationHeading")}>
+                <p>{result.explanation}</p>
+              </Block>
+            )}
+            {hasText(result.whyPeopleBelieve) && (
+              <Block heading={t("whyHeading")}>
+                <p>{result.whyPeopleBelieve}</p>
+              </Block>
+            )}
+            {result.cards.length > 0 && (
+              <Block heading={t("cardsHeading")}>
+                <ul className="space-y-2">
+                  {result.cards.map((c) => (
+                    <li key={c.id} className="flex flex-wrap items-center gap-2">
+                      <span>{c.myth}</span>
+                      <a href={c.href} className="source-pill">
+                        <span>{t("openCard")}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </Block>
+            )}
+            <Block heading={t("factChecksHeading")}>
+              {result.factCheckStatus === "unavailable" && <p>{t("factChecksUnavailable")}</p>}
+              {result.factCheckStatus !== "unavailable" && factChecks.length === 0 && <p>{t("noFactChecks")}</p>}
+              {factChecks.length > 0 && (
+                <ul className="space-y-3">
+                  {factChecks.map((f) => (
+                    <li key={f.url} className="rounded-2xl border border-[#ece6da] bg-[#faf8f3] p-4 space-y-1 text-[16px] text-[#152420]">
+                      <p>
+                        <span className="font-semibold">{t("factCheckClaim")}:</span> {f.claim}
+                      </p>
+                      <p>
+                        <span className="font-semibold">{t("factCheckPublisher")}:</span> {f.publisher}
+                      </p>
+                      {f.rating && (
+                        <p>
+                          <span className="font-semibold">{t("factCheckRating")}:</span> {f.rating}
+                        </p>
+                      )}
+                      <a href={f.url} target="_blank" rel="noopener noreferrer" className="source-pill mt-1">
+                        <span>{t("factCheckLink")}</span>
+                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </Block>
+          </div>
+        </details>
       </div>
 
       <p className="text-[14px] text-[#4a5954]">
