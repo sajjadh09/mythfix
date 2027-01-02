@@ -53,50 +53,39 @@ export default async function HomePage({
           aria-hidden="true"
         />
 
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 pt-12 sm:pt-16 pb-12 sm:pb-16 text-center">
-          <p className="text-[13px] sm:text-[14px] font-semibold tracking-wide uppercase text-[#0e6359] mb-4">
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 pt-8 sm:pt-14 pb-10 sm:pb-14 text-center">
+          <p className="text-[13px] sm:text-[14px] font-semibold tracking-wide uppercase text-[#0e6359] mb-3">
             {t("heroEyebrow")}
           </p>
-          <h1 className="text-[36px] sm:text-[48px] md:text-[54px] font-bold leading-[1.1] text-[#152420] mb-5">
+          <h1 className="text-[34px] sm:text-[46px] md:text-[52px] font-bold leading-[1.1] text-[#152420] mb-4">
             {t("heroTitle")}
           </h1>
-          <p className="text-[18px] sm:text-[20px] text-[#4a5954] leading-relaxed max-w-2xl mx-auto mb-8">
+          <p className="text-[18px] sm:text-[20px] text-[#4a5954] leading-relaxed max-w-2xl mx-auto mb-6">
             {t("heroSubtitle")}
           </p>
 
-          <div className="mb-10 flex flex-col items-center gap-3">
+          <div className="mb-7 flex flex-col items-center gap-3">
             <Link
               href="/check"
               id="rumour-checker-cta"
-              className="inline-flex items-center justify-center gap-3 min-h-[64px] px-9 rounded-full bg-[#0e6359] text-white text-[19px] sm:text-[21px] font-bold shadow-md hover:bg-[#0a4a42] transition-colors"
+              className="btn-action gap-3 min-h-[60px] px-8 max-w-full text-[19px] sm:text-[21px] leading-tight"
             >
-              <SearchCheck className="w-6 h-6" aria-hidden="true" />
-              <span>{tc("homeCta")}</span>
+              <SearchCheck className="w-6 h-6 shrink-0" aria-hidden="true" />
+              <span className="min-w-0">{tc("homeCta")}</span>
             </Link>
-            <p className="text-[15px] text-[#4a5954] max-w-md">
-              <span className="font-semibold text-[#152420]">{tc("homeCtaTitle")}</span>{" "}
-              {tc("homeCtaText")}
-            </p>
           </div>
 
           <SearchSection items={searchIndex} />
         </div>
       </section>
 
-      {/* Prevention myth cards */}
-      {prevention && (
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16">
-          <MythCardSection set={prevention} />
-        </div>
-      )}
-
       {/* Categories Grid */}
       <section
         id="categories"
         aria-labelledby="categories-heading"
-        className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16"
+        className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-14"
       >
-        <div className="mb-8 sm:mb-10 max-w-2xl">
+        <div className="mb-6 sm:mb-8 max-w-2xl">
           <h2
             id="categories-heading"
             className="text-[28px] sm:text-[34px] font-bold leading-tight text-[#152420]"
@@ -108,7 +97,9 @@ export default async function HomePage({
           </p>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Phones: compact rows (icon, title, two lines). From sm up: cards.
+            Seven categories plus the checker tile fill a 2- or 4-column grid. */}
+        <div className="grid gap-3 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {categories.map((category) => {
             const theme = CATEGORY_THEMES[category.colorTheme];
             return (
@@ -116,45 +107,77 @@ export default async function HomePage({
                 key={category.slug}
                 href={`/category/${category.slug}`}
                 id={`category-card-${category.slug}`}
-                className="interactive-card group p-6 flex flex-col h-full"
+                className="interactive-card group p-4 sm:p-5 flex sm:flex-col gap-4 sm:gap-0 h-full min-w-0"
               >
-                <div className="flex items-start justify-between gap-4 mb-4">
+                <div className="flex items-start justify-between gap-3 sm:mb-4 shrink-0">
                   <span
-                    className="w-13 h-13 rounded-2xl flex items-center justify-center shrink-0"
+                    className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0"
                     style={{ backgroundColor: theme.bg, color: theme.ink }}
                   >
                     <CategoryIcon icon={category.icon} className="w-6 h-6" />
                   </span>
-                  <span className="text-[13px] font-semibold px-3 py-1 rounded-full bg-[#f4f0e7] text-[#4a5954]">
+                  <span className="hidden sm:inline text-[13px] font-semibold px-3 py-1 rounded-full bg-[#f4f0e7] text-[#4a5954] whitespace-nowrap">
                     {t("topicCount", { count: category.topics.length })}
                   </span>
                 </div>
 
-                <h3 className="text-[23px] font-semibold text-[#152420] group-hover:text-[#0e6359] transition-colors mb-2">
-                  {category.title}
-                </h3>
-                <p className="text-[16px] text-[#4a5954] leading-relaxed flex-1">
-                  {category.description}
-                </p>
+                <div className="min-w-0 flex-1 flex flex-col">
+                  <h3 className="text-[20px] sm:text-[21px] leading-snug font-semibold text-[#152420] group-hover:text-[#0e6359] transition-colors mb-1 sm:mb-2">
+                    {category.title}
+                  </h3>
+                  <p className="text-[15px] sm:text-[16px] text-[#4a5954] leading-relaxed flex-1 line-clamp-2 sm:line-clamp-none">
+                    {category.description}
+                  </p>
 
-                <div className="mt-5 pt-4 border-t border-[#f0ece3] flex items-center justify-between text-[15px] font-semibold text-[#0e6359]">
-                  <span>{category.topics[0]?.title ?? category.title}</span>
-                  <ArrowRight
-                    className="w-5 h-5 shrink-0 ml-2 group-hover:translate-x-1 transition-transform"
-                    aria-hidden="true"
-                  />
+                  <div className="hidden mt-4 pt-3 border-t border-[#f0ece3] sm:flex items-center justify-between gap-2 text-[15px] font-semibold text-[#0e6359]">
+                    <span className="min-w-0">{category.topics[0]?.title ?? category.title}</span>
+                    <ArrowRight
+                      className="w-5 h-5 shrink-0 group-hover:translate-x-1 motion-reduce:group-hover:translate-x-0 transition-transform"
+                      aria-hidden="true"
+                    />
+                  </div>
                 </div>
               </Link>
             );
           })}
+
+          {/* Checker tile: fills the last grid cell and offers the main action. */}
+          <Link
+            href="/check"
+            id="category-card-checker"
+            className="interactive-card group p-4 sm:p-5 flex sm:flex-col gap-4 sm:gap-0 h-full min-w-0 !bg-[#fdf6e9] !border-[#eedec0]"
+          >
+            <span className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 sm:mb-4 bg-[#f2b23a] text-[#1f1604]">
+              <SearchCheck className="w-6 h-6" aria-hidden="true" />
+            </span>
+            <div className="min-w-0 flex-1 flex flex-col">
+              <h3 className="text-[20px] sm:text-[21px] leading-snug font-semibold text-[#152420] mb-1 sm:mb-2">
+                {tc("homeCtaTitle")}
+              </h3>
+              <p className="text-[15px] sm:text-[16px] text-[#4a5954] leading-relaxed flex-1 line-clamp-2 sm:line-clamp-none">
+                {tc("homeCtaText")}
+              </p>
+              <div className="hidden mt-4 pt-3 border-t border-[#eedec0] sm:flex items-center justify-between gap-2 text-[15px] font-semibold text-[#7a4a0c]">
+                <span className="min-w-0">{tc("homeCta")}</span>
+                <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
+              </div>
+            </div>
+          </Link>
         </div>
       </section>
+
+      {/* Prevention myth cards: three, then "Show more" */}
+      {prevention && (
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-14">
+          <MythCardSection set={prevention} limit={3} />
+        </div>
+      )}
 
       {/* Featured Guide: Eating and the Mind */}
       {featured && (
         <section
           aria-labelledby="featured-guide-heading"
-          className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16"
+          className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-14"
         >
           <div className="rounded-[1.75rem] bg-[#fdf6e9] border border-[#eedec0] p-7 sm:p-10 grid gap-6 md:grid-cols-[1.5fr_auto] md:items-center">
             <div className="space-y-3">
@@ -199,7 +222,7 @@ export default async function HomePage({
       {/* Trust Pillars */}
       <section
         aria-labelledby="trust-heading"
-        className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16"
+        className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 sm:pt-14"
       >
         <h2
           id="trust-heading"
