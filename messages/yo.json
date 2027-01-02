@@ -85,7 +85,8 @@
     "links": {
       "label": "Síwájú sí i",
       "why": "Ìdí tí èyí fi ṣe pàtàkì",
-      "about": "Nípa wa"
+      "about": "Nípa wa",
+      "saved": "Àwọn ojú-ìwé tí a fi pamọ́"
     }
   },
   "notFound": {
@@ -234,5 +235,20 @@
     "geminiText": "Gemini ló ń kọ àwọn ìdáhùn Olùyẹ̀wò Àhesọ. Àwòṣe àkọ́kọ́: {main}. Àwòṣe àfidípò: {fallback}.",
     "disclaimerTitle": "Ẹ ṣàkíyèsí",
     "seeHealthWorker": "Bí ìlera rẹ bá ń dà ọ́ láàmú, lọ rí òṣìṣẹ́ ìlera."
+  },
+  "offline": {
+    "saveButton": "Fi pamọ́ fún lílò láìsí íntánẹ́ẹ̀tì",
+    "saving": "Ó ń fi pamọ́…",
+    "saved": "A ti fi pamọ́ fún lílò láìsí íntánẹ́ẹ̀tì",
+    "seeSaved": "Wo àwọn ojú-ìwé tí o fi pamọ́",
+    "saveFailed": "A kò lè fi ojú-ìwé yìí pamọ́. Ṣàyẹ̀wò íntánẹ́ẹ̀tì rẹ kí o sì tún gbìyànjú.",
+    "notSupported": "Aṣàwákiri yìí kò lè fi àwọn ojú-ìwé pamọ́ fún lílò láìsí íntánẹ́ẹ̀tì.",
+    "savedTitle": "Àwọn ojú-ìwé tí a fi pamọ́",
+    "savedIntro": "Àwọn ojú-ìwé tí o fi pamọ́ láti kà láìsí íntánẹ́ẹ̀tì. Orí ẹ̀rọ yìí nìkan ni wọ́n wà.",
+    "savedEmpty": "O kò tíì fi ojú-ìwé kankan pamọ́. Ṣí kókó ìlera kan kí o sì tẹ \"Fi pamọ́ fún lílò láìsí íntánẹ́ẹ̀tì\".",
+    "remove": "Yọ kúrò",
+    "savedOn": "A fi pamọ́ ní {date}",
+    "footerLink": "Àwọn ojú-ìwé tí a fi pamọ́",
+    "checkerOffline": "O kò sí lórí íntánẹ́ẹ̀tì. Olùyẹ̀wò Àhesọ nílò íntánẹ́ẹ̀tì. Àwọn ojú-ìwé tí o fi pamọ́ ṣì ń ṣí láìsí rẹ̀."
   }
 }

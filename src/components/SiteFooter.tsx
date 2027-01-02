@@ -51,6 +51,14 @@ export async function SiteFooter() {
                   {t("links.about")}
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/saved"
+                  className="inline-flex items-center min-h-[44px] font-semibold text-[#0e6359] hover:underline"
+                >
+                  {t("links.saved")}
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>

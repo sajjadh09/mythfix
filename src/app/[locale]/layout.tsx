@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -7,6 +7,7 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { RegisterServiceWorker } from "@/components/offline/OfflineBits";
 
 // "vietnamese" is needed for Yoruba: it holds ẹ, ọ (U+1EB9, U+1ECD) and the
 // combining tone marks (U+0300, U+0301). latin-ext holds Hausa ɓ ɗ ƙ ƴ and ṣ.
@@ -43,8 +44,12 @@ export async function generateMetadata({
       template: "%s | MythFix",
     },
     description: t("metaDescription"),
+    icons: { apple: "/icons/apple-touch-icon.png" },
+    appleWebApp: { capable: true, title: "MythFix", statusBarStyle: "default" },
   };
 }
+
+export const viewport: Viewport = { themeColor: "#0e6359" };
 
 export default async function LocaleLayout({
   children,
@@ -73,6 +78,7 @@ export default async function LocaleLayout({
             {children}
           </main>
           <SiteFooter />
+          <RegisterServiceWorker />
         </NextIntlClientProvider>
       </body>
     </html>

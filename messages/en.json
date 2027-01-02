@@ -84,7 +84,8 @@
     "links": {
       "label": "More",
       "why": "Why this matters",
-      "about": "About"
+      "about": "About",
+      "saved": "Saved pages"
     }
   },
   "notFound": {
@@ -233,5 +234,20 @@
     "geminiText": "Gemini writes the Rumour Checker's answers. Main model: {main}. Backup model: {fallback}.",
     "disclaimerTitle": "Please note",
     "seeHealthWorker": "If you are worried about your health, see a health worker."
+  },
+  "offline": {
+    "saveButton": "Save for offline",
+    "saving": "Saving…",
+    "saved": "Saved for offline",
+    "seeSaved": "See your saved pages",
+    "saveFailed": "Could not save this page. Check your internet and try again.",
+    "notSupported": "This browser cannot save pages for offline use.",
+    "savedTitle": "Saved pages",
+    "savedIntro": "Pages you saved to read without internet. They are kept only on this device.",
+    "savedEmpty": "You have not saved any pages yet. Open a health topic and press \"Save for offline\".",
+    "remove": "Remove",
+    "savedOn": "Saved on {date}",
+    "footerLink": "Saved pages",
+    "checkerOffline": "You are offline. The rumour checker needs the internet. Pages you saved still open without it."
   }
 }

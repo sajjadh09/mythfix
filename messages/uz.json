@@ -85,7 +85,8 @@
     "links": {
       "label": "Yana",
       "why": "Bu nima uchun muhim",
-      "about": "Biz haqimizda"
+      "about": "Biz haqimizda",
+      "saved": "Saqlangan sahifalar"
     }
   },
   "notFound": {
@@ -234,5 +235,20 @@
     "geminiText": "Gemini Mish-mishlarni tekshirish vositasining javoblarini yozadi. Asosiy model: {main}. Zaxira model: {fallback}.",
     "disclaimerTitle": "Eslatma",
     "seeHealthWorker": "Sogʻligʻingiz sizni xavotirga solsa, tibbiyot xodimiga uchrashing."
+  },
+  "offline": {
+    "saveButton": "Oflayn uchun saqlash",
+    "saving": "Saqlanmoqda…",
+    "saved": "Oflayn uchun saqlandi",
+    "seeSaved": "Saqlangan sahifalarni koʻrish",
+    "saveFailed": "Bu sahifani saqlab boʻlmadi. Internetni tekshirib, qayta urinib koʻring.",
+    "notSupported": "Bu brauzer sahifalarni oflayn foydalanish uchun saqlay olmaydi.",
+    "savedTitle": "Saqlangan sahifalar",
+    "savedIntro": "Internetsiz oʻqish uchun saqlagan sahifalaringiz. Ular faqat shu qurilmada saqlanadi.",
+    "savedEmpty": "Hali hech qanday sahifa saqlamadingiz. Sogʻliq mavzusini oching va «Oflayn uchun saqlash» tugmasini bosing.",
+    "remove": "Oʻchirish",
+    "savedOn": "Saqlangan sana: {date}",
+    "footerLink": "Saqlangan sahifalar",
+    "checkerOffline": "Siz oflaynsiz. Mish-mishlarni tekshiruvchi uchun internet kerak. Saqlangan sahifalar internetsiz ham ochiladi."
   }
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SaveOfflineButton } from "@/components/offline/OfflineBits";
 import {
   AlertTriangle,
   ArrowLeft,
@@ -112,6 +113,8 @@ export default async function TopicPage({
           </span>
           <span>{t("lastReviewed", { date: topic.lastReviewed })}</span>
         </div>
+
+        <SaveOfflineButton path={`/${locale}/category/${category.slug}/${topic.slug}`} title={topic.title} />
       </header>
 
       {/* Simple Explanation */}

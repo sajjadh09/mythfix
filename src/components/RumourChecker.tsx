@@ -11,6 +11,7 @@ import {
   ShieldAlert,
 } from "lucide-react";
 import { ShareButton, type ShareButtonLabels } from "@/components/share/ShareButton";
+import { CheckerOfflineNotice, useOffline } from "@/components/offline/OfflineBits";
 
 const MAX = 500;
 
@@ -92,6 +93,8 @@ export function RumourChecker({
   const [result, setResult] = useState<CheckResult | null>(null);
   const [error, setError] = useState<string | null>(null);
 
+  const offline = useOffline();
+  const [lostConnection, setLostConnection] = useState(false);
   const examples = [t("example1"), t("example2"), t("example3")];
 
   /** The saved live answer for an example claim, if we have one. */
@@ -114,6 +117,12 @@ export function RumourChecker({
       setError(t("errorTooShort"));
       return;
     }
+    // The checker needs the internet: say so instead of failing.
+    if (typeof navigator !== "undefined" && !navigator.onLine) {
+      setLostConnection(true);
+      return;
+    }
+    setLostConnection(false);
     setLoading(true);
     try {
       const res = await fetch("/api/check", {
@@ -135,7 +144,8 @@ export function RumourChecker({
         setError(t("errorGeneric"));
       }
     } catch {
-      setError(t("errorGeneric"));
+      if (typeof navigator !== "undefined" && !navigator.onLine) setLostConnection(true);
+      else setError(t("errorGeneric"));
     } finally {
       setLoading(false);
     }
@@ -168,7 +178,7 @@ export function RumourChecker({
           </span>
           <button
             type="submit"
-            disabled={loading}
+            disabled={loading || offline}
             className="inline-flex items-center justify-center gap-2 min-h-[52px] px-8 rounded-full bg-[#0e6359] text-white text-[17px] font-semibold hover:bg-[#0a4a42] disabled:opacity-60 transition-colors"
           >
             {loading ? (
@@ -207,7 +217,8 @@ export function RumourChecker({
         </p>
       </form>
 
-      <div aria-live="polite">
+      <div aria-live="polite" className="space-y-4">
+        {(offline || lostConnection) && <CheckerOfflineNotice />}
         {error && (
           <p className="rounded-2xl bg-[#fbf0dd] border border-[#ecd9b4] p-4 text-[16px] text-[#5c3a0a]">
             {error}

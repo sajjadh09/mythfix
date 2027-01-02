@@ -85,7 +85,8 @@
     "links": {
       "label": "Ƙari",
       "why": "Me ya sa wannan yake da muhimmanci",
-      "about": "Game da mu"
+      "about": "Game da mu",
+      "saved": "Shafukan da aka ajiye"
     }
   },
   "notFound": {
@@ -234,5 +235,20 @@
     "geminiText": "Gemini ne ke rubuta amsoshin Mai Duba Jita-jita. Babban samfuri: {main}. Samfurin madadi: {fallback}.",
     "disclaimerTitle": "Ku lura",
     "seeHealthWorker": "Idan kana damuwa game da lafiyarka, ka ga ma'aikacin lafiya."
+  },
+  "offline": {
+    "saveButton": "Ajiye don amfani ba tare da intanet ba",
+    "saving": "Ana ajiyewa…",
+    "saved": "An ajiye don amfani ba tare da intanet ba",
+    "seeSaved": "Duba shafukan da ka ajiye",
+    "saveFailed": "Ba a iya ajiye wannan shafi ba. Duba intanet ɗinka ka sake gwadawa.",
+    "notSupported": "Wannan burauza ba zai iya ajiye shafuka don amfani ba tare da intanet ba.",
+    "savedTitle": "Shafukan da aka ajiye",
+    "savedIntro": "Shafukan da ka ajiye don karantawa ba tare da intanet ba. Ana ajiye su a wannan na'urar kawai.",
+    "savedEmpty": "Ba ka ajiye wani shafi ba tukuna. Buɗe wani batun lafiya ka danna \"Ajiye don amfani ba tare da intanet ba\".",
+    "remove": "Cire",
+    "savedOn": "An ajiye a {date}",
+    "footerLink": "Shafukan da aka ajiye",
+    "checkerOffline": "Ba ka da intanet yanzu. Mai duba jita-jita yana buƙatar intanet. Shafukan da ka ajiye suna buɗewa ba tare da shi ba."
   }
 }
