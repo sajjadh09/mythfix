@@ -8,6 +8,7 @@ import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { RegisterServiceWorker } from "@/components/offline/OfflineBits";
+import { FloatingCheck } from "@/components/ui/FloatingCheck";
 
 // "vietnamese" is needed for Yoruba: it holds ẹ, ọ (U+1EB9, U+1ECD) and the
 // combining tone marks (U+0300, U+0301). latin-ext holds Hausa ɓ ɗ ƙ ƴ and ṣ.
@@ -74,10 +75,11 @@ export default async function LocaleLayout({
       <body className="min-h-screen flex flex-col">
         <NextIntlClientProvider messages={messages}>
           <SiteHeader />
-          <main id="main-content" className="flex-1">
+          <main id="main-content" className="flex-1 pb-8">
             {children}
           </main>
           <SiteFooter />
+          <FloatingCheck />
           <RegisterServiceWorker />
         </NextIntlClientProvider>
       </body>

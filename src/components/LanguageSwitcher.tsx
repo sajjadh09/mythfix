@@ -21,12 +21,12 @@ export function LanguageSwitcher() {
       {/* Visible label: short code on phones, full name from sm up. The real
           <select> sits on top (transparent) so the native picker still opens. */}
       <span
-        className="flex items-center gap-1.5 pl-2.5 pr-7 sm:pl-3 text-[14px] sm:text-[15px] font-semibold text-[#152420] pointer-events-none"
+        className="flex items-center gap-1.5 pl-2 pr-6 md:pl-3 md:pr-7 text-[14px] md:text-[15px] font-semibold text-[#152420] pointer-events-none"
         aria-hidden="true"
       >
         <Globe className="w-4 h-4 text-[#0e6359] shrink-0" />
-        <span className="sm:hidden">{LOCALE_INFO[locale].shortLabel}</span>
-        <span className="hidden sm:inline">
+        <span className="md:hidden">{LOCALE_INFO[locale].shortLabel}</span>
+        <span className="hidden md:inline whitespace-nowrap">
           {LOCALE_INFO[locale].nativeName} ({LOCALE_INFO[locale].shortLabel})
         </span>
       </span>
@@ -47,7 +47,7 @@ export function LanguageSwitcher() {
         ))}
       </select>
       <svg
-        className="w-4 h-4 text-[#4a5954] absolute right-2.5 pointer-events-none"
+        className="w-4 h-4 text-[#4a5954] absolute right-1.5 md:right-2.5 pointer-events-none"
         viewBox="0 0 20 20"
         fill="currentColor"
         aria-hidden="true"

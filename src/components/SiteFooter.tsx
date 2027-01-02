@@ -7,8 +7,8 @@ export async function SiteFooter() {
   const brand = await getTranslations("brand");
 
   return (
-    <footer className="mt-20 border-t border-[#e6e0d5] bg-[#f4f0e7]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid gap-8 md:grid-cols-[1.4fr_1fr]">
+    <footer className="mt-12 border-t border-[#e6e0d5] bg-[#f4f0e7]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid gap-8 md:grid-cols-[1.4fr_1fr]">
         <div className="space-y-3">
           <Link href="/" className="inline-flex items-center gap-2.5">
             <span className="w-9 h-9 rounded-lg bg-[#0e6359] text-white flex items-center justify-center">
