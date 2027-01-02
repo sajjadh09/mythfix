@@ -197,3 +197,11 @@ UI strings live in `messages/<locale>.json`.
 ## Medical Disclaimer
 
 MythFix provides educational health information only. It does not replace advice, diagnosis, or treatment from a qualified doctor, nurse, or health worker.
+
+## Offline and install (PWA)
+
+- **Install:** `src/app/manifest.ts` serves `/manifest.webmanifest` (name MythFix, start `/`, standalone, theme `#0e6359`). Icons in `public/icons` (192, 512, maskable 512, Apple touch 180) were made from `src/app/icon.svg`.
+- **Service worker** (`public/sw.js`, registered only in production builds): pages and files are **network first**, so updates always show when online (pages also skip the browser's HTTP cache). A good copy of each visited page and file is kept (up to 80) as an offline fallback. **`/api/*` (the checker) and Next.js RSC data requests are never cached.** Offline and not cached: `/offline.html`, a friendly page in all 5 languages (picked from the URL) with "Try again" and a link to Saved pages.
+- **Save for offline:** a button on every topic page puts that page and the files it uses (scripts, styles, fonts, images) in the `mythfix-saved` cache, which is never trimmed. **Saved pages** (`/[locale]/saved`, linked in the footer) lists them with a Remove button. The list is kept in this browser only (localStorage); nothing is sent anywhere.
+- **Checker offline:** when the browser is offline, the checker page says it needs the internet (localized) and the Check button is disabled; a check that fails because the connection dropped shows the same message. Saved example answers still show.
+- **Tested** with Playwright (Chromium) on a local production build after one online visit, with the server hard-stopped: saved topic loads with its styles, an unsaved page shows the offline page (also in Hausa), the checker shows the needs-internet message, the saved list opens and Remove works, no horizontal scroll at 320/360/412 px, and Chrome reports no installability errors. Not tested: a real install on an Android phone or iPhone, or a real phone going offline. uz/ru/ha/yo strings are AI drafts.
