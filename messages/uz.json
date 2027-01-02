@@ -9,7 +9,8 @@
     "categories": "Boʻlimlar",
     "languageLabel": "Til",
     "skipToContent": "Asosiy mazmunga oʻtish",
-    "primaryNav": "Asosiy navigatsiya"
+    "primaryNav": "Asosiy navigatsiya",
+    "checkShort": "Tekshirish"
   },
   "translationNotice": {
     "show": "true",
@@ -250,5 +251,10 @@
     "savedOn": "Saqlangan sana: {date}",
     "footerLink": "Saqlangan sahifalar",
     "checkerOffline": "Siz oflaynsiz. Mish-mishlarni tekshiruvchi uchun internet kerak. Saqlangan sahifalar internetsiz ham ochiladi."
+  },
+  "common": {
+    "readMore": "Batafsil",
+    "showLess": "Yopish",
+    "showMore": "Yana koʻrsatish"
   }
 }

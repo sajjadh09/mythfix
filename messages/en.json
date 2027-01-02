@@ -8,7 +8,8 @@
     "categories": "Categories",
     "languageLabel": "Language",
     "skipToContent": "Skip to main content",
-    "primaryNav": "Primary navigation"
+    "primaryNav": "Primary navigation",
+    "checkShort": "Check"
   },
   "translationNotice": {
     "show": "false",
@@ -249,5 +250,10 @@
     "savedOn": "Saved on {date}",
     "footerLink": "Saved pages",
     "checkerOffline": "You are offline. The rumour checker needs the internet. Pages you saved still open without it."
+  },
+  "common": {
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "showMore": "Show more"
   }
 }

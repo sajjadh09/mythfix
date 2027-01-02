@@ -9,7 +9,8 @@
     "categories": "Разделы",
     "languageLabel": "Язык",
     "skipToContent": "Перейти к основному содержанию",
-    "primaryNav": "Основная навигация"
+    "primaryNav": "Основная навигация",
+    "checkShort": "Проверка"
   },
   "translationNotice": {
     "show": "true",
@@ -250,5 +251,10 @@
     "savedOn": "Сохранено {date}",
     "footerLink": "Сохранённые страницы",
     "checkerOffline": "Вы не в сети. Для проверки слухов нужен интернет. Сохранённые страницы открываются и без него."
+  },
+  "common": {
+    "readMore": "Подробнее",
+    "showLess": "Свернуть",
+    "showMore": "Показать ещё"
   }
 }

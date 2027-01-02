@@ -9,7 +9,8 @@
     "categories": "Àwọn ẹ̀ka",
     "languageLabel": "Èdè",
     "skipToContent": "Fò lọ sí àkóónú pàtàkì",
-    "primaryNav": "Ìlọ kiri pàtàkì"
+    "primaryNav": "Ìlọ kiri pàtàkì",
+    "checkShort": "Ṣàyẹ̀wò"
   },
   "translationNotice": {
     "show": "true",
@@ -250,5 +251,10 @@
     "savedOn": "A fi pamọ́ ní {date}",
     "footerLink": "Àwọn ojú-ìwé tí a fi pamọ́",
     "checkerOffline": "O kò sí lórí íntánẹ́ẹ̀tì. Olùyẹ̀wò Àhesọ nílò íntánẹ́ẹ̀tì. Àwọn ojú-ìwé tí o fi pamọ́ ṣì ń ṣí láìsí rẹ̀."
+  },
+  "common": {
+    "readMore": "Ka síi",
+    "showLess": "Dín kù",
+    "showMore": "Fi síi hàn"
   }
 }

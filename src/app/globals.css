@@ -24,6 +24,11 @@
   --warn-ink: #8c3f1c;
   --warn-bg: #fcf2ea;
 
+  /* Warm amber for main actions; dark text on it passes WCAG AA easily. */
+  --action: #f2b23a;
+  --action-hover: #e39f1c;
+  --action-ink: #1f1604;
+
   --radius-sm: 0.625rem;
   --radius-md: 1rem;
   --radius-lg: 1.375rem;
@@ -52,15 +57,18 @@ body {
   overflow-wrap: break-word;
 }
 
-/* The phone header is two rows, so keep jumped-to sections below it. */
+/* Keep jumped-to sections below the 64px header. */
 [id] {
-  scroll-margin-top: 8rem;
+  scroll-margin-top: 5rem;
 }
 
+/* No automatic hyphens in headings; a word too long for the line still
+   breaks (without a hyphen) so nothing spills past the screen. */
 h1,
 h2,
 h3 {
-  hyphens: auto;
+  hyphens: manual;
+  overflow-wrap: anywhere;
   font-family: var(--font-serif);
   color: var(--ink-primary);
   letter-spacing: -0.015em;
@@ -118,6 +126,45 @@ input[type="search"]::-webkit-search-results-decoration {
   transform: translateY(-2px);
   border-color: #c7d9d4;
   box-shadow: 0 2px 6px rgba(21, 36, 32, 0.05), 0 14px 30px -16px rgba(14, 99, 89, 0.2);
+}
+
+/* Main action button: amber with dark text. */
+.btn-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background: var(--action);
+  color: var(--action-ink);
+  font-weight: 700;
+  box-shadow: 0 1px 2px rgba(31, 22, 4, 0.12), 0 6px 16px -8px rgba(143, 88, 16, 0.45);
+  transition: background-color 150ms ease;
+}
+.btn-action:hover {
+  background: var(--action-hover);
+}
+.btn-action:disabled {
+  opacity: 0.6;
+}
+.btn-action:focus-visible {
+  outline: 3px solid var(--ink-primary);
+  outline-offset: 2px;
+}
+
+/* "Read more" (native details): label swaps when open. */
+.readmore > summary {
+  list-style: none;
+}
+.readmore > summary::-webkit-details-marker {
+  display: none;
+}
+.readmore .rm-less,
+.readmore[open] .rm-more {
+  display: none;
+}
+.readmore[open] .rm-less {
+  display: inline;
 }
 
 .source-pill {

@@ -27,7 +27,7 @@ const ALLOWED = new Set([
   "Hausa", "Yoruba", "Igbo", "English", "Google", "Gemini", "WhatsApp",
   // Local plant names from the Africa Check reports and a scientific name
   "Onugbu", "Ewuro", "Utazi", "Arokeke", "Efinrin", "Nchanwu", "Daidoya",
-  "Gongronema latifolium",
+  "Gongronema latifolium", "neem",
   // Research paper citations stay in their original language
   "Frank GKW et al. Association of Brain Reward Learning Response With Harm Avoidance, Weight Gain, and Hypothalamic Effective Connectivity in Adolescent Anorexia Nervosa. JAMA Psychiatry, 2018",
   "Pasquale EK, Boyar AM, Boutelle KN. Reward and Inhibitory Control as Mechanisms and Treatment Targets for Binge Eating Disorder. Current Psychiatry Reports, 2024",

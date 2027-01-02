@@ -9,7 +9,8 @@
     "categories": "Rukunai",
     "languageLabel": "Harshe",
     "skipToContent": "Tsallaka zuwa babban abun ciki",
-    "primaryNav": "Babban kewayawa"
+    "primaryNav": "Babban kewayawa",
+    "checkShort": "Duba"
   },
   "translationNotice": {
     "show": "true",
@@ -250,5 +251,10 @@
     "savedOn": "An ajiye a {date}",
     "footerLink": "Shafukan da aka ajiye",
     "checkerOffline": "Ba ka da intanet yanzu. Mai duba jita-jita yana buƙatar intanet. Shafukan da ka ajiye suna buɗewa ba tare da shi ba."
+  },
+  "common": {
+    "readMore": "Karanta ƙari",
+    "showLess": "Rage",
+    "showMore": "Nuna ƙari"
   }
 }
