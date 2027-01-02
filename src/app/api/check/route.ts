@@ -13,6 +13,7 @@ import { searchFactChecks, type FactCheckItem } from "@/lib/checker/factcheck";
 import { rateLimited } from "@/lib/checker/rateLimit";
 import { cacheGet, cacheKey, cacheSet } from "@/lib/checker/cache";
 import { findSavedExample } from "@/lib/checker/examples";
+import { stripStatSentences } from "@/lib/checker/stats";
 
 // Never stored on disk or logged. Finished answers (not the typed text) may be
 // kept in server memory for up to 24 hours, see src/lib/checker/cache.ts.
@@ -138,7 +139,9 @@ function clean(text: unknown, max = 900): string {
   let fixed = text;
   for (const [re, to] of SPELLING_FIXES) fixed = fixed.replace(re, to);
   const noLinks = fixed.replace(/https?:\/\/\S+|www\.\S+/gi, "").trim();
-  return stripDoseSentences(noLinks).slice(0, max);
+  // No statistics in AI text (rule in src/lib/checker/stats.ts). Card and
+  // Fact Check text is never passed through clean(), so it is left as is.
+  return stripStatSentences(stripDoseSentences(noLinks)).slice(0, max);
 }
 
 export async function POST(req: Request) {
