@@ -192,6 +192,11 @@ UI strings live in `messages/<locale>.json`.
 
 **Myth Busters** — Hack The Cure (Health Education and Misinformation)
 
+- Sajjad Hassan — Lead Developer
+- Habiba Abdurashidova — Product & Design Lead
+- Jenna Boshra — Research Lead
+- Zoya Hoorain — Outreach & Testing Lead
+
 ---
 
 ## Medical Disclaimer

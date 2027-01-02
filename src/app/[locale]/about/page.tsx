@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { InfoSection, SourceLink } from "@/components/InfoBits";
 
-const TEAM: { name: string; lead?: boolean }[] = [
-  { name: "Sajjad Hassan" },
-  { name: "Habiba Abdurashidova" },
-  { name: "Jenna Boshra", lead: true },
-  { name: "Zoya Hoorain" },
+// Order and roles as the team chose them; role labels live in messages (about.*).
+const TEAM: { name: string; role: "leadDeveloper" | "productDesignLead" | "researchLead" | "outreachTestingLead" }[] = [
+  { name: "Sajjad Hassan", role: "leadDeveloper" },
+  { name: "Habiba Abdurashidova", role: "productDesignLead" },
+  { name: "Jenna Boshra", role: "researchLead" },
+  { name: "Zoya Hoorain", role: "outreachTestingLead" },
 ];
 
 // Model names as set in src/lib/checker/gemini.ts.
@@ -58,9 +59,7 @@ export default async function AboutPage({
           {TEAM.map((m) => (
             <li key={m.name} className="rounded-2xl bg-[#f4f0e7] px-4 py-3 min-w-0">
               <span className="block text-[17px] font-bold text-[#152420] break-words">{m.name}</span>
-              {m.lead && (
-                <span className="block text-[15px] text-[#4a5954]">{t("researchLead")}</span>
-              )}
+              <span className="block text-[15px] text-[#4a5954] break-words">{t(m.role)}</span>
             </li>
           ))}
         </ul>
