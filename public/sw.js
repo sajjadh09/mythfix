@@ -9,7 +9,8 @@
  * - Never cached: /api/* (the checker needs the internet), Next.js RSC data
  *   requests, and anything not from this site.
  */
-const VERSION = "v1";
+// Bump on every design change so installed apps drop old caches.
+const VERSION = "v2-2027-01-design";
 const RUNTIME = "mythfix-runtime-" + VERSION;
 const SAVED = "mythfix-saved"; // same name as src/lib/offline.ts
 const SHELL = "mythfix-shell-" + VERSION;

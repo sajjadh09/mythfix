@@ -10,7 +10,12 @@ import { isSaved, listSaved, offlineSupported, removePage, savePage, type SavedP
 export function RegisterServiceWorker() {
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
-    navigator.serviceWorker.register("/sw.js").catch(() => {});
+    // updateViaCache "none": the browser always re-fetches sw.js, so a new
+    // version (new cache name) is found on the next visit and takes over.
+    navigator.serviceWorker
+      .register("/sw.js", { updateViaCache: "none" })
+      .then((reg) => reg.update())
+      .catch(() => {});
   }, []);
   return null;
 }
