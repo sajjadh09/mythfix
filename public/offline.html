@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e6359">
+<title>MythFix: offline</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#faf8f3;color:#152420;line-height:1.5}
+  main{max-width:40rem;margin:0 auto;padding:2.5rem 1rem}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:#0e6359}
+  .brand img{width:40px;height:40px;border-radius:10px}
+  h1{font-size:1.7rem;line-height:1.2;margin:1.5rem 0 .5rem;overflow-wrap:anywhere}
+  p{font-size:1.1rem;margin:.5rem 0;overflow-wrap:anywhere}
+  .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+  a,button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.25rem;border-radius:999px;font-size:1rem;font-weight:600;text-decoration:none;cursor:pointer;font-family:inherit}
+  button{background:#0e6359;color:#fff;border:0}
+  a{border:1px solid #0e6359;color:#0e6359;background:transparent}
+</style>
+</head>
+<body>
+<main data-testid="offline-page">
+  <div class="brand"><img src="/icons/icon-192.png" alt="" width="40" height="40">MythFix</div>
+  <h1 id="title">You are offline</h1>
+  <p id="text">This page is not saved on this device. Connect to the internet and try again. Pages you saved still open without internet.</p>
+  <div class="actions">
+    <button type="button" id="retry" onclick="location.reload()">Try again</button>
+    <a id="saved" href="/en/saved">Saved pages</a>
+  </div>
+</main>
+<script>
+  // Same text in the 5 site languages (uz, ru, ha, yo: AI draft).
+  var T = {
+    en: ["You are offline", "This page is not saved on this device. Connect to the internet and try again. Pages you saved still open without internet.", "Try again", "Saved pages"],
+    uz: ["Siz oflaynsiz", "Bu sahifa shu qurilmada saqlanmagan. Internetga ulanib, qayta urinib koʻring. Saqlangan sahifalar internetsiz ham ochiladi.", "Qayta urinish", "Saqlangan sahifalar"],
+    ru: ["Вы не в сети", "Эта страница не сохранена на этом устройстве. Подключитесь к интернету и попробуйте ещё раз. Сохранённые страницы открываются и без интернета.", "Попробовать ещё раз", "Сохранённые страницы"],
+    ha: ["Ba ka da intanet", "Ba a ajiye wannan shafi a wannan na'urar ba. Haɗa da intanet ka sake gwadawa. Shafukan da ka ajiye suna buɗewa ba tare da intanet ba.", "Sake gwadawa", "Shafukan da aka ajiye"],
+    yo: ["O kò sí lórí íntánẹ́ẹ̀tì", "A kò fi ojú-ìwé yìí pamọ́ sórí ẹ̀rọ yìí. Sopọ̀ mọ́ íntánẹ́ẹ̀tì kí o sì tún gbìyànjú. Àwọn ojú-ìwé tí o fi pamọ́ ṣì ń ṣí láìsí íntánẹ́ẹ̀tì.", "Tún gbìyànjú", "Àwọn ojú-ìwé tí a fi pamọ́"]
+  };
+  var l = (location.pathname.split("/")[1] || "").toLowerCase();
+  if (!T[l]) l = "en";
+  document.documentElement.lang = l;
+  document.getElementById("title").textContent = T[l][0];
+  document.getElementById("text").textContent = T[l][1];
+  document.getElementById("retry").textContent = T[l][2];
+  var a = document.getElementById("saved");
+  a.textContent = T[l][3];
+  a.href = "/" + l + "/saved";
+</script>
+</body>
+</html>
