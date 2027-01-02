@@ -162,7 +162,8 @@
     "homeCtaText": "Lẹ ọ̀rọ̀ ìlera èyíkéyìí kí o sì gba ìdáhùn tó rọrùn pẹ̀lú orísun tó ṣeé gbẹ́kẹ̀lé.",
     "homeCta": "Ṣàyẹ̀wò àhesọ",
     "navChecker": "Olùyẹ̀wò Àhesọ",
-    "savedExample": "Àpẹẹrẹ tí a fi pamọ́ · {date}"
+    "savedExample": "Àpẹẹrẹ tí a fi pamọ́ · {date}",
+    "trueCaveat": "Ẹ ṣàyẹ̀wò àwọn orísun. Ẹ̀sùn kan lè jẹ́ òótọ́ díẹ̀, kí ó sì tún ṣini lọ́nà."
   },
   "share": {
     "button": "Pín",
@@ -180,7 +181,8 @@
     "download": "Gbà á sílẹ̀",
     "whatsappText": "Pín gẹ́gẹ́ bí ọ̀rọ̀ lórí WhatsApp",
     "saveHint": "Tí kò bá fi pamọ́, tẹ àwòrán náà mọ́lẹ̀ pẹ́, tàbí ṣí ojú-ìwé yìí nínú Chrome.",
-    "close": "Pa á dé"
+    "close": "Pa á dé",
+    "trueCaveat": "Ẹ ṣàyẹ̀wò àwọn orísun. Ẹ̀sùn kan lè jẹ́ òótọ́ díẹ̀, kí ó sì tún ṣini lọ́nà."
   },
   "why": {
     "metaTitle": "Ìdí tí èyí fi ṣe pàtàkì",
@@ -202,6 +204,8 @@
     "evalRun1": "Àyẹ̀wò àkọ́kọ́ (ọjọ́ 1–2 oṣù Ṣẹ́rẹ́ ọdún 2027): a fi ẹ̀sùn ìlera {r1Total} láti ọ̀dọ̀ TrueSeeker, bọ́ọ̀tì tó ń ṣàyẹ̀wò òtítọ́, ránṣẹ́ sí Olùṣàyẹ̀wò Àhesọ wa, ẹ̀ẹ̀kan fún ọ̀kọ̀ọ̀kan. Ó fún {r1Agree} nínú wọn ní ìdáhùn kan náà pẹ̀lú TrueSeeker ({r1Percent}%). Fún {r1Unverified} nínú {r1Total}, ó sọ pé \"a kò tíì fìdí rẹ̀ múlẹ̀\". Kò sọ rí pé ẹ̀sùn kan jẹ́ òótọ́ nígbà tí TrueSeeker sọ pé irọ́ ni ({r1FalseToTrue} nínú {r1FalseTotal}).",
     "evalChanged": "Ohun tí a yí padà: olùṣàyẹ̀wò máa ń ju ìdáhùn tirẹ̀ nù tí kò bá lè tọ́ka sí ojú-ìwé tó ṣeé gbẹ́kẹ̀lé, ojú-ìwé 15 péré ló sì wà fún un láti yàn. A fi ojú-ìwé WHO àti NHS 33 míì kún un, tí a ṣí tí a sì yẹ̀ wò. Báyìí ó lè sọ pé òótọ́ ni, irọ́ ni, tàbí ó ń ṣini lọ́nà, tí àwọn ojú-ìwé wọ̀nyí bá ṣe àtìlẹ́yìn rẹ̀ kedere. Láti sọ pé \"òótọ́ ni\", ó nílò àtìlẹ́yìn tó lágbára jù bẹ́ẹ̀ lọ.",
     "evalRun2": "Àyẹ̀wò kejì (ọjọ́ 2 oṣù Ṣẹ́rẹ́ ọdún 2027, lẹ́yìn àyípadà náà): ẹ̀sùn {r2Total} mìíràn, ẹ̀ẹ̀kan fún ọ̀kọ̀ọ̀kan. Ìdáhùn kan náà pẹ̀lú TrueSeeker fún {r2Agree} ({r2Percent}%). \"A kò tíì fìdí rẹ̀ múlẹ̀\" fún {r2Unverified} nínú {r2Total}. Kò pe ẹ̀sùn irọ́ kankan ní òótọ́ ({r2FalseToTrue} nínú {r2FalseTotal}).",
+    "evalCaution": "Kò pe ẹ̀sùn irọ́ kankan ní òótọ́. Olùṣàyẹ̀wò náà ń ṣọ́ra, ó sì sábà máa ń sọ pé \"a kò tíì fìdí rẹ̀ múlẹ̀\".",
+    "evalMisleadingTrue": "Nínú àyẹ̀wò kejì, olùṣàyẹ̀wò wa pe ẹ̀sùn {r2MisleadingToTrue} tí TrueSeeker sọ pé ó ń ṣini lọ́nà ní òótọ́.",
     "evalLimits": "Èyí jẹ́ ìfohùnṣọ̀kan, kì í ṣe ìpéye: AI ló kọ ìdáhùn TrueSeeker, ènìyàn kò yẹ̀ wọ́n wò. Àwọn àyẹ̀wò méjèèjì lo ẹ̀sùn tó yàtọ̀ (èkejì ní ẹ̀sùn irọ́ {r2FalseTotal} péré, kò sì ní èyí tí \"a kò tíì fìdí rẹ̀ múlẹ̀\"), ẹ̀ẹ̀kan ṣoṣo la ṣe àyẹ̀wò kọ̀ọ̀kan, ìdáhùn AI sì lè yípadà láti ọjọ́ dé ọjọ́. Google Fact Check kò rí nǹkan kan nípa àwọn ẹ̀sùn wọ̀nyí.",
     "evalSource": "MythFix: bí a ṣe dán olùṣàyẹ̀wò wò (ọ̀nà àti gbogbo èsì)",
     "reachTitle": "Bí a ṣe ń dé ọ̀dọ̀ àwọn ènìyàn",

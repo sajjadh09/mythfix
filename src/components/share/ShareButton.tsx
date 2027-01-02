@@ -56,8 +56,9 @@ function canShareFiles(file: File): boolean {
 export function buildWhatsAppText(data: ShareCardData, labels: ShareCardLabels, pageUrl: string): string {
   const parts = [
     `${labels.verdict[data.verdict]}: ${shortenText(data.claim, 200)}`,
-    shortenText(data.fact, 240),
   ];
+  if (data.verdict === "true" && labels.trueCaveat) parts.push(labels.trueCaveat);
+  parts.push(shortenText(data.fact, 240));
   const source = data.sourceNames.find(Boolean);
   if (source) parts.push(`${labels.source}: ${source}`);
   parts.push(pageUrl);

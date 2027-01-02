@@ -50,6 +50,7 @@ export async function MythCardSection({
       whatToDo: t("whatToDoLabel"),
       source: ts("source"),
       notMedicalAdvice: ts("notMedicalAdvice"),
+      trueCaveat: ts("trueCaveat"),
     },
   };
 

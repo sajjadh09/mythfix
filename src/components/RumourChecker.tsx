@@ -253,6 +253,7 @@ function ResultView({
     whatToDo: tm("whatToDoLabel"),
     source: ts("source"),
     notMedicalAdvice: ts("notMedicalAdvice"),
+    trueCaveat: ts("trueCaveat"),
   };
   // No share image for answers about someone's own symptoms or self-harm,
   // or when the AI could not give a full answer.
@@ -323,6 +324,13 @@ function ResultView({
             </span>
           )}
         </div>
+
+        {result.mode === "full" && result.verdict === "true" && (
+          <p className="rounded-2xl bg-[#fbf0dd] border border-[#ecd9b4] p-3 text-[16px] font-semibold text-[#5c3a0a] flex gap-2">
+            <ShieldAlert className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
+            <span className="min-w-0">{t("trueCaveat")}</span>
+          </p>
+        )}
 
         {hasText(result.explanation) && (
           <Block heading={t("explanationHeading")}>

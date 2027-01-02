@@ -162,7 +162,8 @@
     "homeCtaText": "Sogʻliq haqidagi istalgan da'voni qoʻying va ishonchli manbalar bilan oddiy javob oling.",
     "homeCta": "Mish-mishni tekshirish",
     "navChecker": "Mish-mishlarni tekshirish",
-    "savedExample": "Saqlangan misol · {date}"
+    "savedExample": "Saqlangan misol · {date}",
+    "trueCaveat": "Manbalarni tekshiring. Daʼvo qisman toʻgʻri boʻlsa ham, chalgʻitishi mumkin."
   },
   "share": {
     "button": "Ulashish",
@@ -180,7 +181,8 @@
     "download": "Yuklab olish",
     "whatsappText": "WhatsAppʼda matn sifatida ulashish",
     "saveHint": "Agar saqlanmagan boʻlsa, rasmni bosib turing yoki bu saytni Chromeʼda oching.",
-    "close": "Yopish"
+    "close": "Yopish",
+    "trueCaveat": "Manbalarni tekshiring. Daʼvo qisman toʻgʻri boʻlsa ham, chalgʻitishi mumkin."
   },
   "why": {
     "metaTitle": "Bu nima uchun muhim",
@@ -202,6 +204,8 @@
     "evalRun1": "Birinchi sinov (2027-yil 1–2-yanvar): TrueSeeker fakt-tekshiruv botidan olingan {r1Total} ta sogʻliq haqidagi daʼvoni jonli Mish-mish tekshiruvchimizga bir martadan yubordik. {r1Agree} tasida u TrueSeeker bilan bir xil javob berdi ({r1Percent}%). {r1Total} tadan {r1Unverified} tasida u «tasdiqlanmagan» dedi. TrueSeeker yolgʻon degan daʼvoni u hech qachon toʻgʻri demadi ({r1FalseTotal} tadan {r1FalseToTrue} ta).",
     "evalChanged": "Nimani oʻzgartirdik: tekshiruvchi ishonchli sahifani koʻrsata olmasa, oʻz javobini tashlab yuborardi, tanlash uchun esa atigi 15 ta sahifa bor edi. Biz ochib tekshirgan yana 33 ta JSST va NHS sahifasini qoʻshdik. Endi bu sahifalar aniq qoʻllab-quvvatlasa, u toʻgʻri, yolgʻon yoki chalgʻituvchi deya oladi. «Toʻgʻri» deyish uchun esa undan ham kuchliroq dalil kerak.",
     "evalRun2": "Ikkinchi sinov (2027-yil 2-yanvar, oʻzgarishdan keyin): {r2Total} ta boshqa daʼvo, bir martadan. {r2Agree} tasida TrueSeeker bilan bir xil javob ({r2Percent}%). {r2Total} tadan {r2Unverified} tasida «tasdiqlanmagan». Birorta yolgʻon daʼvoni toʻgʻri demadi ({r2FalseTotal} tadan {r2FalseToTrue} ta).",
+    "evalCaution": "Birorta ham yolgʻon daʼvo toʻgʻri deb aytilmadi. Tekshiruvchi ehtiyotkor va koʻpincha «tasdiqlanmagan» deydi.",
+    "evalMisleadingTrue": "Ikkinchi sinovda TrueSeeker chalgʻituvchi deb belgilagan {r2MisleadingToTrue} ta daʼvoni tekshiruvchimiz toʻgʻri dedi.",
     "evalLimits": "Bu aniqlik emas, moslik: TrueSeeker javoblarini sunʼiy intellekt yozgan, odamlar tekshirmagan. Ikki sinovda turli daʼvolar ishlatildi (ikkinchisida atigi {r2FalseTotal} ta yolgʻon daʼvo bor edi va «tasdiqlanmagan» daʼvolar yoʻq edi), har bir sinov bir marta oʻtkazildi, sunʼiy intellekt javoblari esa kundan kunga oʻzgarishi mumkin. Google Fact Check bu daʼvolar boʻyicha hech narsa topmadi.",
     "evalSource": "MythFix: tekshiruvchini qanday sinadik (usul va barcha natijalar)",
     "reachTitle": "Odamlarga qanday yetib boramiz",

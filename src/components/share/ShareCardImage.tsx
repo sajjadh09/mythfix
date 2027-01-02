@@ -19,6 +19,8 @@ export interface ShareCardLabels {
   whatToDo: string;
   source: string;
   notMedicalAdvice: string;
+  /** Shown under a "true" verdict: a claim can be partly right and still mislead. */
+  trueCaveat?: string;
 }
 
 /**
@@ -117,6 +119,12 @@ export const ShareCardImage = forwardRef<HTMLDivElement, { data: ShareCardData; 
             </div>
           </div>
         </div>
+
+        {data.verdict === "true" && labels.trueCaveat && (
+          <div style={{ fontSize: 15, lineHeight: 1.35, fontWeight: 700, color: "#5c3a0a", background: "#fbf0dd", border: "1px solid #ecd9b4", borderRadius: 12, padding: "8px 12px", overflowWrap: "anywhere" }}>
+            {labels.trueCaveat}
+          </div>
+        )}
 
         {data.fact && (
           <div style={{ background: "#e6f2ef", border: "1px solid #c7e1dc", borderRadius: 14, padding: "12px 14px" }}>

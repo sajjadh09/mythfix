@@ -162,7 +162,8 @@
     "homeCtaText": "Liƙa kowane zance game da lafiya ka sami amsa mai sauƙi tare da majiyoyi amintattu.",
     "homeCta": "Duba jita-jita",
     "navChecker": "Mai Duba Jita-jita",
-    "savedExample": "Misalin da aka ajiye · {date}"
+    "savedExample": "Misalin da aka ajiye · {date}",
+    "trueCaveat": "Ka duba majiyoyin. Iƙirari na iya zama gaskiya a wani ɓangare amma duk da haka ya ɓatar."
   },
   "share": {
     "button": "Raba",
@@ -180,7 +181,8 @@
     "download": "Sauke",
     "whatsappText": "Tura a matsayin rubutu a WhatsApp",
     "saveHint": "Idan bai adanu ba, danna ka riƙe hoton, ko buɗe wannan shafin a Chrome.",
-    "close": "Rufe"
+    "close": "Rufe",
+    "trueCaveat": "Ka duba majiyoyin. Iƙirari na iya zama gaskiya a wani ɓangare amma duk da haka ya ɓatar."
   },
   "why": {
     "metaTitle": "Dalilin da ya sa wannan yake da muhimmanci",
@@ -202,6 +204,8 @@
     "evalRun1": "Gwaji na farko (1–2 ga Janairu 2027): mun aika da iƙirarin lafiya {r1Total} daga TrueSeeker, wani bot na tantance gaskiya, zuwa Mai Binciken Jita-jita namu, sau ɗaya kowanne. Ya ba da amsa iri ɗaya da TrueSeeker a kan {r1Agree} daga cikinsu ({r1Percent}%). A kan {r1Unverified} cikin {r1Total} ya ce \"ba a tabbatar ba\". Bai taɓa cewa iƙirari gaskiya ne ba idan TrueSeeker ya ce ƙarya ne ({r1FalseToTrue} cikin {r1FalseTotal}).",
     "evalChanged": "Abin da muka canza: mai binciken yana watsar da amsarsa idan bai iya nuna shafin amintacce ba, kuma shafuka 15 kawai yake da su. Mun ƙara wasu shafukan WHO da NHS guda 33 waɗanda muka buɗe muka duba. Yanzu zai iya cewa gaskiya ne, ƙarya ne ko yaudara ne idan waɗannan shafukan sun goyi bayan hakan a fili. Don ya ce \"gaskiya ne\" yana buƙatar goyon baya mafi ƙarfi.",
     "evalRun2": "Gwaji na biyu (2 ga Janairu 2027, bayan canjin): wasu iƙirari {r2Total} daban, sau ɗaya kowanne. Amsa iri ɗaya da TrueSeeker a kan {r2Agree} ({r2Percent}%). \"Ba a tabbatar ba\" a kan {r2Unverified} cikin {r2Total}. Bai ce wani iƙirarin ƙarya gaskiya ne ba ({r2FalseToTrue} cikin {r2FalseTotal}).",
+    "evalCaution": "Ba a ce wani iƙirarin ƙarya gaskiya ne ba. Mai dubawa yana taka-tsantsan, kuma sau da yawa yana cewa \"ba a tabbatar ba\".",
+    "evalMisleadingTrue": "A gwaji na biyu, mai dubawarmu ya ce iƙirari {r2MisleadingToTrue} gaskiya ne, alhali TrueSeeker ya ce suna ɓatarwa.",
     "evalLimits": "Wannan yarjejeniya ce, ba daidaito ba: AI ne ya rubuta amsoshin TrueSeeker, mutane ba su duba su ba. Gwaje-gwajen biyu sun yi amfani da iƙirari daban-daban (na biyun yana da iƙirarin ƙarya {r2FalseTotal} kawai kuma babu na \"ba a tabbatar ba\"), an yi kowane gwaji sau ɗaya, kuma amsoshin AI na iya canzawa daga rana zuwa rana. Google Fact Check bai sami komai game da waɗannan iƙirarin ba.",
     "evalSource": "MythFix: yadda muka gwada mai binciken (hanya da dukan sakamako)",
     "reachTitle": "Yadda muke kai wa mutane",
